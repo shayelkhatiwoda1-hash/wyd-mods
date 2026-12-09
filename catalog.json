@@ -1,9 +1,9 @@
 {
   "name": "Smarty Mods",
   "hub": {
-    "version": "0.1.1",
+    "version": "0.1.2",
     "file": "hub/WYDModHub.exe",
-    "sha256": "c01e2247d26cb0e61f651e75fc1447ea9fb3884d311593ea250f4002d3936c7d"
+    "sha256": "69650dfa71b221f7ecb1131d23fc02b41194d8784695fbe38dd6ebcd17b3c372"
   },
   "bepinex": {
     "version": "6.0.0-be.729 (Smarty PC copy)",
@@ -113,7 +113,7 @@
       "size": 154112,
       "everyone": true,
       "extraZip": "mods/wydhax/extra.zip",
-      "extraSha256": "15fef74948e7acd1bda810be13be3e615bb8f0d38251528f68fd95088290b078"
+      "extraSha256": "b415909c4df518764fff8a8e305ac75e255c81749c82e838eed7b1e4c0a9ef0a"
     },
     {
       "id": "eating-world",
