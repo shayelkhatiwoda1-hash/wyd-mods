@@ -1,9 +1,9 @@
 {
   "name": "Smarty Mods",
   "hub": {
-    "version": "0.5.0",
+    "version": "0.4.0",
     "file": "hub/WYDModHub.exe",
-    "sha256": "0f7daf75152c9cb2e6224832b85e122372ee45885174827cb2d6a451844d0c00"
+    "sha256": "81ac29890ba02b18bcb8505475ec8e2464d2a7647730eab48ba4ac3112cf6fac"
   },
   "bepinex": {
     "version": "6.0.0-be.729 (Smarty PC copy)",
