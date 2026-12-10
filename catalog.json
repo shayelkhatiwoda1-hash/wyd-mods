@@ -1,9 +1,9 @@
 {
   "name": "Smarty Mods",
   "hub": {
-    "version": "0.3.1",
+    "version": "0.4.0",
     "file": "hub/WYDModHub.exe",
-    "sha256": "dc14cb6bb9baa0a11b3f9d159603c77c230b2daacb5b8029572fdebdf48e3806"
+    "sha256": "81ac29890ba02b18bcb8505475ec8e2464d2a7647730eab48ba4ac3112cf6fac"
   },
   "bepinex": {
     "version": "6.0.0-be.729 (Smarty PC copy)",
@@ -22,6 +22,46 @@
   ],
   "mods": [
     {
+      "id": "wydhax",
+      "name": "WYDHax",
+      "version": "1.0.0",
+      "date": "2026-12-09",
+      "summary": "Skins and the Smarty menu. Needed in every video. Comes with its art folder and the skin bundle (about 77 MB).",
+      "howTo": null,
+      "image": null,
+      "icon": "mods/wydhax/icon.png",
+      "tag": null,
+      "accent": "#3B82F6",
+      "file": "mods/wydhax/WYDHax.dll",
+      "fileName": "WYDHax.dll",
+      "sha256": "c0d687b3670eb1ca313c9e1e5fcc0fab0c0a1da7be1d6b6792f56046a55d1fed",
+      "size": 154112,
+      "everyone": true,
+      "always": true,
+      "extraZip": "mods/wydhax/extra.zip",
+      "extraSha256": "ab94b46f0268fb3618109ba408b3a0dc7f1fa6692daff37fc0cede847083ee3a"
+    },
+    {
+      "id": "admin-panel",
+      "name": "Admin Panel",
+      "version": "0.5.3",
+      "date": "2026-12-09",
+      "summary": "The host\u0027s admin menu. Needed in every video.",
+      "howTo": null,
+      "image": null,
+      "icon": null,
+      "tag": null,
+      "accent": null,
+      "file": "mods/admin-panel/AdminPanel.dll",
+      "fileName": "AdminPanel.dll",
+      "sha256": "28dea3fd3d992610c5488a045fe1516b09ebaedd210366e0436eb7f1962f5f9d",
+      "size": 89088,
+      "everyone": true,
+      "always": true,
+      "extraZip": null,
+      "extraSha256": null
+    },
+    {
       "id": "dragon-family",
       "name": "Dragon Family",
       "version": "0.1.2",
@@ -37,6 +77,7 @@
       "sha256": "9d3a3c1cc53754eb4b01cb4e1c1facd7d6aad64fed9e71035cd363da87b358e9",
       "size": 232960,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
     },
@@ -56,6 +97,7 @@
       "sha256": "ae94a17527819e0e9d6cc99a41382c32587cd23fbba36be0b518a8c1bc2a04d4",
       "size": 180736,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
     },
@@ -75,6 +117,7 @@
       "sha256": "620c9dad5dface78ca48684c3ead8c6ab58ca1de5232c6801bed0c67b398f835",
       "size": 141824,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
     },
@@ -94,6 +137,7 @@
       "sha256": "61873d4c01f17d63588d70d2358c608dd54b8c874c4bb4db7da303a6d50f9747",
       "size": 631808,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
     },
@@ -113,6 +157,7 @@
       "sha256": "737b0c2c70eced98cd8b0dc4fe021d3ce5e721f08534b283ce296a2225c2dcc9",
       "size": 2407424,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
     },
@@ -132,6 +177,7 @@
       "sha256": "e365a85ae4bcfd7657dac9df111f27dc999325ddaa156206e7df61e01d965cbf",
       "size": 6621696,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
     },
@@ -151,6 +197,7 @@
       "sha256": "d41e80e5c4c5d3c06f0029044a63a331086c7e2ed1ffe04a270e8899d13c02bf",
       "size": 117248,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
     },
@@ -170,6 +217,7 @@
       "sha256": "3f7eb12cbca678092aee237a145d49fad0692f03d3e70c70bbc6be66d6c58be6",
       "size": 1564160,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
     },
@@ -189,27 +237,9 @@
       "sha256": "a1495aa586590a6ad38073451bd95f3408df80ab6c2fc72615421c6e8ec84762",
       "size": 31232,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
-    },
-    {
-      "id": "wydhax",
-      "name": "WYDHax",
-      "version": "1.0.0",
-      "date": "2026-12-09",
-      "summary": "Skins and the admin menu. Comes with its art folder and the skin bundle (about 77 MB).",
-      "howTo": null,
-      "image": null,
-      "icon": "mods/wydhax/icon.png",
-      "tag": null,
-      "accent": "#3B82F6",
-      "file": "mods/wydhax/WYDHax.dll",
-      "fileName": "WYDHax.dll",
-      "sha256": "4220c96e0fa42298582f044a2cb830c583d8dd09d97f87a1ce842d520f3f9bae",
-      "size": 154112,
-      "everyone": true,
-      "extraZip": "mods/wydhax/extra.zip",
-      "extraSha256": "b415909c4df518764fff8a8e305ac75e255c81749c82e838eed7b1e4c0a9ef0a"
     },
     {
       "id": "eating-world",
@@ -227,6 +257,7 @@
       "sha256": "7df48c9903ac83654064df1d1ad07835fa77b2ce614696cb08664203aacb45d9",
       "size": 163328,
       "everyone": true,
+      "always": false,
       "extraZip": "mods/eating-world/extra.zip",
       "extraSha256": "1992149552ae4f35fa415092e9ce78ce10964c136247f8524dd447417863147f"
     },
@@ -246,6 +277,7 @@
       "sha256": "17f44b076aa56b815cb308dc210a5d174c9852546a62497170d106efec2f5ce6",
       "size": 4544512,
       "everyone": true,
+      "always": false,
       "extraZip": "mods/clean-the-moon/extra.zip",
       "extraSha256": "59284a8776f8bf377e0c20a60a0b244a22fe6a05f0b498843c69f154fa4714d2"
     },
@@ -265,6 +297,7 @@
       "sha256": "cee4962b0aaf7825029e6fc89697d1f3fbd99b2fd6ecbc6e5dda3e0a635f731b",
       "size": 1860096,
       "everyone": true,
+      "always": false,
       "extraZip": null,
       "extraSha256": null
     }
