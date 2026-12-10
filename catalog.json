@@ -1,9 +1,9 @@
 {
   "name": "Smarty Mods",
   "hub": {
-    "version": "0.4.0",
+    "version": "0.5.0",
     "file": "hub/WYDModHub.exe",
-    "sha256": "81ac29890ba02b18bcb8505475ec8e2464d2a7647730eab48ba4ac3112cf6fac"
+    "sha256": "0f7daf75152c9cb2e6224832b85e122372ee45885174827cb2d6a451844d0c00"
   },
   "bepinex": {
     "version": "6.0.0-be.729 (Smarty PC copy)",
@@ -39,7 +39,10 @@
       "everyone": true,
       "always": true,
       "extraZip": "mods/wydhax/extra.zip",
-      "extraSha256": "ab94b46f0268fb3618109ba408b3a0dc7f1fa6692daff37fc0cede847083ee3a"
+      "extraSha256": "ab94b46f0268fb3618109ba408b3a0dc7f1fa6692daff37fc0cede847083ee3a",
+      "guid": "WYDHax",
+      "replaces": null,
+      "folder": "DEFAULT"
     },
     {
       "id": "admin-panel",
@@ -59,7 +62,194 @@
       "everyone": true,
       "always": true,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.adminpanel",
+      "replaces": null,
+      "folder": "DEFAULT"
+    },
+    {
+      "id": "wydhax-with-luckyblocks",
+      "name": "WYDHax with LuckyBlocks",
+      "version": "1.0.0",
+      "date": "2026-12-10",
+      "summary": "From the video: What\u0027s Inside Daddy\u0027s GIANT LUCKY BLOCK... Swaps with WYDHax: only one of the two can be on.",
+      "howTo": null,
+      "image": null,
+      "icon": "mods/wydhax/icon.png",
+      "tag": null,
+      "accent": "#3B82F6",
+      "file": "mods/wydhax-with-luckyblocks/WYDHax_with_LuckyBlocks_071.dll",
+      "fileName": "WYDHax_with_LuckyBlocks_071.dll",
+      "sha256": "df247a780d1736c44db521b88ac753a01afc78257bbfd2df67f652cd9489b1c0",
+      "size": 994816,
+      "everyone": true,
+      "always": false,
+      "extraZip": "mods/wydhax/extra.zip",
+      "extraSha256": "ab94b46f0268fb3618109ba408b3a0dc7f1fa6692daff37fc0cede847083ee3a",
+      "guid": "WYDHax",
+      "replaces": "wydhax",
+      "folder": "What\u0027s Inside Daddy\u0027s GIANT LUCKY BLOCK.."
+    },
+    {
+      "id": "trapped-in-the-sky",
+      "name": "Trapped in the Sky",
+      "version": "0.6.2",
+      "date": "2026-12-10",
+      "summary": "From the video: We\u0027re Trapped in The Sky in Who\u0027s Your Daddy!",
+      "howTo": null,
+      "image": null,
+      "icon": null,
+      "tag": null,
+      "accent": null,
+      "file": "mods/trapped-in-the-sky/TrappedSky.dll",
+      "fileName": "TrappedSky.dll",
+      "sha256": "6a9a81c457452deefdb258a782d5bbd7359a7a50fbbd1fe6f85e500392a55842",
+      "size": 5241856,
+      "everyone": true,
+      "always": false,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.trappedsky",
+      "replaces": null,
+      "folder": "We\u0027re Trapped in The Sky in Who\u0027s Your Daddy!"
+    },
+    {
+      "id": "flood",
+      "name": "Flood",
+      "version": "0.7.0",
+      "date": "2026-12-10",
+      "summary": "From the video: We ESCAPED A FLOOD in Who\u0027s Your Daddy!",
+      "howTo": null,
+      "image": null,
+      "icon": null,
+      "tag": null,
+      "accent": null,
+      "file": "mods/flood/Flood.dll",
+      "fileName": "Flood.dll",
+      "sha256": "34ba146960250e3f806e1a489737e29adb49652932bb7041da6c0a609c428b8c",
+      "size": 1358848,
+      "everyone": true,
+      "always": false,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.flood",
+      "replaces": null,
+      "folder": "We ESCAPED A FLOOD in Who\u0027s Your Daddy!"
+    },
+    {
+      "id": "glitch-infection",
+      "name": "Glitch Infection",
+      "version": "0.2.3",
+      "date": "2026-12-10",
+      "summary": "From the video: Surviving the GLITCH Infection! (Who\u0027s Your Daddy)",
+      "howTo": null,
+      "image": null,
+      "icon": null,
+      "tag": null,
+      "accent": null,
+      "file": "mods/glitch-infection/GlitchInfection.dll",
+      "fileName": "GlitchInfection.dll",
+      "sha256": "b4ed1a7a088cadf82fcc849e38f5224f7a0defe5466356bf8bb8027ba112bf54",
+      "size": 60928,
+      "everyone": true,
+      "always": false,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.glitch",
+      "replaces": null,
+      "folder": "Surviving the GLITCH Infection! (Who\u0027s Your Daddy)"
+    },
+    {
+      "id": "custom-house",
+      "name": "Custom House",
+      "version": "0.7.0",
+      "date": "2026-12-10",
+      "summary": "From the video: Smarty vs. Daddy CUSTOM HOUSE!",
+      "howTo": null,
+      "image": null,
+      "icon": null,
+      "tag": null,
+      "accent": null,
+      "file": "mods/custom-house/CustomHouse.dll",
+      "fileName": "CustomHouse.dll",
+      "sha256": "2c1d0aaa99ce2625a2a2e395788dfbcdcd166acef5b898d827a9ccc56abb917d",
+      "size": 1799168,
+      "everyone": true,
+      "always": false,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.customhouse",
+      "replaces": null,
+      "folder": "Smarty vs. Daddy CUSTOM HOUSE!"
+    },
+    {
+      "id": "waterpark",
+      "name": "Waterpark",
+      "version": "0.5.1",
+      "date": "2026-12-10",
+      "summary": "From the video: I Built a WATERPARK in My Backyard..",
+      "howTo": null,
+      "image": null,
+      "icon": null,
+      "tag": null,
+      "accent": null,
+      "file": "mods/waterpark/Waterpark.dll",
+      "fileName": "Waterpark.dll",
+      "sha256": "1b6df741c4159008add6e21132ef1b48057258179bfb7c3dbfed937dd0d0e2ea",
+      "size": 467456,
+      "everyone": true,
+      "always": false,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.waterpark",
+      "replaces": null,
+      "folder": "I Built a WATERPARK in My Backyard.."
+    },
+    {
+      "id": "coaster",
+      "name": "Coaster",
+      "version": "0.1.1",
+      "date": "2026-12-10",
+      "summary": "From the video: I Built a ROLLER COASTER in My Backyard..",
+      "howTo": null,
+      "image": null,
+      "icon": null,
+      "tag": null,
+      "accent": null,
+      "file": "mods/coaster/Coaster.dll",
+      "fileName": "Coaster.dll",
+      "sha256": "07dd502fc04e956e11f3c088bd0369fda09cdef1e2f8a4a8f3ae9d5dfe17bf5e",
+      "size": 503296,
+      "everyone": true,
+      "always": false,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.coaster",
+      "replaces": null,
+      "folder": "I Built a ROLLER COASTER in My Backyard.."
+    },
+    {
+      "id": "grandma",
+      "name": "Grandma",
+      "version": "1.8.0",
+      "date": "2026-12-10",
+      "summary": "A Daddy-team player plays as a grumpy Grandma.",
+      "howTo": null,
+      "image": null,
+      "icon": "mods/grandma/icon.png",
+      "tag": null,
+      "accent": "#A855F7",
+      "file": "mods/grandma/GrandmaMod.dll",
+      "fileName": "GrandmaMod.dll",
+      "sha256": "9e9d9f40b5176c65508323ddd6a88e05e2dd96cdd361eb53c3cfc426dc6de219",
+      "size": 1874944,
+      "everyone": true,
+      "always": false,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.grandma",
+      "replaces": null,
+      "folder": "Grandma Mod"
     },
     {
       "id": "dragon-family",
@@ -79,7 +269,10 @@
       "everyone": true,
       "always": false,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.dragonfamily",
+      "replaces": null,
+      "folder": "Adopted by a DRAGON FAMILY in Whos Your Daddy!"
     },
     {
       "id": "color-swap",
@@ -99,7 +292,10 @@
       "everyone": true,
       "always": false,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.colorswap",
+      "replaces": null,
+      "folder": "WE SWAPPED COLORS.. (Who\u0027s Your Daddy)"
     },
     {
       "id": "tiny-base",
@@ -119,7 +315,10 @@
       "everyone": true,
       "always": false,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.tinybase",
+      "replaces": null,
+      "folder": "We Built a Secret Tiny Base in Who\u0027s Your Daddy!"
     },
     {
       "id": "secure-house",
@@ -139,7 +338,10 @@
       "everyone": true,
       "always": false,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.securehouse",
+      "replaces": null,
+      "folder": "Daddy vs The Most Secure House (Who\u0027s Your Daddy)"
     },
     {
       "id": "elements",
@@ -159,7 +361,10 @@
       "everyone": true,
       "always": false,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.elements",
+      "replaces": null,
+      "folder": "We Unlocked ELEMENTAL POWERS in Who\u0027s Your Daddy!"
     },
     {
       "id": "fat-to-fit",
@@ -179,7 +384,10 @@
       "everyone": true,
       "always": false,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.fattofit",
+      "replaces": null,
+      "folder": "Fat to Fit in Who\u0027s Your Daddy!"
     },
     {
       "id": "fake-world",
@@ -199,7 +407,10 @@
       "everyone": true,
       "always": false,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.fakeworld",
+      "replaces": null,
+      "folder": "Trapping Our Daddy in a FAKE WORLD.."
     },
     {
       "id": "home-alone",
@@ -219,7 +430,10 @@
       "everyone": true,
       "always": false,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.homealone",
+      "replaces": null,
+      "folder": "We\u0027re Home Alone in Who\u0027s Your Daddy!"
     },
     {
       "id": "invisibility",
@@ -239,7 +453,10 @@
       "everyone": true,
       "always": false,
       "extraZip": null,
-      "extraSha256": null
+      "extraSha256": null,
+      "guid": "com.smarty.invisibility",
+      "replaces": null,
+      "folder": "Using Invisibility to CHEAT in Hide and Seek (Who\u0027s Your Daddy)"
     },
     {
       "id": "eating-world",
@@ -259,7 +476,10 @@
       "everyone": true,
       "always": false,
       "extraZip": "mods/eating-world/extra.zip",
-      "extraSha256": "1992149552ae4f35fa415092e9ce78ce10964c136247f8524dd447417863147f"
+      "extraSha256": "1992149552ae4f35fa415092e9ce78ce10964c136247f8524dd447417863147f",
+      "guid": null,
+      "replaces": null,
+      "folder": null
     },
     {
       "id": "clean-the-moon",
@@ -279,27 +499,10 @@
       "everyone": true,
       "always": false,
       "extraZip": "mods/clean-the-moon/extra.zip",
-      "extraSha256": "59284a8776f8bf377e0c20a60a0b244a22fe6a05f0b498843c69f154fa4714d2"
-    },
-    {
-      "id": "grandma",
-      "name": "Grandma",
-      "version": "1.5.0",
-      "date": "2026-12-09",
-      "summary": "A Daddy-team player plays as a grumpy Grandma.",
-      "howTo": null,
-      "image": null,
-      "icon": "mods/grandma/icon.png",
-      "tag": null,
-      "accent": "#A855F7",
-      "file": "mods/grandma/GrandmaMod.dll",
-      "fileName": "GrandmaMod.dll",
-      "sha256": "cee4962b0aaf7825029e6fc89697d1f3fbd99b2fd6ecbc6e5dda3e0a635f731b",
-      "size": 1860096,
-      "everyone": true,
-      "always": false,
-      "extraZip": null,
-      "extraSha256": null
+      "extraSha256": "59284a8776f8bf377e0c20a60a0b244a22fe6a05f0b498843c69f154fa4714d2",
+      "guid": null,
+      "replaces": null,
+      "folder": null
     }
   ]
 }

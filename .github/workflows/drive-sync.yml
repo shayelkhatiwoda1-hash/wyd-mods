@@ -1,0 +1,43 @@
+# Every 15 minutes: look at the Google Drive drop folder (sync.json) and put new or changed
+# mod DLLs on the list. The work is done by the hub itself: hub/WYDModHub.exe sync-drive.
+name: Drive sync
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: drive-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Sync from Google Drive
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          function Invoke-Git { git.exe @args; if ($LASTEXITCODE -ne 0) { throw "git $($args -join ' ') failed with exit code $LASTEXITCODE" } }
+          $log = Join-Path $env:RUNNER_TEMP 'sync.log'
+          $p = Start-Process -FilePath 'hub\WYDModHub.exe' -ArgumentList @('sync-drive', '--catalog', '.', '--log', "`"$log`"") -Wait -PassThru
+          if (Test-Path $log) { Get-Content $log } else { Write-Host 'The sync wrote no log.' }
+          # 0 = nothing new, 10 = the list changed. Anything else is a failure and nothing is committed.
+          if ($p.ExitCode -ne 0 -and $p.ExitCode -ne 10) { throw "Sync failed with exit code $($p.ExitCode)" }
+          $paths = @('catalog.json', 'sync_state.json', 'mods') | Where-Object { Test-Path $_ }
+          Invoke-Git add --all -- @paths
+          git.exe diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { Write-Host 'Nothing to commit.'; exit 0 }
+          if ($LASTEXITCODE -ne 1) { throw "git diff failed with exit code $LASTEXITCODE" }
+          $what = ''
+          if (Test-Path $log) {
+            $what = (Select-String -Path $log -Pattern '^(NEW|UPDATE)' | ForEach-Object { (($_.Line -split '\s+\(')[0] -replace '\s+', ' ').Trim() }) -join '; '
+          }
+          if (-not $what) { $what = 'notes only' }
+          if ($what.Length -gt 200) { $what = $what.Substring(0, 200) + '...' }
+          Invoke-Git config user.name 'Mod Hub sync'
+          Invoke-Git config user.email 'mod-hub-sync@users.noreply.github.com'
+          Invoke-Git commit -m "Drive sync: $what"
+          Invoke-Git push
