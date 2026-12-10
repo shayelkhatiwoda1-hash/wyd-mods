@@ -1,5 +1,5 @@
 # Every 15 minutes: look at the Google Drive drop folder (sync.json) and put new or changed
-# mod DLLs on the list. The work is done by the hub itself: hub/WYDModHub.exe sync-drive.
+# mod DLLs on the list. The work is done by tools/WYDModSync.exe (source: wyd/mod-hub/sync/tool).
 name: Drive sync
 on:
   schedule:
@@ -22,10 +22,10 @@ jobs:
           $ErrorActionPreference = 'Stop'
           function Invoke-Git { git.exe @args; if ($LASTEXITCODE -ne 0) { throw "git $($args -join ' ') failed with exit code $LASTEXITCODE" } }
           $log = Join-Path $env:RUNNER_TEMP 'sync.log'
-          $p = Start-Process -FilePath 'hub\WYDModHub.exe' -ArgumentList @('sync-drive', '--catalog', '.', '--log', "`"$log`"") -Wait -PassThru
-          if (Test-Path $log) { Get-Content $log } else { Write-Host 'The sync wrote no log.' }
+          & 'tools\WYDModSync.exe' --catalog . | Tee-Object -FilePath $log
+          $code = $LASTEXITCODE
           # 0 = nothing new, 10 = the list changed. Anything else is a failure and nothing is committed.
-          if ($p.ExitCode -ne 0 -and $p.ExitCode -ne 10) { throw "Sync failed with exit code $($p.ExitCode)" }
+          if ($code -ne 0 -and $code -ne 10) { throw "Sync failed with exit code $code" }
           $paths = @('catalog.json', 'sync_state.json', 'mods') | Where-Object { Test-Path $_ }
           Invoke-Git add --all -- @paths
           git.exe diff --cached --quiet
