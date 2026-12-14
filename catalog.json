@@ -12,6 +12,14 @@
                 },
     "sets":  [
                  {
+                     "name":  "Sticky Chaos video",
+                     "mods":  [
+                                  "stucktogether"
+                              ],
+                     "subtitle":  "We\u0027re Stuck TOGETHER in Who\u0027s Your Daddy",
+                     "image":  null
+                 },
+                 {
                      "name":  "Castaway Cove video",
                      "mods":  [
                                   "castawayisland"
@@ -45,6 +53,29 @@
                  }
              ],
     "mods":  [
+                 {
+                     "id":  "stucktogether",
+                     "name":  "Sticky Chaos",
+                     "version":  "0.2.0",
+                     "date":  "2026-12-14",
+                     "summary":  "Elastic 1-Body Merge (Baby+Baby, Daddy+Baby, Mega-Body): skin \u0026 outfit stripes stretch directly out of your body, hard tether limits (1.35/2.15/2.90 m), sleek place-anywhere Fusion Pad \u0026 Split Chamber (F5/F6), F2 Sync-Jump, infinite stamina, and Admin-Commands-safe F-keys.",
+                     "howTo":  "STICKY CHAOS   /   0.2.0\n\nUse a private Remake Custom Lobby in Classic. Everyone needs the same\nversion and settings. Install StuckTogether_v0.2.0.dll as\nRemake\\BepInEx\\plugins\\StuckTogether.dll. Remove older copies.\n\nFor filming, load Sticky Chaos with WYDHax and Admin Panel only. With\nother game mods enabled, F4 can open Castaway over the Director and F6\ncan open Elements over the chamber. F7 only hides Sticky Chaos.\n\n1. Walk onto the glowing Fusion Pad with a friend nearby, or press F\n   beside it. Start in the living room. The goal at the top left follows\n   the pad if someone moves it. Playing alone adds a demo partner.\n2. Run apart to stretch your clothes. The small bar fills until you reach\n   the tether limit. Come back together to move freely. Go around walls\n   through doorways. Two Babies share the pull equally. Daddy pulls\n   harder by default. Stamina lasts all round.\n3. Press F2 together to jump. All real players in the merge must press\n   within 0.8 seconds of each other. A solo player can jump alone.\n4. Press F at the kitchen Induction Coil, living room Cryo Cell and\n   bathroom Capacitor. The top right shows how many you have.\n5. At 3/3, gather on the Split Chamber and press F for the golden split.\n   Look on the backyard deck unless someone moved it.\n6. F7 hides or shows Sticky Chaos on screen.\n\nMOVING THE MACHINES\nPress F5 for the Fusion Pad or F6 for the Split Chamber. Aim at level\nground. Cyan means it fits. Coral means to try another spot. Leave room\nabove and around the machine. Use the scroll wheel or = and - to turn.\nLeft click or press F to place. Right click or press Escape to cancel.\nThe old machine stays in place until you confirm.\n\nHOST CONTROLS\nF4 opens and closes the Director. Click the buttons with the mouse.\n* Modes includes Elastic Merge, Tight Hug, Piggyback, Daddy Pull,\n  Touch Contagion and Solo Demo Partner.\n* Quick Fuse joins nearby players, pairs or everyone. Split Everyone\n  Free and Sync-Jump Now are shortcuts for filming.\n* Demo Partners lets a solo host save two looks, add partners and\n  switch between WALK and STAY. Use STAY to feel the tether.\n* Parts \u0026 Reset unlocks the chamber, grants or resets parts, resets\n  the round and takes you to either machine.\n* Pads \u0026 Tether moves the machines or returns them with Reset Pads\n  to Default. Set Pad Placing to HOST or ANYONE. Choose Tight (1.35 m),\n  Normal (2.15 m) or Long (2.90 m) for the horizontal tether limit.\n\nWith the game closed, edit BepInEx\\config\\com.smarty.stucktogether.cfg.\nUse [Positions] for starting spots, [Tuning] for sizes, MaxTether and\nplacement, [Bridges] for shape and finish, [Round] for rules and [Keys]\nfor controls. The old V default moves to F2 once. Leave KeySchemaVersion\nat 2 and TestKeys = false. Photon events 130-132 are reserved.\n\nBefore filming, try a private two-PC round. Check that both screens\nagree on moved pads, the tether, the jump, the parts and the split.\nCheck Piggyback, Touch Contagion and joining an existing round, too.",
+                     "image":  "mods/stucktogether/picture.jpg",
+                     "icon":  "mods/stucktogether/icon.png",
+                     "tag":  null,
+                     "accent":  "#EC4899",
+                     "file":  "mods/stucktogether/StuckTogether.dll",
+                     "fileName":  "StuckTogether.dll",
+                     "sha256":  "1822d2e9dc84b930b75418e19a37dee9aadc4e2842e72386ddeb0ffc812cdefd",
+                     "size":  681984,
+                     "everyone":  true,
+                     "always":  false,
+                     "extraZip":  null,
+                     "extraSha256":  null,
+                     "guid":  "com.smarty.stucktogether",
+                     "replaces":  null,
+                     "folder":  null
+                 },
                  {
                      "id":  "castawayisland",
                      "name":  "Castaway Cove",
