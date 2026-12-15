@@ -37,55 +37,63 @@
   ],
   "sets": [
     {
-      "name": "Toybox Breakout video",
+      "name": "Limited Words",
+      "mods": [
+        "limited-words"
+      ],
+      "subtitle": "Every Spoken Word Costs 1",
+      "image": null
+    },
+    {
+      "name": "Escape the Giant House",
       "mods": [
         "toybox-breakout"
       ],
-      "subtitle": "Escaping the Giant House as Tiny Toys",
+      "subtitle": "Tiny Toys Escaping the Giant House",
       "image": null
     },
     {
-      "name": "Block Brawl video",
+      "name": "Block Brawl",
       "mods": [
         "block-brawl"
       ],
-      "subtitle": "Block Brawl in Minecraft",
+      "subtitle": "Elemental Sky Islands PvP",
       "image": null
     },
     {
-      "name": "Sand Baron video",
+      "name": "Poor to Rich Sand Castle",
       "mods": [
         "sand-baron"
       ],
-      "subtitle": "From Poor to Millionaire Sand Castle",
+      "subtitle": "Poor to Millionaire Sand Castle",
       "image": null
     },
     {
-      "name": "Tall Family video",
+      "name": "Adopted by the Tallest Family",
       "mods": [
         "tall-family"
       ],
-      "subtitle": "Adopted by the Tallest Family",
+      "subtitle": "Grow from Tiny Baby to Giant",
       "image": null
     },
     {
-      "name": "Four Waves video",
+      "name": "Elemental Tsunami Survival",
       "mods": [
         "four-waves"
       ],
-      "subtitle": "Elemental Tsunami vs Doomsday Bunker",
+      "subtitle": "4 Elemental Waves vs Bunker",
       "image": null
     },
     {
-      "name": "Paste Battle video",
+      "name": "Auto-Build Cheat Battle",
       "mods": [
         "paste-battle"
       ],
-      "subtitle": "Cheating with Auto Build in Build Battle",
+      "subtitle": "Cheating with Auto-Build",
       "image": null
     },
     {
-      "name": "Lil Bro\u0027s Secret World video",
+      "name": "Lil Bro\u0027s Secret World",
       "mods": [
         "lil-bros-secret-world"
       ],
@@ -93,82 +101,109 @@
       "image": null
     },
     {
-      "name": "Troll Mod video",
+      "name": "Trolling My Hacker Family",
       "mods": [
         "troll-mod-i-caught-my-family"
       ],
-      "subtitle": "Pranking Everyone in Minecraft",
+      "subtitle": "Caught My Family Hacking",
       "image": null
     },
     {
-      "name": "Cliff House video",
+      "name": "Poor to Rich Cliff House",
       "mods": [
         "cliff-house"
       ],
-      "subtitle": "From Poor to Rich Cliff House",
+      "subtitle": "Dirt Hut to Ocean Cliff Mansion",
       "image": null
     },
     {
-      "name": "Little Wing video",
+      "name": "Baby Pterodactyl",
       "mods": [
         "little-wing"
       ],
-      "subtitle": "Baby Pterodactyl in Minecraft",
+      "subtitle": "Playing as a Baby Pterodactyl",
       "image": null
     },
     {
-      "name": "Chomper video",
+      "name": "Baby Bloop",
       "mods": [
         "chomper"
       ],
-      "subtitle": "Playing as Baby Bloop in Minecraft",
+      "subtitle": "Playing as Baby Bloop Underwater",
       "image": null
     },
     {
-      "name": "Chatterbox video",
+      "name": "Talking Mobs",
       "mods": [
         "chatterbox"
       ],
-      "subtitle": "Making Mobs Talk to Troll My Family",
+      "subtitle": "Making Mobs Talk to Troll Family",
       "image": null
     },
     {
-      "name": "Bad Dog video",
+      "name": "Realistic Dog",
       "mods": [
         "bad-dog"
       ],
-      "subtitle": "Realistic Dog in Minecraft",
+      "subtitle": "Playing as a Realistic Dog",
       "image": null
     },
     {
-      "name": "Daycare video",
+      "name": "Baby Smarty Daycare",
       "mods": [
         "little-stars-daycare"
       ],
-      "subtitle": "Daycare in Minecraft",
+      "subtitle": "Baby Smarty\u0027s Crazy Fangirl",
       "image": null
     },
     {
-      "name": "Mirror Me video",
+      "name": "Realistic Bodies",
       "mods": [
         "mirror-me"
       ],
-      "subtitle": "Realistic Bodies in Minecraft",
+      "subtitle": "We Got Realistic Bodies",
       "image": null
     },
     {
-      "name": "Rich Baby video",
+      "name": "Poor to Rich Baby",
       "mods": [
         "rich-baby"
       ],
-      "subtitle": "From Poor to Rich Baby in Minecraft",
+      "subtitle": "From Poor to Rich Baby",
       "image": null
     }
   ],
   "mods": [
     {
+      "id": "limited-words",
+      "name": "Limited Words",
+      "version": "0.2.0",
+      "date": "2026-12-15",
+      "summary": "Every word you say out loud or type costs one — at zero your mic cuts out until you break the curse. Includes Simple Voice Chat and ready world.",
+      "howTo": "LIMITED WORDS 0.2.0  (Minecraft 1.21.4, Fabric)\n\nHOW IT PLAYS\n- Every spoken word (via Simple Voice Chat) or typed chat word subtracts 1 from your word limit.\n- At 0 words left, your mic is cut out until you get more words — use signs or act it out.\n- Three items hold the curse and grant unlimited words while held: the Dictionary (Longest Word Contest), the Pen (jail break), and the Megaphone (Mayor\u0027s rally). Stomp all three on the gold pad so everyone can talk again.\n- Simple Voice Chat is included and installs automatically with this mod.\n\nKEYS \u0026 INTERACTIONS\n- H : Toggle mic on/off\n- N : Toggle name tags on your screen\n- Sneak + right-click a friend : Hand them 5 of your words\n\nCOMMANDS\n- /change avatar : Pick a character (Officer, Postman, Mayor Bully, etc.)\n- /lastword nametags on|off : Show or hide name tags on your screen\nHost only:\n- /lastword story on|off : Toggle townspeople story mode (off by default = sandbox)\n- /lastword words \u003cplayer\u003e \u003cn|inf\u003e : Set a player\u0027s remaining words or infinite\n- /lastword tp house|sewer|library|school|jail|pen|rally : Warp to any town location\n- /lastword contest start|skip|stop : Control the Longest Word Contest\n- /lastword arrest | mic | status | stage \u003c0-9\u003e | reset | build | buildmode",
+      "image": null,
+      "icon": null,
+      "tag": "Fabric 1.21.4",
+      "accent": "#F43F5E",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/limited-words/LastWord.jar",
+      "fileName": "LastWord.jar",
+      "sha256": "01101f53ff1e7267ddb33742527c1c5b62f5e5e7f52b43d72dd0321d1c383504",
+      "size": 82942357,
+      "everyone": true,
+      "worldZip": "mc/mods/limited-words/world.zip",
+      "worldSha256": "dc68bc42d64f52ca9d59dd11a972246119b5cb00da8223b1ec7d7e176921e05e",
+      "worldName": "LastWord",
+      "worldSize": 30292210,
+      "extraZip": "mc/mods/limited-words/extra.zip",
+      "extraSha256": "03f1fe0fa634d3cb170590a91ebfcc606bb86b44d849f989a084b693b9a10717",
+      "extraSize": 5221387
+    },
+    {
       "id": "toybox-breakout",
-      "name": "Toybox Breakout",
+      "name": "Escape the Giant House",
       "version": "0.1.1",
       "date": "2026-12-15",
       "summary": "Play as tiny 0.2x toys escaping the Giant house past Paws the cat, from the dollhouse to the Shrink Ray in the backyard.",
@@ -222,7 +257,7 @@
     },
     {
       "id": "sand-baron",
-      "name": "Sand Baron",
+      "name": "Poor to Rich Sand Castle",
       "version": "0.1.0",
       "date": "2026-12-15",
       "summary": "Evolve a humble beach pile into a millionaire sand castle with upgrades and mini-challenges.",
@@ -249,7 +284,7 @@
     },
     {
       "id": "tall-family",
-      "name": "Tall Family",
+      "name": "Adopted by the Tallest Family",
       "version": "0.2.0",
       "date": "2026-12-15",
       "summary": "Grow from tiny baby to giant height across adoption, obstacle courses, and tall-family challenges (includes furniture pack).",
@@ -276,7 +311,7 @@
     },
     {
       "id": "four-waves",
-      "name": "Four Waves",
+      "name": "Elemental Tsunami Survival",
       "version": "0.3.0",
       "date": "2026-12-15",
       "summary": "Defend Square Valley against 4 elemental tsunami waves with shop gear, boss fights, and doomsday bunkers.",
@@ -303,7 +338,7 @@
     },
     {
       "id": "paste-battle",
-      "name": "Paste Battle",
+      "name": "Auto-Build Cheat (Build Battle)",
       "version": "0.1.2",
       "date": "2026-12-15",
       "summary": "Build Battle twist with the Blockle web-style instant structure catalog and Paste Wand.",
@@ -357,7 +392,7 @@
     },
     {
       "id": "troll-mod-i-caught-my-family",
-      "name": "Troll Mod - I Caught My Family",
+      "name": "Trolling My Hacker Family",
       "version": "0.1.1",
       "date": "2026-12-15",
       "summary": "Prank your family on Family Survival with secret troll powers and hidden traps.",
@@ -384,7 +419,7 @@
     },
     {
       "id": "cliff-house",
-      "name": "Cliff House",
+      "name": "Poor to Rich Cliff House",
       "version": "0.2.0",
       "date": "2026-12-15",
       "summary": "Upgrade a cliffside hangout from a wooden ledge to a multi-level glass ocean mansion.",
@@ -411,7 +446,7 @@
     },
     {
       "id": "little-wing",
-      "name": "Little Wing",
+      "name": "Baby Pterodactyl",
       "version": "0.1.0",
       "date": "2026-12-15",
       "summary": "Soar as baby pterodactyl Pip through flying rings, fish bays, and a giant dino boss rescue.",
@@ -438,7 +473,7 @@
     },
     {
       "id": "chomper",
-      "name": "Chomper",
+      "name": "Baby Bloop (Sea Monster)",
       "version": "0.1.1",
       "date": "2026-12-15",
       "summary": "Play as baby sea monster Chomper underwater with ocean friends, submarine builds, and tricks.",
@@ -465,7 +500,7 @@
     },
     {
       "id": "chatterbox",
-      "name": "Chatterbox",
+      "name": "Talking Mobs",
       "version": "0.1.3",
       "date": "2026-12-15",
       "summary": "Make mobs talk in voice/chat to troll your family and stage scripted pranks.",
@@ -492,7 +527,7 @@
     },
     {
       "id": "bad-dog",
-      "name": "Bad Dog",
+      "name": "Realistic Dog",
       "version": "0.2.0",
       "date": "2026-12-15",
       "summary": "Morph into a realistic Golden Retriever with sniff trails, digging, tricks, and a Dog Menu.",
@@ -519,7 +554,7 @@
     },
     {
       "id": "little-stars-daycare",
-      "name": "Little Stars Daycare",
+      "name": "Baby Smarty Daycare",
       "version": "0.1.0",
       "date": "2026-12-15",
       "summary": "Play as daycare toddlers with naps, snacks, playroom chores, and Figura teacher \u0026 baby avatars.",
@@ -546,7 +581,7 @@
     },
     {
       "id": "mirror-me",
-      "name": "Mirror Me",
+      "name": "Realistic Bodies",
       "version": "0.2.1",
       "date": "2026-12-15",
       "summary": "Unlock realistic 3D cast bodies by defeating boss doubles across themed mirror arenas.",
@@ -573,7 +608,7 @@
     },
     {
       "id": "rich-baby",
-      "name": "Rich Baby",
+      "name": "Poor to Rich Baby",
       "version": "0.1.0",
       "date": "2026-12-15",
       "summary": "Start as a poor baby in a tent and level up through 5 mansions to become the richest baby on the block.",

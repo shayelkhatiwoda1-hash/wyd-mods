@@ -12,7 +12,7 @@
   },
   "sets": [
     {
-      "name": "Sticky Chaos video",
+      "name": "Stuck Together",
       "mods": [
         "stucktogether"
       ],
@@ -20,7 +20,7 @@
       "image": null
     },
     {
-      "name": "Castaway Cove video",
+      "name": "Stranded 7 Days",
       "mods": [
         "castawayisland"
       ],
@@ -28,7 +28,7 @@
       "image": null
     },
     {
-      "name": "Pick a Slide video",
+      "name": "Pick a Slide",
       "mods": [
         "pickaslide"
       ],
@@ -36,7 +36,7 @@
       "image": null
     },
     {
-      "name": "Portal Pranks video",
+      "name": "Portal Pranks",
       "mods": [
         "portalpranks"
       ],
@@ -44,7 +44,7 @@
       "image": null
     },
     {
-      "name": "Dragon Family video",
+      "name": "Dragon Family",
       "mods": [
         "dragon-family"
       ],
@@ -55,7 +55,7 @@
   "mods": [
     {
       "id": "stucktogether",
-      "name": "Sticky Chaos",
+      "name": "Stuck Together",
       "version": "0.2.0",
       "date": "2026-12-14",
       "summary": "Elastic 1-Body Merge (Baby+Baby, Daddy+Baby, Mega-Body): skin \u0026 outfit stripes stretch directly out of your body, hard tether limits (1.35/2.15/2.90 m), sleek place-anywhere Fusion Pad \u0026 Split Chamber (F5/F6), F2 Sync-Jump, infinite stamina, and Admin-Commands-safe F-keys.",
@@ -78,7 +78,7 @@
     },
     {
       "id": "castawayisland",
-      "name": "Castaway Cove",
+      "name": "Stranded 7 Days (Desert Island)",
       "version": "0.4.1",
       "date": "2026-12-15",
       "summary": "Guided 7-day island survival: true curled-finger grips (axe, mallet, blueprint, stick, coconut, fish skewer), anchored FPS tools, falling palms, Fortnite building with walkable ramps, sand writing, skinned wildlife, infinite stamina, universal outfits, and Admin-safe F1–F8 keys.",
@@ -193,7 +193,7 @@
     },
     {
       "id": "secretbases",
-      "name": "SecretBases",
+      "name": "Secret Bases",
       "version": "0.2.0",
       "date": "2026-12-11",
       "summary": "From the video: Top 5 Most SECRET Bases in Who\u0027s Your Daddy!",
@@ -216,7 +216,7 @@
     },
     {
       "id": "militarybunker",
-      "name": "MilitaryBunker",
+      "name": "Military Bunker",
       "version": "0.2.0",
       "date": "2026-12-11",
       "summary": "From the video: Surviving 100 Days in SECRET MILITARY BUNKER",
