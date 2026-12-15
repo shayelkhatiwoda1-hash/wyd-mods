@@ -39,7 +39,8 @@
     {
       "name": "Limited Words",
       "mods": [
-        "limited-words"
+        "limited-words",
+        "e4mc-voice-bridge"
       ],
       "subtitle": "Every Spoken Word Costs 1",
       "image": null
@@ -180,7 +181,7 @@
       "version": "0.2.0",
       "date": "2026-12-15",
       "summary": "Every word you say out loud or type costs one — at zero your mic cuts out until you break the curse. Includes Simple Voice Chat and ready world.",
-      "howTo": "LIMITED WORDS 0.2.0  (Minecraft 1.21.4, Fabric)\n\nHOW IT PLAYS\n- Every spoken word (via Simple Voice Chat) or typed chat word subtracts 1 from your word limit.\n- At 0 words left, your mic is cut out until you get more words — use signs or act it out.\n- Three items hold the curse and grant unlimited words while held: the Dictionary (Longest Word Contest), the Pen (jail break), and the Megaphone (Mayor\u0027s rally). Stomp all three on the gold pad so everyone can talk again.\n- Simple Voice Chat is included and installs automatically with this mod.\n\nKEYS \u0026 INTERACTIONS\n- H : Toggle mic on/off\n- N : Toggle name tags on your screen\n- Sneak + right-click a friend : Hand them 5 of your words\n\nCOMMANDS\n- /change avatar : Pick a character (Officer, Postman, Mayor Bully, etc.)\n- /lastword nametags on|off : Show or hide name tags on your screen\nHost only:\n- /lastword story on|off : Toggle townspeople story mode (off by default = sandbox)\n- /lastword words \u003cplayer\u003e \u003cn|inf\u003e : Set a player\u0027s remaining words or infinite\n- /lastword tp house|sewer|library|school|jail|pen|rally : Warp to any town location\n- /lastword contest start|skip|stop : Control the Longest Word Contest\n- /lastword arrest | mic | status | stage \u003c0-9\u003e | reset | build | buildmode",
+      "howTo": "LIMITED WORDS 0.2.0  (Minecraft 1.21.4, Fabric)\n\nHOW IT PLAYS\n- Every spoken word (via Simple Voice Chat) or typed chat word subtracts 1 from your word limit.\n- At 0 words left, your mic is cut out until you get more words — use signs or act it out.\n- Three items hold the curse and grant unlimited words while held: the Dictionary (Longest Word Contest), the Pen (jail break), and the Megaphone (Mayor\u0027s rally). Stomp all three on the gold pad so everyone can talk again.\n- Simple Voice Chat is included and installs automatically with this mod.\n\nKEYS \u0026 INTERACTIONS\n- H : Toggle mic on/off\n- N : Toggle name tags on your screen\n- Sneak + right-click a friend : Hand them 5 of your words\n\nCOMMANDS\n- /change avatar : Pick a character (Officer, Postman, Mayor Bully, etc.)\n- /lastword nametags on|off : Show or hide name tags on your screen\nHost only:\n- /lastword story on|off : Toggle townspeople story mode (off by default = sandbox)\n- /lastword words \u003cplayer\u003e \u003cn|inf\u003e : Set a player\u0027s remaining words or infinite\n- /lastword tp house|sewer|library|school|jail|pen|rally : Warp to any town location\n- /lastword contest start|skip|stop : Control the Longest Word Contest\n- /lastword arrest | mic | status | stage \u003c0-9\u003e | reset | build | buildmode\n\nVOICE OVER e4mc\n- Voice Bridge for e4mc is bundled automatically with Limited Words so friends joining through e4mc connect to Simple Voice Chat without port forwarding.\n- Host can run /e4mcvoice status in chat to confirm everyone is bridged.",
       "image": null,
       "icon": null,
       "tag": "Fabric 1.21.4",
@@ -198,8 +199,35 @@
       "worldName": "LastWord",
       "worldSize": 30292210,
       "extraZip": "mc/mods/limited-words/extra.zip",
-      "extraSha256": "03f1fe0fa634d3cb170590a91ebfcc606bb86b44d849f989a084b693b9a10717",
-      "extraSize": 5221387
+      "extraSha256": "3ca882dee679c5328f696b5579b16e7369a88f3a7b5a2d6015af92a89498fc18",
+      "extraSize": 5259405
+    },
+    {
+      "id": "e4mc-voice-bridge",
+      "name": "Voice Chat (e4mc Fix)",
+      "version": "1.2.0",
+      "date": "2026-12-15",
+      "summary": "Routes Simple Voice Chat through your e4mc Minecraft connection so guests don\u0027t get \u0027Voice chat not connected\u0027 (includes Simple Voice Chat).",
+      "howTo": "VOICE CHAT (e4mc FIX)  -  Voice Bridge for e4mc 1.2.0\n\nWHY IT IS NEEDED\nSimple Voice Chat talks over UDP port 24454, which e4mc LAN links do not carry — so only the host connects unless everyone has this bridge mod.\n\nHOW IT WORKS\n- Everyone (host + every friend joining over .e4mc.link) needs this mod plus Simple Voice Chat (bundled automatically when you install through Smarty Mod Hub).\n- Zero configuration: open to LAN with e4mc, share the link, and talk normally in Simple Voice Chat.\n- Host check command in Minecraft chat: /e4mcvoice status (shows how many players are bridged and whether voice packets are getting through).",
+      "image": null,
+      "icon": null,
+      "tag": "Fabric 1.21.4",
+      "accent": "#1ED760",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/e4mc-voice-bridge/e4mc-voice-bridge.jar",
+      "fileName": "e4mc-voice-bridge.jar",
+      "sha256": "ac18e880d36d7d8c75657292fe12c76c217fc14029f817e48d9793da9fa1a194",
+      "size": 42261,
+      "everyone": true,
+      "worldZip": null,
+      "worldSha256": null,
+      "worldName": null,
+      "worldSize": 0,
+      "extraZip": "mc/mods/limited-words/extra.zip",
+      "extraSha256": "3ca882dee679c5328f696b5579b16e7369a88f3a7b5a2d6015af92a89498fc18",
+      "extraSize": 5259405
     },
     {
       "id": "toybox-breakout",
