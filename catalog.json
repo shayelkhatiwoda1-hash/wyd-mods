@@ -1,9 +1,9 @@
 {
   "name": "Smarty Mods",
   "hub": {
-    "version": "0.8.1",
-    "file": "hub/WYDModHub_v0.8.1.exe",
-    "sha256": "79c9d17f7521aa77dfcbd90684273a9caa2d8995acc8b09a9f069a2f928876a9"
+    "version": "0.8.2",
+    "file": "hub/WYDModHub_v0.8.2.exe",
+    "sha256": "16381082181b5104de2016bd28e215669c10f8a93822ad157370b7df4d2443c4"
   },
   "bepinex": {
     "version": "6.0.0-be.729 (Smarty PC copy)",
@@ -86,7 +86,9 @@
       "folder": null,
       "video": "mods/realistic-dog/showcase.mp4",
       "videoSha256": "199b0024520a6c83893aa73a11c003cfae47add81a7608fc9c46596eb76a4c28",
-      "videoSize": 19837312
+      "videoSize": 19837312,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "stucktogether",
@@ -113,7 +115,9 @@
       "folder": "We\u0027re Stuck TOGETHER in Who\u0027s Your Daddy",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "castawayisland",
@@ -140,7 +144,9 @@
       "folder": "Stranded 7 Days on a Deserted Island",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "portalpranks",
@@ -167,7 +173,9 @@
       "folder": "Using PORTAL to Trick My Family in Who\u0027s Your Daddy",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "wydhax",
@@ -194,7 +202,9 @@
       "folder": "DEFAULT",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "admin-panel",
@@ -221,7 +231,9 @@
       "folder": "DEFAULT",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "pickaslide",
@@ -248,7 +260,9 @@
       "folder": "Pick a Slide in Who\u0027s Your Daddy",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "secretbases",
@@ -275,7 +289,9 @@
       "folder": "Top 5 Most SECRET Bases in Who\u0027s Your Daddy!",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "militarybunker",
@@ -302,7 +318,9 @@
       "folder": "Surviving 100 Days in SECRET MILITARY BUNKER",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "wydhax-with-luckyblocks",
@@ -329,7 +347,9 @@
       "folder": "What\u0027s Inside Daddy\u0027s GIANT LUCKY BLOCK..",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "trapped-in-the-sky",
@@ -356,7 +376,9 @@
       "folder": "We\u0027re Trapped in The Sky in Who\u0027s Your Daddy!",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "flood",
@@ -383,7 +405,9 @@
       "folder": "We ESCAPED A FLOOD in Who\u0027s Your Daddy!",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "glitch-infection",
@@ -410,7 +434,9 @@
       "folder": "Surviving the GLITCH Infection! (Who\u0027s Your Daddy)",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "custom-house",
@@ -437,7 +463,9 @@
       "folder": "Smarty vs. Daddy CUSTOM HOUSE!",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "waterpark",
@@ -464,7 +492,9 @@
       "folder": "I Built a WATERPARK in My Backyard..",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "coaster",
@@ -491,7 +521,9 @@
       "folder": "I Built a ROLLER COASTER in My Backyard..",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "grandma",
@@ -518,7 +550,9 @@
       "folder": "Grandma Mod",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "dragon-family",
@@ -545,7 +579,9 @@
       "folder": "Adopted by a DRAGON FAMILY in Whos Your Daddy!",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "color-swap",
@@ -572,7 +608,9 @@
       "folder": "WE SWAPPED COLORS.. (Who\u0027s Your Daddy)",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "tiny-base",
@@ -599,7 +637,9 @@
       "folder": "We Built a Secret Tiny Base in Who\u0027s Your Daddy!",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "secure-house",
@@ -626,7 +666,9 @@
       "folder": "Daddy vs The Most Secure House (Who\u0027s Your Daddy)",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "elements",
@@ -653,7 +695,9 @@
       "folder": "We Unlocked ELEMENTAL POWERS in Who\u0027s Your Daddy!",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "fat-to-fit",
@@ -680,7 +724,9 @@
       "folder": "Fat to Fit in Who\u0027s Your Daddy!",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "fake-world",
@@ -707,7 +753,9 @@
       "folder": "Trapping Our Daddy in a FAKE WORLD..",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "home-alone",
@@ -734,7 +782,9 @@
       "folder": "We\u0027re Home Alone in Who\u0027s Your Daddy!",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "invisibility",
@@ -761,7 +811,9 @@
       "folder": "Using Invisibility to CHEAT in Hide and Seek (Who\u0027s Your Daddy)",
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "eating-world",
@@ -788,7 +840,9 @@
       "folder": null,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "clean-the-moon",
@@ -815,7 +869,9 @@
       "folder": null,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     }
   ]
 }
