@@ -12,6 +12,14 @@
   },
   "sets": [
     {
+      "name": "Realistic Dog video",
+      "mods": [
+        "realistic-dog"
+      ],
+      "subtitle": "I Pretended to be a REALISTIC DOG in Who\u0027s Your Daddy...",
+      "image": "sets/realistic-dog-video.png"
+    },
+    {
       "name": "Stuck Together",
       "mods": [
         "stucktogether"
@@ -53,6 +61,33 @@
     }
   ],
   "mods": [
+    {
+      "id": "realistic-dog",
+      "name": "Good Boy / Bad Dog",
+      "version": "0.1.0",
+      "date": "2026-12-17",
+      "summary": "Become a fluffy photorealistic Golden Retriever puppy in Who\u0027s Your Daddy! 6 Golden Bones, Sniff, Snatch, Hold-to-Bury + Sit Clue, Business, Zoomies, Under-Door Burrow, Tug, Dog Catcher Kennel, Owner Hearts/Collar/Whistle \u0026 3m Big Dog Finale.",
+      "howTo": "GOOD BOY / BAD DOG (RealisticDog.dll v0.1.0)\nWho\u0027s Your Daddy Mod — \"I Pretended to be a REALISTIC DOG in Who\u0027s Your Daddy...\"\n\nINSTALL\n1. Open ...\\Whos Your Daddy\\Remake\\BepInEx\\plugins\\ and copy RealisticDog.dll into it.\n   (If upgrading later, replace the old RealisticDog.dll so only one copy is installed.)\n2. Everyone in the lobby needs the same version of RealisticDog.dll.\n3. Launch a Remake Custom Lobby (Classic mode). Nothing else needs to be set up —\n   the living room dog bowl, 6 sequential Golden Bones, and backyard dog kennel appear automatically.\n   Photon events 127-129 are reserved for this mod.\n\nCONTROLS\nF1      Turn into the realistic Golden Retriever puppy — or unmorph back to human\nF       Use / Feed Treat / Pet / Open Kennel / Dig Up / Gift Owner / Use active dog trick\nF2      Open / close the 2-column Dog Menu (Tricks on the left, Emotes/Actions on the right)\nF3      Cycle cute emotes: Thumbnail Lie-Down -\u003e Sit / Beg -\u003e Hide -\u003e Stare -\u003e Play Dead -\u003e Howl\nF4      Open / close the Host Director Panel (morph, unlock bones, cycle collar, Big Dog, catcher net, solo cast, reset house)\nF7      Hide / show everything the mod draws on screen (for clean filming)\nT       Toggle first-person Dog POV camera (matches game toggle)\nLMB     Trigger active Trick / Swing Dog Catcher Net / Blow Owner Whistle (when pointer locked)\nRMB     Quick Puppy Bark\n5..0    Quick-select top tricks (Sniff, Snatch + Bury, Business, Zoomies, Dig / Burrow, Tug / Big Dog)\n\nHOW TO PLAY THE LOOP\n1. Adopt \u0026 Win Over the Owner (Living Room):\n   - Press F1 to morph into the puppy with a comic smoke puff.\n   - Any human can walk near the Living Room silver dog bowl (or near the puppy) and press F to Feed Treat \u0026 Adopt!\n   - Feeding fills the air with floating glossy red hearts, snaps the Owner\u0027s colored leather collar + gold SMARTY bone tag onto the puppy, hands the Owner a brass Dog Whistle (LMB/F blows a call ring), and makes the Owner IMMUNE to all dog pranks!\n\n2. Sequential Golden Bones \u0026 Tricks (Sniff -\u003e 6/6):\n   - Only the next Golden Bone spawns at a time (\"A Golden Bone is available. Use Sniff!\"):\n     1/6 Living Room Rug  -\u003e SNATCH + BURY (steal a rival\u0027s held item into your mouth; hold F for 1.2s to bury in a dirt mound — moving cancels with \"Interrupted — stay still to dig!\"; Sit beside your own mound to reveal a sparkling clue the Owner can dig up! Or press F next to the Owner to gift the item for hearts \u0026 a happy yip!)\n     2/6 Kitchen           -\u003e BUSINESS (drop a puddle \u0026 brown coil; non-owners who step in it slip with a harmless cartoon hop \u0026 green stink cloud washable at sinks/pool!)\n     3/6 Upstairs Hall     -\u003e ZOOMIES (2.4x turbo gallop for 6s knocking loose non-owner toys \u0026 clutter aside, while sparing items near the Owner\u0027s bowl!)\n     4/6 Master Bedroom    -\u003e DIG / BURROW (physically crawl underneath closed doors and gates inside a moving dirt mound with flying soil clods, then pop back up for a surface ambush \u0026 2s Snatch window!)\n     5/6 Garage            -\u003e TUG (playfully latch onto a non-owner\u0027s sleeve with elastic tug!)\n     6/6 Backyard Lawn     -\u003e BIG DOG (\"THE DOG IS GROWING!\" — one-key toggle between 0.68m puppy and 3.0m giant Big Dog! Big Dog + Tug gently lifts a non-owner up to 1.5m for at most 3.5s and sets them down softly!)\n\n3. Backyard Kennel \u0026 Dog Catcher Net:\n   - Grab the Dog Catcher Net beside the Backyard Dog Kennel with F. Swinging near the puppy safely places them in the kennel behind the closed gate for 20 seconds (Owner can press F to open early, or the puppy can Dig right out underneath!).\n\n4. Unmorph Reveal \u0026 Solo Filming:\n   - Press F1 again within 6m of players for the \"It was Smarty all along!\" reveal joke.\n   - Playing alone? Open F4 -\u003e \"Spawn Solo Demo Cast\" for kneeling Daddy + angry Lil Bro.\n   - Reset moved props, puddles, and mounds anytime via F4 -\u003e Reset House Props \u0026 Messes.\n\nGOOD TO KNOW (SAFETY \u0026 TEST SCOPE)\n- Strictly kid-safe: zero HP damage anywhere in the mod (Owner immune; rival pranks never hurt the Baby or knock HP down).\n- Config lives in BepInEx\\config\\com.smarty.realisticdog.cfg (keep TestKeys = false when playing).\n- Solo automated checks verified all Baby \u0026 Daddy flows, build, zero errors, and 0 HP loss.\n- Two-PC multiplayer Photon sync (127-129) and listening to all 16 SFX out loud have not been live-tested yet — do a quick 2-PC lobby test before filming!",
+      "image": "mods/realistic-dog/picture.png",
+      "icon": "mods/realistic-dog/icon.png",
+      "tag": null,
+      "accent": "#F59E0B",
+      "file": "mods/realistic-dog/RealisticDog.dll",
+      "fileName": "RealisticDog.dll",
+      "sha256": "1e0a7dfe96b87dba25cddca4660a34d823f0467be07b374c94815e27535771e8",
+      "size": 11984384,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": null,
+      "replaces": null,
+      "folder": null,
+      "video": "mods/realistic-dog/showcase.mp4",
+      "videoSha256": "199b0024520a6c83893aa73a11c003cfae47add81a7608fc9c46596eb76a4c28",
+      "videoSize": 19837312
+    },
     {
       "id": "stucktogether",
       "name": "Stuck Together",
