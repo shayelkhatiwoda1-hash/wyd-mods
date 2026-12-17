@@ -37,6 +37,14 @@
   ],
   "sets": [
     {
+      "name": "Giant House Seek",
+      "mods": [
+        "giant-house-seek"
+      ],
+      "subtitle": "100% Mouse-Sized Hiders vs 400% Giant Seeker",
+      "image": null
+    },
+    {
       "name": "We Turned Into Toys",
       "mods": [
         "plushie-panic"
@@ -199,6 +207,37 @@
     }
   ],
   "mods": [
+    {
+      "id": "giant-house-seek",
+      "name": "Giant House Seek",
+      "version": "0.1.0",
+      "date": "2026-12-17",
+      "summary": "Colossal 48-block-tall 6-room Giant House hide \u0026 seek: normal 100% mouse-sized hiders vs a 400%-600% Giant Seeker, automatic 30s reveal fireworks, caught hiders become Seekers, 16 custom 3D models, 14 custom SFX, zero damage, and no NPCs.",
+      "howTo": "GIANT HOUSE SEEK 0.1.0\nMinecraft 1.21.4, Fabric. Hide and seek in a house built for giants.\n\nINSTALL (everyone who plays)\n1. Open the Modrinth App.\n2. File \u003e Add instance \u003e From file, and pick \"Giant House Seek 0.1.0.mrpack\".\n   The app downloads Fabric and the 11 linked mods by itself. The game mod and the world are inside the pack.\n3. Press Play.\n\nPLAY\n- Single player: open the world \"Giant House Seek\". You spawn in the Giant Living Room, ready to go.\n- With friends: the host opens the world, then Esc \u003e Open to LAN, or shares it with e4mc (it is in the pack).\n  Friends join from Multiplayer. Everybody needs the same pack.\n- Nothing to set up: no op, no commands, no resource pack. The house builds itself the first time the world is opened.\n\nA ROUND\n1. Everyone presses G: pick Seeker or Hider, and a look (Smarty, Lil Bro, Daddy, Risky, Bully, or My Skin).\n2. The host (whoever opened the world) can click the four round chips on the same screen:\n   OUTLINES  PULSE (hiders are outlined only by Glow Pulse) or PERMA (outlined for the whole hunt)\n   FOUND     SEEKER (a found hider joins the Seekers) or WATCH (a found hider watches)\n   HIDE TIME 0:30, 1:00 or 1:30\n   SEEK TIME 3:00, 5:00 or 7:00\n3. The host clicks START THE ROUND.\n4. Hide time: hiders run and hide at normal size. The Seekers wait behind a dark screen.\n5. Seek time: the Seekers come out at 400%. A reveal firework goes up from every hider each 30 seconds,\n   but not in the last minute (\"1 Minute Left\").\n6. A Seeker finds a hider with the Seeker\u0027s Tag Wand (left-click) or by touching them. Nobody is hurt.\n   The found hider goes to the Giant Bedroom and becomes a Seeker.\n7. \"Game Finished\": all hiders have been found, or time is up and the hiders win. Everyone returns to the lobby.\n\nKEYS\nG   Seeker or Hider, your look, the round settings\nC   back to 100% size (same as the Reset Size tool)\nN   show or hide name tags on your own screen (they start hidden)\nThe pack\u0027s zoom mod also wanted C, so its zoom key is moved to Z on first start. Change either in Options \u003e Controls.\n\nHOTBAR TOOLS (right-click to use)\nShrink        one size smaller (hold Shift: straight to 25%)\nGrow          one size bigger (hold Shift: straight to 400%). Sizes go 25% .. 600%. A Seeker cannot go under 100%.\nReset Size    back to 100%\nBlink Orb     hiders, 4 a round: jump 10 blocks ahead\nSugar Boost   hiders, 3 a round: 6 seconds of speed and jump\nSeeker\u0027s Tag Wand   Seekers: left-click a hider to find them\nGlow Pulse    Seekers, 3 a round: every hider is outlined through walls for 6 seconds\n\nCOMMANDS (all optional; type /gianthouse for this list in the game)\n/gianthouse help\n/gianthouse start                      host: start the round\n/gianthouse reset                      host: stop the round, everyone back to the lobby\n/gianthouse room \u003cname|next\u003e           go to a room: living_room, kitchen, bedroom, basement, secret_tunnels, apartment\n/gianthouse scale \u003cpercent\u003e            host: set your own size, 25 to 600\n/gianthouse scale \u003cplayer\u003e \u003cpercent\u003e   host: set another player\u0027s size (type the name)\n/gianthouse role seeker|hider          set your own role (same as the G screen)\n/gianthouse role \u003cplayer\u003e seeker|hider host: set another player\u0027s role (type the name)\n/gianthouse skin \u003clook\u003e                smarty, lilbro, daddy, risky, bully, own\n/gianthouse pulse                      host: a free Glow Pulse\n/gianthouse firework                   host: a reveal firework from every hider now\n/gianthouse cast                       send your G screen its data again\n/gianthouse names on|off               host: name tags for everyone\n/gianthouse build                      host: build the house again\n/gianthouse reload                     host: read config/gianthouse.json again\n/gianthouse selftest                   host: check the house (result in chat and in the log)\n\nSETTINGS\nEvery number (times, sizes, uses, rooms, props, the outline colour) is in config/gianthouse.json in the instance folder.\nEdit it, then /gianthouse reload. Delete the file to get the defaults back.\n\nSERVER\nA dedicated server needs Fabric 1.21.4, fabric-api and giant-house-seek-0.1.0.jar in mods, and the world from the pack.\nSet level-type=minecraft:flat for a new world. The mod\u0027s own tests use port 25655.",
+      "image": "mc/mods/giant-house-seek/picture.jpg",
+      "icon": null,
+      "tag": "Fabric 1.21.4",
+      "accent": "#F59E0B",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/giant-house-seek/giant-house-seek.jar",
+      "fileName": "giant-house-seek.jar",
+      "sha256": "18e3d782470d5c9317fbd7014ea09020a10a074e90525ea6d71b000d1388068e",
+      "size": 1100096,
+      "everyone": true,
+      "isNew": true,
+      "worldZip": "mc/mods/giant-house-seek/world.zip",
+      "worldSha256": "5ba2c100ffb6eca84c26bf4c10e9968468d691b019b35cb55d64d3a703a4f038",
+      "worldName": "GiantHouseSeek",
+      "worldSize": 835231,
+      "extraZip": null,
+      "extraSha256": null,
+      "extraSize": 0,
+      "video": "mc/mods/giant-house-seek/showcase.mp4",
+      "videoSha256": "ed48235cf5e1e9c99e98ae1279ab48a78444c817d0b1a41dff5eed2f63a6f0c6",
+      "videoSize": 25973492
+    },
     {
       "id": "plushie-panic",
       "name": "We Turned Into Toys",
