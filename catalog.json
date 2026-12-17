@@ -1,9 +1,9 @@
 {
   "name": "Smarty Mods",
   "hub": {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "file": "hub/WYDModHub.exe",
-    "sha256": "ef888828daf19257b1dcde98a989b3d0c22a9622853085b324e6ff68bb353f45"
+    "sha256": "1a33eeb3a583c2872812684e1be5b62996e57876d8a2ec88dad590bf25967d2a"
   },
   "bepinex": {
     "version": "6.0.0-be.729 (Smarty PC copy)",
@@ -74,7 +74,10 @@
       "extraSha256": null,
       "guid": "com.smarty.stucktogether",
       "replaces": null,
-      "folder": null
+      "folder": null,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "castawayisland",
@@ -97,7 +100,10 @@
       "extraSha256": null,
       "guid": "com.smarty.castawayisland",
       "replaces": null,
-      "folder": null
+      "folder": null,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "portalpranks",
@@ -120,7 +126,10 @@
       "extraSha256": null,
       "guid": "com.smarty.portalpranks",
       "replaces": null,
-      "folder": "Using PORTAL to Trick My Family in Who\u0027s Your Daddy"
+      "folder": "Using PORTAL to Trick My Family in Who\u0027s Your Daddy",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "wydhax",
@@ -143,7 +152,10 @@
       "extraSha256": "ab94b46f0268fb3618109ba408b3a0dc7f1fa6692daff37fc0cede847083ee3a",
       "guid": "WYDHax",
       "replaces": null,
-      "folder": "DEFAULT"
+      "folder": "DEFAULT",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "admin-panel",
@@ -166,7 +178,10 @@
       "extraSha256": null,
       "guid": "com.smarty.adminpanel",
       "replaces": null,
-      "folder": "DEFAULT"
+      "folder": "DEFAULT",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "pickaslide",
@@ -189,7 +204,10 @@
       "extraSha256": null,
       "guid": "com.smarty.pickaslide",
       "replaces": null,
-      "folder": "Pick a Slide in Who\u0027s Your Daddy"
+      "folder": "Pick a Slide in Who\u0027s Your Daddy",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "secretbases",
@@ -212,7 +230,10 @@
       "extraSha256": null,
       "guid": "com.smarty.secretbases",
       "replaces": null,
-      "folder": "Top 5 Most SECRET Bases in Who\u0027s Your Daddy!"
+      "folder": "Top 5 Most SECRET Bases in Who\u0027s Your Daddy!",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "militarybunker",
@@ -235,7 +256,10 @@
       "extraSha256": null,
       "guid": "com.smarty.militarybunker",
       "replaces": null,
-      "folder": "Surviving 100 Days in SECRET MILITARY BUNKER"
+      "folder": "Surviving 100 Days in SECRET MILITARY BUNKER",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "wydhax-with-luckyblocks",
@@ -258,7 +282,10 @@
       "extraSha256": "ab94b46f0268fb3618109ba408b3a0dc7f1fa6692daff37fc0cede847083ee3a",
       "guid": "WYDHax",
       "replaces": "wydhax",
-      "folder": "What\u0027s Inside Daddy\u0027s GIANT LUCKY BLOCK.."
+      "folder": "What\u0027s Inside Daddy\u0027s GIANT LUCKY BLOCK..",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "trapped-in-the-sky",
@@ -281,7 +308,10 @@
       "extraSha256": null,
       "guid": "com.smarty.trappedsky",
       "replaces": null,
-      "folder": "We\u0027re Trapped in The Sky in Who\u0027s Your Daddy!"
+      "folder": "We\u0027re Trapped in The Sky in Who\u0027s Your Daddy!",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "flood",
@@ -304,7 +334,10 @@
       "extraSha256": null,
       "guid": "com.smarty.flood",
       "replaces": null,
-      "folder": "We ESCAPED A FLOOD in Who\u0027s Your Daddy!"
+      "folder": "We ESCAPED A FLOOD in Who\u0027s Your Daddy!",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "glitch-infection",
@@ -327,7 +360,10 @@
       "extraSha256": null,
       "guid": "com.smarty.glitch",
       "replaces": null,
-      "folder": "Surviving the GLITCH Infection! (Who\u0027s Your Daddy)"
+      "folder": "Surviving the GLITCH Infection! (Who\u0027s Your Daddy)",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "custom-house",
@@ -350,7 +386,10 @@
       "extraSha256": null,
       "guid": "com.smarty.customhouse",
       "replaces": null,
-      "folder": "Smarty vs. Daddy CUSTOM HOUSE!"
+      "folder": "Smarty vs. Daddy CUSTOM HOUSE!",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "waterpark",
@@ -373,7 +412,10 @@
       "extraSha256": null,
       "guid": "com.smarty.waterpark",
       "replaces": null,
-      "folder": "I Built a WATERPARK in My Backyard.."
+      "folder": "I Built a WATERPARK in My Backyard..",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "coaster",
@@ -396,7 +438,10 @@
       "extraSha256": null,
       "guid": "com.smarty.coaster",
       "replaces": null,
-      "folder": "I Built a ROLLER COASTER in My Backyard.."
+      "folder": "I Built a ROLLER COASTER in My Backyard..",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "grandma",
@@ -419,7 +464,10 @@
       "extraSha256": null,
       "guid": "com.smarty.grandma",
       "replaces": null,
-      "folder": "Grandma Mod"
+      "folder": "Grandma Mod",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "dragon-family",
@@ -442,7 +490,10 @@
       "extraSha256": null,
       "guid": "com.smarty.dragonfamily",
       "replaces": null,
-      "folder": "Adopted by a DRAGON FAMILY in Whos Your Daddy!"
+      "folder": "Adopted by a DRAGON FAMILY in Whos Your Daddy!",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "color-swap",
@@ -465,7 +516,10 @@
       "extraSha256": null,
       "guid": "com.smarty.colorswap",
       "replaces": null,
-      "folder": "WE SWAPPED COLORS.. (Who\u0027s Your Daddy)"
+      "folder": "WE SWAPPED COLORS.. (Who\u0027s Your Daddy)",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "tiny-base",
@@ -488,7 +542,10 @@
       "extraSha256": null,
       "guid": "com.smarty.tinybase",
       "replaces": null,
-      "folder": "We Built a Secret Tiny Base in Who\u0027s Your Daddy!"
+      "folder": "We Built a Secret Tiny Base in Who\u0027s Your Daddy!",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "secure-house",
@@ -511,7 +568,10 @@
       "extraSha256": null,
       "guid": "com.smarty.securehouse",
       "replaces": null,
-      "folder": "Daddy vs The Most Secure House (Who\u0027s Your Daddy)"
+      "folder": "Daddy vs The Most Secure House (Who\u0027s Your Daddy)",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "elements",
@@ -534,7 +594,10 @@
       "extraSha256": null,
       "guid": "com.smarty.elements",
       "replaces": null,
-      "folder": "We Unlocked ELEMENTAL POWERS in Who\u0027s Your Daddy!"
+      "folder": "We Unlocked ELEMENTAL POWERS in Who\u0027s Your Daddy!",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "fat-to-fit",
@@ -557,7 +620,10 @@
       "extraSha256": null,
       "guid": "com.smarty.fattofit",
       "replaces": null,
-      "folder": "Fat to Fit in Who\u0027s Your Daddy!"
+      "folder": "Fat to Fit in Who\u0027s Your Daddy!",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "fake-world",
@@ -580,7 +646,10 @@
       "extraSha256": null,
       "guid": "com.smarty.fakeworld",
       "replaces": null,
-      "folder": "Trapping Our Daddy in a FAKE WORLD.."
+      "folder": "Trapping Our Daddy in a FAKE WORLD..",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "home-alone",
@@ -603,7 +672,10 @@
       "extraSha256": null,
       "guid": "com.smarty.homealone",
       "replaces": null,
-      "folder": "We\u0027re Home Alone in Who\u0027s Your Daddy!"
+      "folder": "We\u0027re Home Alone in Who\u0027s Your Daddy!",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "invisibility",
@@ -626,7 +698,10 @@
       "extraSha256": null,
       "guid": "com.smarty.invisibility",
       "replaces": null,
-      "folder": "Using Invisibility to CHEAT in Hide and Seek (Who\u0027s Your Daddy)"
+      "folder": "Using Invisibility to CHEAT in Hide and Seek (Who\u0027s Your Daddy)",
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "eating-world",
@@ -649,7 +724,10 @@
       "extraSha256": "1992149552ae4f35fa415092e9ce78ce10964c136247f8524dd447417863147f",
       "guid": null,
       "replaces": null,
-      "folder": null
+      "folder": null,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "clean-the-moon",
@@ -672,7 +750,10 @@
       "extraSha256": "59284a8776f8bf377e0c20a60a0b244a22fe6a05f0b498843c69f154fa4714d2",
       "guid": null,
       "replaces": null,
-      "folder": null
+      "folder": null,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     }
   ]
 }

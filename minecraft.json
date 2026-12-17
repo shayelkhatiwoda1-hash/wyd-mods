@@ -37,6 +37,14 @@
   ],
   "sets": [
     {
+      "name": "Shrink \u0026 Seek",
+      "mods": [
+        "shrink-and-seek"
+      ],
+      "subtitle": "Ant-Size Hiders vs Giant Seeker",
+      "image": null
+    },
+    {
       "name": "Dragon School",
       "mods": [
         "dragon-school"
@@ -184,6 +192,36 @@
   ],
   "mods": [
     {
+      "id": "shrink-and-seek",
+      "name": "Shrink \u0026 Seek",
+      "version": "0.1.0",
+      "date": "2026-12-16",
+      "summary": "Hide and seek across 6 custom-sky Smarty Town arenas at seven sizes - 0.08x ant hiders vs a 4.0x Giant Seeker, with Giant Stomp, auto-repaired block breaking, Glow Ping, live Polaroid Evidence cards, Mailbox finale, 11 custom SFX, zero damage, and no NPCs.",
+      "howTo": "SHRINK \u0026 SEEK 0.1.0\nMinecraft 1.21.4 (Fabric). Hide \u0026 seek across 6 Smarty Town arenas at seven body sizes.\n\nHOW IT PLAYS\n- Everyone spawns on Smarty Street holding the Size Remote (slot 1) and Evidence Camera (slot 2).\n- Press G to open the Cast screen: choose SEEKER or HIDER, pick one of 6 looks, and the host presses START THE ROUND.\n- Hide phase (20 s): hiders shrink down to ant size (0.08x) and find a hiding spot while the Giant Seeker waits behind the countdown veil.\n- Hunt phase (4 min): the 4.0x Giant Seeker stomps (screen shake, zero damage), breaks blocks to hunt, and left-clicks hiders to tag them.\n- Zero damage \u0026 Polaroids: tagging never deals damage - found hiders switch to Spectator mode and both screens show the \"CAUGHT IN SPECTATOR MODE!\" Polaroid card. First found becomes next round\u0027s Seeker.\n- Mailbox Finale: if hiders survive until time runs out, they pop out of the Smarty Street mailbox with confetti!\n- Auto block repair: every block broken during a round is restored automatically when the round ends or resets.\n- Zero NPCs, zero fake dialogue, and name tags start hidden for fair hiding.\n\nSIZE REMOTE \u0026 KEYS\n- R or Right-click Size Remote : Seven sizes (0.08x ANT, 0.18x BUG, 0.45x MINI, 1.0x NORMAL, 2.2x BIG, 4.0x GIANT, 6.5x TITAN), Glow Ping, and Next Arena warp\n- V                            : Glow Ping (Seeker only, 3 uses per round, highlights hiders for 5 s)\n- G                            : Cast \u0026 Role Setup (full-size preview even while shrunk to 0.08x)\n- Right-click Evidence Camera  : Snap a live Polaroid snapshot card\n\nSIX SMARTY TOWN ARENAS (CUSTOM SKIES \u0026 UNSEEN BORDERS)\nSmarty Street, Smarty House, Smarty Market, Risky Motors, Horse Stables, Fire Station.\n\nCOMMANDS\n- /shrinkseek start | reset | ping | finale | cast\n- /shrinkseek arena \u003cstreet|house|market|motors|stables|fire_station|next\u003e\n- /shrinkseek role \u003cplayer\u003e seeker|hider\n- /shrinkseek scale \u003cplayer\u003e \u003cvalue\u003e\n- /shrinkseek skin \u003clook\u003e\n- /shrinkseek names on|off",
+      "image": "mc/mods/shrink-and-seek/picture.jpg",
+      "icon": null,
+      "tag": "Fabric 1.21.4",
+      "accent": "#EC4899",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/shrink-and-seek/ShrinkAndSeek.jar",
+      "fileName": "ShrinkAndSeek.jar",
+      "sha256": "baa153d437b868adcca368c8b1244a231d8d88a0234cec4f5494232523b8ecee",
+      "size": 16211581,
+      "everyone": true,
+      "worldZip": "mc/mods/shrink-and-seek/world.zip",
+      "worldSha256": "88867eee0bc1f3cfca4db7c3c46597d281675f68e8b76dd9f5f27e5de758a2db",
+      "worldName": "ShrinkAndSeek",
+      "worldSize": 30441852,
+      "extraZip": null,
+      "extraSha256": null,
+      "extraSize": 0,
+      "video": "mc/mods/shrink-and-seek/showcase.mp4",
+      "videoSha256": "e61ecd63ec2955d27584094346b86c0c08d95b1ef0571aba290054bae289153e",
+      "videoSize": 27286419
+    },
+    {
       "id": "dragon-school",
       "name": "Dragon School",
       "version": "0.1.1",
@@ -208,7 +246,10 @@
       "worldSize": 14818902,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "limited-words",
@@ -235,7 +276,10 @@
       "worldSize": 30292210,
       "extraZip": "mc/mods/limited-words/extra.zip",
       "extraSha256": "3ca882dee679c5328f696b5579b16e7369a88f3a7b5a2d6015af92a89498fc18",
-      "extraSize": 5259405
+      "extraSize": 5259405,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "e4mc-voice-bridge",
@@ -262,7 +306,10 @@
       "worldSize": 0,
       "extraZip": "mc/mods/limited-words/extra.zip",
       "extraSha256": "3ca882dee679c5328f696b5579b16e7369a88f3a7b5a2d6015af92a89498fc18",
-      "extraSize": 5259405
+      "extraSize": 5259405,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "toybox-breakout",
@@ -289,7 +336,10 @@
       "worldSize": 30252169,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "block-brawl",
@@ -316,7 +366,10 @@
       "worldSize": 1351303,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "sand-baron",
@@ -343,7 +396,10 @@
       "worldSize": 1101340,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "tall-family",
@@ -370,7 +426,10 @@
       "worldSize": 30263247,
       "extraZip": "mc/mods/tall-family/extra.zip",
       "extraSha256": "35fc9d67fc3fc2f5077ba98f8b0efcfec479c0335922364dc23d80f4c65ae8b0",
-      "extraSize": 14026995
+      "extraSize": 14026995,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "four-waves",
@@ -397,7 +456,10 @@
       "worldSize": 551646,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "paste-battle",
@@ -424,7 +486,10 @@
       "worldSize": 547309,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "lil-bros-secret-world",
@@ -451,7 +516,10 @@
       "worldSize": 15018991,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "troll-mod-i-caught-my-family",
@@ -478,7 +546,10 @@
       "worldSize": 10001090,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "cliff-house",
@@ -505,7 +576,10 @@
       "worldSize": 2167322,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "little-wing",
@@ -532,7 +606,10 @@
       "worldSize": 868301,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "chomper",
@@ -559,7 +636,10 @@
       "worldSize": 797488,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "chatterbox",
@@ -586,7 +666,10 @@
       "worldSize": 3562801,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "bad-dog",
@@ -613,7 +696,10 @@
       "worldSize": 30141877,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "little-stars-daycare",
@@ -640,7 +726,10 @@
       "worldSize": 514491,
       "extraZip": "mc/mods/little-stars-daycare/extra.zip",
       "extraSha256": "94817f32abb8cc9389fe38959b22c27d578fc1e29c0b6052121244667565fe34",
-      "extraSize": 14034
+      "extraSize": 14034,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "mirror-me",
@@ -667,7 +756,10 @@
       "worldSize": 31486733,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     },
     {
       "id": "rich-baby",
@@ -694,7 +786,10 @@
       "worldSize": 980571,
       "extraZip": null,
       "extraSha256": null,
-      "extraSize": 0
+      "extraSize": 0,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0
     }
   ]
 }
