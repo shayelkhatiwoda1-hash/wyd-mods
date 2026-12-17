@@ -37,6 +37,14 @@
   ],
   "sets": [
     {
+      "name": "Storm Watch",
+      "mods": [
+        "storm-watch"
+      ],
+      "subtitle": "9 Weather Disasters, Cyclone Chaser \u0026 Chat Bubbles",
+      "image": null
+    },
+    {
       "name": "Giant House Seek",
       "mods": [
         "giant-house-seek"
@@ -208,6 +216,39 @@
   ],
   "mods": [
     {
+      "id": "storm-watch",
+      "name": "Storm Watch",
+      "version": "0.1.0",
+      "date": "2026-12-17",
+      "summary": "Normal survival weather-prank mod: one secret host unleashes 9 custom-VFX disasters (gale, earthquake, sinkhole, flood, meteors, lightning, blizzard, mega-tornado \u0026 twin twisters, erupting 50-block volcano + lava tide) while family drives the 4-seat Cyclone Chaser, uses 4 storm tools, and climbs to shut off the Storm Core. Includes Chat Bubbles 0.1.0, 14 custom SFX, and ready StormWatch survival world.",
+      "howTo": "Storm Watch 0.1.0 - Commands and Install Guide\n==============================================\n\nWhat is inside\n--------------\n- `Storm Watch 0.1.0.mrpack` (13 Fabric 1.21.4 mods: Storm Watch 0.1.0, bundled Chat Bubbles 0.1.0, Fabric API, e4mc, Figura, Fullbright, GeckoLib, HideName, WorldEdit, Borderless Fullscreen, Ok Zoomer, Flashback, Fabric Language Kotlin + prepared `StormWatch` survival save)\n- `storm-watch-0.1.0.jar`\n- `StormWatch-source-0.1.0.zip`\n- `StormWatch_Showcase_0.1.0.mp4` (60 FPS showcase, 1280x720 H.264 + AAC stereo)\n- `preview.jpg`, `hub_picture.jpg`, `showcase_verify.jpg`, `sheets/`\n\nHow to install \u0026 launch\n-----------------------\n1. Open the Modrinth App.\n2. Delete any older Storm Watch instance first if one exists.\n3. Click \"Create Profile\" -\u003e \"Import from file\" -\u003e select `Storm Watch 0.1.0.mrpack`.\n4. Launch the instance.\n   - Play on a NEW survival world (normal world generation) OR open the included `StormWatch` save.\n   - Everything builds and starts automatically (Act 0 stealth: no HUD, no items, no VFX until the Host triggers the storm).\n   - Invite friends together over e4mc (or LAN) as normal. Name tags are hidden by default (`hideNames: true`); press `G` to pick cast skins (`Smarty`, `Lil Bro`, `Daddy`, `Risky`, `Bully`, or `My Skin`).\n\nSecret Host Controls (invisible to non-hosts)\n---------------------------------------------\n- Press `P` to open the Host-only **Storm Console**:\n  - Target selector (`ALL`, `NEAREST`, or any online player)\n  - Mode switches: **Hybrid** (escalates automatically through all 9 stages over ~25 minutes), **Pause/Resume**, **Next Stage**, **Manual**, **Stop**, **Restore World** (rebuilds damaged terrain cleanly in budgeted batches)\n  - Individual triggers for all 9 disasters (`Gale`, `Quake`, `Sinkhole`, `Flood`, `Meteors`, `Lightning`, `Blizzard`, `Tornado`, `Twins`, `Volcano Dormant/Erupt/Core/Finale`)\n  - Quick actions: `Send Tornado Warning`, `Place Trigger Plate` (stone plate stealth trigger), `Spawn Cyclone Chaser`, `Drop Supply Crate`, `Give Storm Gear`\n\nVehicle \u0026 Survival Tools\n------------------------\n- **Cyclone Chaser** (4-seat armored storm truck): Right-click to board (cab or rear bed). Drive with `W A S D`. Driver presses `Space` (or right-clicks) to slam down **Ground Anchors** — makes the truck and all 4 riders immune to tornado suction, gale wind, hail, and lightning.\n- **Storm Radar:** Right-click to ping distance \u0026 direction to active tornadoes and the Volcano Storm Core.\n- **Storm Umbrella:** Right-click to open/close; cushions falls and shields from hail.\n- **Anchor Boots:** Equip in feet slot (or right-click) for 85% resistance to wind/tornado pull.\n- **Bunker Kit:** Right-click outdoors to erect an instant reinforced shelter shell around you.\n\nShutting Down the Storm (Finale)\n--------------------------------\nOnce the Volcano erupts (or unlocked via `Volcano Core`), climb up the volcano ridge to the glowing **Storm Core** and right-click it to trigger the Shockwave + Rainbow + Golden Sunrise finale and stop the storm. Run `Restore World` (`P` Console or `/storm restore`) to mend damaged terrain cleanly.\n\nHost / Admin Commands (`/storm` or `/stormwatch`)\n--------------------------------------------------\n(Only singleplayer owner, ops, or first dedicated-server joiner can run host commands. Cast skin commands work for anyone.)\n  /storm start                     Start Hybrid escalation\n  /storm pause                     Pause / resume Hybrid timer\n  /storm next                      Advance to next storm stage\n  /storm manual                    Switch to Manual prank mode\n  /storm stop                      Stop all active weather immediately\n  /storm restore                   Begin budgeted auto-repair of damaged terrain\n  /storm trigger \u003ckind\u003e [player]   Trigger: gale, quake, sinkhole, flood, meteor, lightning, blizzard, tornado, twins, volcano\n  /storm target \u003cALL|NEAREST|name\u003e Lock next disasters onto a player\n  /storm warning [minutes]         Show dramatic Tornado Warning banner\n  /storm plate                     Place stealth stone trigger plate at your feet\n  /storm chaser                    Deliver 4-seat Cyclone Chaser truck\n  /storm crate                     Air-drop emergency Supply Crate to target player\n  /storm gear [player]             Grant all 4 storm tools directly\n  /storm volcano dormant|erupt|core Grow volcano cone, erupt magma/lava tide, or unlock Storm Core\n  /storm finale                    Run Storm Core shutdown finale immediately\n  /storm cast                      Open Cast skin picker screen (also `G` key)\n  /storm skin \u003csmarty|lilbro|daddy|risky|bully|own\u003e\n  /storm names on|off              Toggle overhead player name tags\n  /storm reload                    Reload config/stormwatch.json\n\nConfig (`config/stormwatch.json`)\n---------------------------------\n- Real survival damage is ON (`knockouts: true` revives on the final heart nearby with 4 hearts so players keep survival gear during recording; change `\"knockouts\": false` for standard vanilla death screens).\n- All 9 disaster speeds, radii, durations, `hideNames`, `editsPerTick`, and keybinds (`P`, `G`) are configurable in `config/stormwatch.json`.\n\nBundled Chat Bubbles 0.1.0\n--------------------------\n- Chat Bubbles is pre-installed in this pack: typing in normal chat pops 3 black animated typing dots above your head; `/` commands never show typing dots; sent messages appear as stacked white comic bubbles even when HideName is on.\n- Commands: `/chatbubbles` (`/cb`), `config/chatbubbles.json`.",
+      "image": "mc/mods/storm-watch/picture.jpg",
+      "icon": null,
+      "tag": "Fabric 1.21.4",
+      "accent": "#22D3EE",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/storm-watch/storm-watch.jar",
+      "fileName": "storm-watch.jar",
+      "sha256": "628543308851c1b7b86012678f94b8605a3c64dd0872b70961fcd38c6e795693",
+      "size": 5096391,
+      "everyone": true,
+      "isNew": true,
+      "worldZip": "mc/mods/storm-watch/world.zip",
+      "worldSha256": "83e71ada0f6040ae60d2f9c6cc14efe0c1b30012887feca4c4cf1b6abf826246",
+      "worldName": "StormWatch",
+      "worldSize": 3625539,
+      "extraZip": "mc/mods/storm-watch/extra.zip",
+      "extraSha256": "2571592b3bbd101cb64634d50ba7a9330f6ec3f8a32d387ae6ad153786109616",
+      "extraSize": 90087,
+      "video": "mc/mods/storm-watch/showcase.mp4",
+      "videoSha256": "588dc2c2361c428d71dfb76b1b17df197f0e46ff43c536599bd295c3bd248a99",
+      "videoSize": 27035336,
+      "trelloList": null,
+      "trelloUrl": null
+    },
+    {
       "id": "giant-house-seek",
       "name": "Giant House Seek",
       "version": "0.1.0",
@@ -236,7 +277,9 @@
       "extraSize": 0,
       "video": "mc/mods/giant-house-seek/showcase.mp4",
       "videoSha256": "ed48235cf5e1e9c99e98ae1279ab48a78444c817d0b1a41dff5eed2f63a6f0c6",
-      "videoSize": 25973492
+      "videoSize": 25973492,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "plushie-panic",
@@ -267,7 +310,9 @@
       "extraSize": 0,
       "video": "mc/mods/plushie-panic/showcase.mp4",
       "videoSha256": "25ae0efaba2044f6a6df947c393006555b1c4a1a56834b957af5e463ccdc0b3e",
-      "videoSize": 26868820
+      "videoSize": 26868820,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "shrink-and-seek",
@@ -298,7 +343,9 @@
       "extraSize": 0,
       "video": "mc/mods/shrink-and-seek/showcase.mp4",
       "videoSha256": "e61ecd63ec2955d27584094346b86c0c08d95b1ef0571aba290054bae289153e",
-      "videoSize": 27286419
+      "videoSize": 27286419,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "dragon-school",
@@ -329,7 +376,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "limited-words",
@@ -360,7 +409,9 @@
       "extraSize": 5259405,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "e4mc-voice-bridge",
@@ -391,7 +442,9 @@
       "extraSize": 5259405,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "toybox-breakout",
@@ -422,7 +475,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "block-brawl",
@@ -453,7 +508,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "sand-baron",
@@ -484,7 +541,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "tall-family",
@@ -515,7 +574,9 @@
       "extraSize": 14026995,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "four-waves",
@@ -546,7 +607,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "paste-battle",
@@ -577,7 +640,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "lil-bros-secret-world",
@@ -608,7 +673,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "troll-mod-i-caught-my-family",
@@ -639,7 +706,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "cliff-house",
@@ -670,7 +739,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "little-wing",
@@ -701,7 +772,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "chomper",
@@ -732,7 +805,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "chatterbox",
@@ -763,7 +838,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "bad-dog",
@@ -794,7 +871,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "little-stars-daycare",
@@ -825,7 +904,9 @@
       "extraSize": 14034,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "mirror-me",
@@ -856,7 +937,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     },
     {
       "id": "rich-baby",
@@ -887,7 +970,9 @@
       "extraSize": 0,
       "video": null,
       "videoSha256": null,
-      "videoSize": 0
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null
     }
   ]
 }
