@@ -36,7 +36,7 @@
       "image": null
     },
     {
-      "name": "Portal Pranks",
+      "name": "Portal Gun Pranks",
       "mods": [
         "portalpranks"
       ],
@@ -48,7 +48,7 @@
       "mods": [
         "dragon-family"
       ],
-      "subtitle": null,
+      "subtitle": "Adopted by a DRAGON FAMILY in Whos Your Daddy!",
       "image": null
     }
   ],
@@ -82,7 +82,7 @@
     },
     {
       "id": "castawayisland",
-      "name": "Stranded 7 Days (Desert Island)",
+      "name": "Stranded 7 Days",
       "version": "0.4.1",
       "date": "2026-12-15",
       "summary": "Guided 7-day island survival: true curled-finger grips (axe, mallet, blueprint, stick, coconut, fish skewer), anchored FPS tools, falling palms, Fortnite building with walkable ramps, sand writing, skinned wildlife, infinite stamina, universal outfits, and Admin-safe F1–F8 keys.",
@@ -109,7 +109,7 @@
     },
     {
       "id": "portalpranks",
-      "name": "Portal Pranks",
+      "name": "Portal Gun Pranks",
       "version": "0.2.0",
       "date": "2026-12-11",
       "summary": "True hotbar Dual-Rift Portal Gun with live see-through portals to sky-drop, loop, bounce, shrink, or prank the family.",
@@ -217,7 +217,7 @@
     },
     {
       "id": "secretbases",
-      "name": "Secret Bases",
+      "name": "Top 5 Secret Bases",
       "version": "0.2.0",
       "date": "2026-12-11",
       "summary": "From the video: Top 5 Most SECRET Bases in Who\u0027s Your Daddy!",
@@ -244,7 +244,7 @@
     },
     {
       "id": "militarybunker",
-      "name": "Military Bunker",
+      "name": "100 Days Military Bunker",
       "version": "0.2.0",
       "date": "2026-12-11",
       "summary": "From the video: Surviving 100 Days in SECRET MILITARY BUNKER",
@@ -271,7 +271,7 @@
     },
     {
       "id": "wydhax-with-luckyblocks",
-      "name": "WYDHax with LuckyBlocks",
+      "name": "Giant Lucky Block",
       "version": "1.0.0",
       "date": "2026-12-10",
       "summary": "From the video: What\u0027s Inside Daddy\u0027s GIANT LUCKY BLOCK... Swaps with WYDHax: only one of the two can be on.",
@@ -325,7 +325,7 @@
     },
     {
       "id": "flood",
-      "name": "Flood",
+      "name": "Escape the Flood",
       "version": "0.7.0",
       "date": "2026-12-10",
       "summary": "From the video: We ESCAPED A FLOOD in Who\u0027s Your Daddy!",
@@ -379,7 +379,7 @@
     },
     {
       "id": "custom-house",
-      "name": "Custom House",
+      "name": "Smarty vs Daddy House",
       "version": "0.7.0",
       "date": "2026-12-10",
       "summary": "From the video: Smarty vs. Daddy CUSTOM HOUSE!",
@@ -406,7 +406,7 @@
     },
     {
       "id": "waterpark",
-      "name": "Waterpark",
+      "name": "Backyard Waterpark",
       "version": "0.5.1",
       "date": "2026-12-10",
       "summary": "From the video: I Built a WATERPARK in My Backyard..",
@@ -433,7 +433,7 @@
     },
     {
       "id": "coaster",
-      "name": "Coaster",
+      "name": "Backyard Roller Coaster",
       "version": "0.1.1",
       "date": "2026-12-10",
       "summary": "From the video: I Built a ROLLER COASTER in My Backyard..",
@@ -460,7 +460,7 @@
     },
     {
       "id": "grandma",
-      "name": "Grandma",
+      "name": "Grandma Mod",
       "version": "1.8.0",
       "date": "2026-12-10",
       "summary": "A Daddy-team player plays as a grumpy Grandma.",
@@ -514,7 +514,7 @@
     },
     {
       "id": "color-swap",
-      "name": "Color Swap",
+      "name": "We Swapped Colors",
       "version": "0.3.0",
       "date": "2026-12-09",
       "summary": "A swapper machine that recolours players, props and rooms.",
@@ -541,7 +541,7 @@
     },
     {
       "id": "tiny-base",
-      "name": "Tiny Base",
+      "name": "Secret Tiny Base",
       "version": "0.2.2",
       "date": "2026-12-09",
       "summary": "Shrink down and build a secret tiny base inside the house.",
@@ -568,7 +568,7 @@
     },
     {
       "id": "secure-house",
-      "name": "Secure House",
+      "name": "Most Secure House",
       "version": "0.3.2",
       "date": "2026-12-09",
       "summary": "Lock down the house: cameras, alarms and traps to keep the baby safe.",
@@ -595,7 +595,7 @@
     },
     {
       "id": "elements",
-      "name": "Elements",
+      "name": "Elemental Powers",
       "version": "1.0.0",
       "date": "2026-12-09",
       "summary": "Five elemental powers to throw around the house.",
@@ -649,7 +649,7 @@
     },
     {
       "id": "fake-world",
-      "name": "Fake World",
+      "name": "Trapped in a Fake World",
       "version": "0.3.1",
       "date": "2026-12-09",
       "summary": "Troll one player from a panel: the sky breaks into code and the yard loops.",
@@ -703,7 +703,7 @@
     },
     {
       "id": "invisibility",
-      "name": "Invisibility",
+      "name": "Invisible Hide \u0026 Seek",
       "version": "0.1.7",
       "date": "2026-12-09",
       "summary": "Turn invisible and sneak around the house.",
@@ -730,7 +730,7 @@
     },
     {
       "id": "eating-world",
-      "name": "Eating World",
+      "name": "Eating Daddy\u0027s World",
       "version": "0.8.1",
       "date": "2026-12-09",
       "summary": "Smarty grows as he eats, from crumbs up to the whole map.",

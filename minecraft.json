@@ -37,15 +37,15 @@
   ],
   "sets": [
     {
-      "name": "Plushie Panic",
+      "name": "We Turned Into Toys",
       "mods": [
         "plushie-panic"
       ],
-      "subtitle": "Toys Escape the Giant Toy Story House",
+      "subtitle": "We Turned Into TOYS in Minecraft!",
       "image": null
     },
     {
-      "name": "Shrink \u0026 Seek",
+      "name": "Tiny Hide \u0026 Seek",
       "mods": [
         "shrink-and-seek"
       ],
@@ -57,7 +57,7 @@
       "mods": [
         "dragon-school"
       ],
-      "subtitle": "9 Elemental Dragons \u0026 Royal Academy",
+      "subtitle": "Dragon School (9 Elemental Dragons)",
       "image": null
     },
     {
@@ -70,7 +70,7 @@
       "image": null
     },
     {
-      "name": "Escape the Giant House",
+      "name": "Tiny Toy Escape",
       "mods": [
         "toybox-breakout"
       ],
@@ -78,11 +78,11 @@
       "image": null
     },
     {
-      "name": "Block Brawl",
+      "name": "One Elemental Block",
       "mods": [
         "block-brawl"
       ],
-      "subtitle": "Elemental Sky Islands PvP",
+      "subtitle": "Surviving One Elemental Block",
       "image": null
     },
     {
@@ -94,27 +94,27 @@
       "image": null
     },
     {
-      "name": "Adopted by the Tallest Family",
+      "name": "Tallest Family",
       "mods": [
         "tall-family"
       ],
-      "subtitle": "Grow from Tiny Baby to Giant",
+      "subtitle": "Adopted by the Tallest Family",
       "image": null
     },
     {
-      "name": "Elemental Tsunami Survival",
+      "name": "Elemental Tsunami",
       "mods": [
         "four-waves"
       ],
-      "subtitle": "4 Elemental Waves vs Bunker",
+      "subtitle": "Elemental Tsunami vs Doomsday Bunker",
       "image": null
     },
     {
-      "name": "Auto-Build Cheat Battle",
+      "name": "Auto-Build Cheat",
       "mods": [
         "paste-battle"
       ],
-      "subtitle": "Cheating with Auto-Build",
+      "subtitle": "Cheated with Auto-Build in Build Battle",
       "image": null
     },
     {
@@ -126,11 +126,11 @@
       "image": null
     },
     {
-      "name": "Trolling My Hacker Family",
+      "name": "Caught My Family Hacking",
       "mods": [
         "troll-mod-i-caught-my-family"
       ],
-      "subtitle": "Caught My Family Hacking",
+      "subtitle": "Trolling My Hacker Family",
       "image": null
     },
     {
@@ -158,11 +158,11 @@
       "image": null
     },
     {
-      "name": "Talking Mobs",
+      "name": "Making Mobs Talk",
       "mods": [
         "chatterbox"
       ],
-      "subtitle": "Making Mobs Talk to Troll Family",
+      "subtitle": "I Made Mobs Talk to Troll Family",
       "image": null
     },
     {
@@ -170,15 +170,15 @@
       "mods": [
         "bad-dog"
       ],
-      "subtitle": "Playing as a Realistic Dog",
+      "subtitle": "Pretended to Be a Realistic Dog",
       "image": null
     },
     {
-      "name": "Baby Smarty Daycare",
+      "name": "Baby Smarty\u0027s Fangirl",
       "mods": [
         "little-stars-daycare"
       ],
-      "subtitle": "Baby Smarty\u0027s Crazy Fangirl",
+      "subtitle": "Baby Smarty Has a Crazy Fangirl",
       "image": null
     },
     {
@@ -201,7 +201,7 @@
   "mods": [
     {
       "id": "plushie-panic",
-      "name": "Plushie Panic",
+      "name": "We Turned Into Toys",
       "version": "0.1.0",
       "date": "2026-12-17",
       "summary": "Normal-sized 1x Plushie Toys wake up inside a colossal 44-65b-tall Giant Toy Story Mega-House: dodge 8x Giant Kid, 10x Giant Mom, and playable 8-part Paws the Cat (all real players, 0 NPCs), press 5 Plush Sheep for Keycards, and unlock the 20x36 front door. Includes 15 custom SFX and ready world.",
@@ -232,7 +232,7 @@
     },
     {
       "id": "shrink-and-seek",
-      "name": "Shrink \u0026 Seek",
+      "name": "Tiny Hide \u0026 Seek",
       "version": "0.1.0",
       "date": "2026-12-16",
       "summary": "Hide and seek across 6 custom-sky Smarty Town arenas at seven sizes - 0.08x ant hiders vs a 4.0x Giant Seeker, with Giant Stomp, auto-repaired block breaking, Glow Ping, live Polaroid Evidence cards, Mailbox finale, 11 custom SFX, zero damage, and no NPCs.",
@@ -356,7 +356,7 @@
     },
     {
       "id": "toybox-breakout",
-      "name": "Escape the Giant House",
+      "name": "Tiny Toy Escape",
       "version": "0.1.1",
       "date": "2026-12-15",
       "summary": "Play as tiny 0.2x toys escaping the Giant house past Paws the cat, from the dollhouse to the Shrink Ray in the backyard.",
@@ -387,7 +387,7 @@
     },
     {
       "id": "block-brawl",
-      "name": "Block Brawl",
+      "name": "One Elemental Block",
       "version": "0.2.2",
       "date": "2026-12-15",
       "summary": "3-minute elemental PvP brawl across 5 sky islands with abilities, airship raids, supply crates, and shrinking storm border.",
@@ -449,7 +449,7 @@
     },
     {
       "id": "tall-family",
-      "name": "Adopted by the Tallest Family",
+      "name": "Tallest Family",
       "version": "0.2.0",
       "date": "2026-12-15",
       "summary": "Grow from tiny baby to giant height across adoption, obstacle courses, and tall-family challenges (includes furniture pack).",
@@ -480,7 +480,7 @@
     },
     {
       "id": "four-waves",
-      "name": "Elemental Tsunami Survival",
+      "name": "Elemental Tsunami",
       "version": "0.3.0",
       "date": "2026-12-15",
       "summary": "Defend Square Valley against 4 elemental tsunami waves with shop gear, boss fights, and doomsday bunkers.",
@@ -511,7 +511,7 @@
     },
     {
       "id": "paste-battle",
-      "name": "Auto-Build Cheat (Build Battle)",
+      "name": "Auto-Build Cheat",
       "version": "0.1.2",
       "date": "2026-12-15",
       "summary": "Build Battle twist with the Blockle web-style instant structure catalog and Paste Wand.",
@@ -573,7 +573,7 @@
     },
     {
       "id": "troll-mod-i-caught-my-family",
-      "name": "Trolling My Hacker Family",
+      "name": "Caught My Family Hacking",
       "version": "0.1.1",
       "date": "2026-12-15",
       "summary": "Prank your family on Family Survival with secret troll powers and hidden traps.",
@@ -666,7 +666,7 @@
     },
     {
       "id": "chomper",
-      "name": "Baby Bloop (Sea Monster)",
+      "name": "Baby Bloop",
       "version": "0.1.1",
       "date": "2026-12-15",
       "summary": "Play as baby sea monster Chomper underwater with ocean friends, submarine builds, and tricks.",
@@ -697,7 +697,7 @@
     },
     {
       "id": "chatterbox",
-      "name": "Talking Mobs",
+      "name": "Making Mobs Talk",
       "version": "0.1.3",
       "date": "2026-12-15",
       "summary": "Make mobs talk in voice/chat to troll your family and stage scripted pranks.",
@@ -759,7 +759,7 @@
     },
     {
       "id": "little-stars-daycare",
-      "name": "Baby Smarty Daycare",
+      "name": "Baby Smarty\u0027s Fangirl",
       "version": "0.1.0",
       "date": "2026-12-15",
       "summary": "Play as daycare toddlers with naps, snacks, playroom chores, and Figura teacher \u0026 baby avatars.",
