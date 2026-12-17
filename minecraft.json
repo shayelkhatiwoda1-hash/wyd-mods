@@ -37,6 +37,14 @@
   ],
   "sets": [
     {
+      "name": "Plushie Panic",
+      "mods": [
+        "plushie-panic"
+      ],
+      "subtitle": "Toys Escape the Giant Toy Story House",
+      "image": null
+    },
+    {
       "name": "Shrink \u0026 Seek",
       "mods": [
         "shrink-and-seek"
@@ -191,6 +199,36 @@
     }
   ],
   "mods": [
+    {
+      "id": "plushie-panic",
+      "name": "Plushie Panic",
+      "version": "0.1.0",
+      "date": "2026-12-17",
+      "summary": "Normal-sized 1x Plushie Toys wake up inside a colossal 44-65b-tall Giant Toy Story Mega-House: dodge 8x Giant Kid, 10x Giant Mom, and playable 8-part Paws the Cat (all real players, 0 NPCs), press 5 Plush Sheep for Keycards, and unlock the 20x36 front door. Includes 15 custom SFX and ready world.",
+      "howTo": "PLUSHIE PANIC (v0.1.0) — COMMANDS \u0026 INSTALL GUIDE\nMinecraft 1.21.4 Fabric\n\n========================================================================\n1. INSTALL (MODRINTH APP — RECOMMENDED)\n========================================================================\n1. Open the Modrinth App.\n2. Click the \"+\" (Create / Import) button -\u003e \"Import from file\".\n3. Select \"Plushie Panic 0.1.0.mrpack\".\n4. Let Modrinth install Minecraft 1.21.4, Fabric Loader 0.20.1, the 11\n   linked mods, PlushiePanic-0.1.0.jar, and the pre-built world save\n   (\"PlushiePanic\").\n5. Launch the instance, open Singleplayer, and join \"PlushiePanic\".\n   No setup commands, operator permissions, or resource pack steps\n   are needed.\n\nBundled 11 Modrinth mods:\n  - Fabric API, Fabric Language Kotlin, e4mc, Figura, Fullbright,\n    GeckoLib, HideName, WorldEdit, Borderless Fullscreen, OK Zoomer,\n    Flashback.\n\n========================================================================\n2. MULTIPLAYER (e4mc / LAN)\n========================================================================\n- Host: Join \"PlushiePanic\" -\u003e press Esc -\u003e \"Open to LAN\" -\u003e e4mc prints\n  a shareable join address for your cast (2 to 6 real players).\n- Everyone spawns in the Giant Nursery inside the open Toy Box as a\n  1.0x Plushie Toy (0 NPCs, 0 player damage, 0 global character chat).\n- Press G at any time to choose roles and cast skins.\n\n========================================================================\n3. ROLES \u0026 SCALES (Press G -\u003e Cast Screen)\n========================================================================\n- Plushie Toy (1.0x)\n  Normal size inside the 44-to-65-block-tall Giant Toy Story house.\n  Hunt down the 5 Plush Sheep (Pink in Bedroom, Yellow in Living Room,\n  Blue in Kitchen, Green in Garage, Orange in Basement), right-click each\n  sheep\u0027s button for its keycard, slot all 5 into the Front-Door Keypad,\n  and run into the sunlit yard to escape.\n\n- Giant Kid (8.0x) \u0026 Giant Mom (10.0x)\n  Tower over the house, step over furniture, and reach across rooms.\n  Right-click a Toy with the Toy Grabber to scoop it into your hand.\n  Right-click again near the Kitchen Timeout Sink or Bedroom Toy Box\n  to drop the Toy inside (or anywhere else to put it down).\n\n- Paws the Cat (5.0f articulated 8-part model / 2.4x hitbox)\n  A real player turned into the sculpted 8-part Paws cat.\n  Left-click to swat Toys back toward the Toy Box, Shift to sit and\n  purr, press V to meow/chirp, and watch out for Meef Steak bait on\n  the floor.\n\nCast Skins on G: Own Skin, Smarty, Lil Bro, Daddy, Risky, Bully.\n\n========================================================================\n4. CONTROLS \u0026 INTERACTIONS\n========================================================================\n  G             Open the Cast Screen (Role, Skin, Lights Out, Lid, Reset)\n  V             Voice action (Toy squeak, Paws meow / chirp)\n  Right-Click   - Plush Sheep button -\u003e pop Keycard (1..5)\n                - Front-Door Keypad -\u003e slot collected Keycards (unlocks door)\n                - Dress-Up Box (Playhouse) -\u003e cycle Mom Wig -\u003e Baby Bib -\u003e Off\n                - Bedroom Light Switch lever -\u003e toggle Day / Lights Out\n                - Giant Toy Grabber -\u003e scoop / place carried Toy\n                - Toss Meef Steak (cat bait)\n  Left-Click    Paws Cat swat attack (knocks Toys toward Toy Box, 0 damage)\n  Shift (Sneak) Paws sits \u0026 purrs / Carried Toy wriggles free from Giant\n\n========================================================================\n5. /plushie COMMANDS\n========================================================================\nAnyone:\n  /plushie                             Show command summary\n  /plushie help                        Show command summary\n  /plushie cast                        Open/sync the Cast Screen\n  /plushie role toy|kid|mom|cat        Pick your role\n  /plushie skin own|smarty|lilbro|daddy|risky|bully   Pick your skin\n  /plushie lights [day|night|toggle]   Toggle interior Lights Out\n  /plushie lid [open|shut|toggle]      Toggle the Bedroom Toy Box lid\n\nHost (Singleplayer Owner / Operator):\n  /plushie reset                       Reset cards, keypad, door, spawns\n                                       (keeps everyone\u0027s current role/skin)\n  /plushie tp \u003cplace\u003e                  Teleport to any of the 15 room spots\n  /plushie give wings|rockets|steak|scoop [player]\n  /plushie keycard 1|2|3|4|5|all       Grant keycard(s) for filming\n  /plushie door open                   Open the front door manually\n  /plushie names on|off                Show/hide player overhead name tags\n  /plushie role \u003crole\u003e \u003cplayer\u003e        Assign another player\u0027s role\n  /plushie skin \u003cskin\u003e \u003cplayer\u003e        Assign another player\u0027s skin\n  /plushie build                       Rebuild the giant house geometry\n  /plushie reload                      Reload config/plushiepanic.json\n  /plushie test                        Run the in-world server SelfTest\n\nConfig file:\n  \u003cinstance\u003e/config/plushiepanic.json\n\n========================================================================\n6. TROUBLESHOOTING\n========================================================================\n- Starting another take: Run /plushie reset (or click Reset on the G\n  screen) to put keycards back in the sheep, close the front door,\n  restore daylight, and send everyone back to start while keeping roles\n  and skins.\n- Stuck in dark Night Mode: Press G -\u003e toggle Lights On, flip the\n  Bedroom wall switch, or run /plushie lights day.\n- Toy Box lid shut during setup: Run /plushie lid open or press G.\n- Figura outfits: Plushie Panic keeps CastScreen previews at 1.0x and\n  has been tested alongside Figura 0.1.6+1.21.4.",
+      "image": "mc/mods/plushie-panic/picture.jpg",
+      "icon": null,
+      "tag": "Fabric 1.21.4",
+      "accent": "#FF4FA3",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/plushie-panic/PlushiePanic.jar",
+      "fileName": "PlushiePanic.jar",
+      "sha256": "2610614bba648e0fd353d3b0c12d1643353ae1f899aa62c85be1090f1e5d7603",
+      "size": 1196109,
+      "everyone": true,
+      "worldZip": "mc/mods/plushie-panic/world.zip",
+      "worldSha256": "1b94ed4861b5ad4ee99d4c9f071e01102df17d5b8d716569e524c470370bf01b",
+      "worldName": "PlushiePanic",
+      "worldSize": 926470,
+      "extraZip": null,
+      "extraSha256": null,
+      "extraSize": 0,
+      "video": "mc/mods/plushie-panic/showcase.mp4",
+      "videoSha256": "25ae0efaba2044f6a6df947c393006555b1c4a1a56834b957af5e463ccdc0b3e",
+      "videoSize": 26868820
+    },
     {
       "id": "shrink-and-seek",
       "name": "Shrink \u0026 Seek",
