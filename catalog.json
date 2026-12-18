@@ -12,6 +12,22 @@
   },
   "sets": [
     {
+      "name": "Daddy is SICK and Needs HELP in Who's Your Daddy",
+      "mods": [
+        "daddy-is-sick"
+      ],
+      "subtitle": "Press H to go home and B to drop the banana peel.",
+      "image": null
+    },
+    {
+      "name": "I Built MY OWN CITY in Who's Your Daddy!",
+      "mods": [
+        "my-own-city"
+      ],
+      "subtitle": "Build a city, meet your neighbors and drive through town.",
+      "image": null
+    },
+    {
       "name": "Realistic Dog video",
       "mods": [
         "realistic-dog"
@@ -61,6 +77,64 @@
     }
   ],
   "mods": [
+    {
+      "id": "daddy-is-sick",
+      "name": "Daddy is SICK and Needs HELP in Who's Your Daddy",
+      "version": "0.6.1",
+      "date": "2026-12-18",
+      "summary": "Drop a banana peel at home, help Daddy after his tumble, run the hospital equipment and sign his cast with crayons.",
+      "howTo": "Daddy is SICK and Needs HELP in Who's Your Daddy\n\nVersion 0.6.1\n\nStart a visit\n\nClose the game. In a separate Who's Your Daddy Remake copy with BepInEx 6 IL2CPP, place the supplied hospital DLL in Remake/BepInEx/plugins. Replace the previous DaybreakMedical DLL if upgrading. Keep one copy of the plugin and leave other gameplay mods out. Run the city mod separately. Every player in a private session needs the same build and matching settings.\n\nOpen Custom Lobbies and create a room with a required code on the normal house map. Start the round. If rehearsing alone, the host can use F6 to start the countdown. Play as Baby for an automatically reclining Daddy. If you join as Daddy, you are the patient. Walk to your bed and press V to rest. The hospital appears on entering play.\n\nThe banana peel\n\n1. Press H to go home. Each player chooses when to travel. Meet downstairs in an open room.\n2. Face a clear patch of floor and press B. One shared peel lands about a step and a half ahead of you. Only Daddy can slip.\n3. Walk Daddy across it. If you are playing alone as Baby, stand near the peel and press F to call Daddy over. Watch his foot skid, his arms swing out and his hand cradle the sore arm. The slip costs no health and leaves your camera alone.\n4. Press H when you want to visit the hospital. Daddy gets his cast there. F4 then 5 takes you to his room. To repeat the slip, go home and press B again after he gets up. F8 resets the case and clears the peel and ink.\n\nThe house visit is optional. The host can tune the throw distance, peel scale, trip distance and cast fit with PeelThrowMetres, PeelScale, SlipReach and ContouredRadius in the config.\n\nA round of care\n\n1. Walk under the main canopy to reception and press F to check in. F4 opens a directory with eight travel destinations. Pick a number or click a destination.\n2. Follow the aqua route to Daddy’s room, or use F4 then 5. Press F at the foot of the bed for the temperature. As Baby, press V for a bedside view and again to return. G opens or closes the privacy curtains.\n3. Stand on the monitor side of the bed and press F for the heartbeat. Cross to the pump on the opposite side and press F to start the IV. Watch the action label at the bottom as you move.\n4. At violet Imaging, press F by the scanner and give the table six seconds to finish its scan. Try the X-ray viewer and overhead light in the exam area.\n5. Pick up soup at the cafe counter with F. It goes to Daddy automatically. Once the temperature, pulse, scan, IV and soup are done, look for the fever and sweat to clear and the heart rate to settle.\n6. Sign the cast whenever you like. Stand near Daddy, press C and drag the crayon with the left mouse button. Choose colors with 1–6 or Tab, erase with the right button and clear with Backspace. Click Done or press C again. The drawing stays on the cast after Daddy gets up.\n\nAt a portable monitor or crash cart, press F to display the live traces. The nearest device is named in the prompt. Try the ultrasound cart in Imaging, a ward pump, the overhead lamps in triage and the computers behind the counters. Use F again to switch back. The juice machines dispense a can and the café machine pours cocoa. Press F again to reset for the next visitor.\n\nTry F at the ambulance for the lights, by the stretcher to roll it between the bay and triage, or at the lift to reach the gallery. The ambulance stays parked. The ground floor and gallery are playable. The upper window bands are architectural scenery.\n\nFilm another take\n\nF7 toggles the hospital overlay. The host can press F8 to start a new case and clear the drawing. Recovery leaves everyone free to keep playing. Settings are created under BepInEx/config/com.smarty.daybreakmedical.cfg. Leave TestKeys off for normal play. Solo testing does not verify synchronization between two machines.",
+      "image": "mods/daddy-is-sick/picture.png",
+      "icon": null,
+      "tag": null,
+      "accent": "#54DFCA",
+      "file": "mods/daddy-is-sick/DaybreakMedical.dll",
+      "fileName": "DaybreakMedical.dll",
+      "sha256": "2cc3dda977a2b36c152153b5f91483bf9baba09df0258c8ffc461abe9b6d3060",
+      "size": 8634880,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.daybreakmedical",
+      "replaces": null,
+      "folder": null,
+      "video": "mods/daddy-is-sick/showcase.mp4",
+      "videoSha256": "06e898f8d6e6c048bb933e985edbd54f7ad48ddb7cde5d38aba7527b3bf06670",
+      "videoSize": 14125724,
+      "trelloList": null,
+      "trelloUrl": null
+    },
+    {
+      "id": "my-own-city",
+      "name": "I Built MY OWN CITY in Who's Your Daddy!",
+      "version": "0.5.1",
+      "date": "2026-12-18",
+      "summary": "Build streets as a giant, keep 40 neighbors happy, then shrink back to normal size for rides, driving and baby chaos.",
+      "howTo": "I Built MY OWN CITY in Who's Your Daddy!\n\nVersion 0.5.1\n\nA private sandbox for Who's Your Daddy. Build an island skyline with friends, switch back to the street and explore what you built.\n\nStart a round\n\n1. Close the game. Each player uses the same city build and config on the Remake version with BepInEx 6 IL2CPP. Put one copy of the supplied DLL in that copy's Remake/BepInEx/plugins. Replace the previous SkylineBay DLL if upgrading. Keep other gameplay mods out of the same session. The hospital is a separate mod.\n2. Start Who's Your Daddy normally. Create a private custom lobby with a required room code. Start the ordinary house map. For a solo rehearsal the host can use F6 in the lobby to begin the countdown.\n3. The mod moves you to a buildable coastal island in that round. The host begins in giant mode. Friends start on the ground and can join the build with F5. Use the cast skin menu separately to wear Smarty's headphones. The giant uses the player's currently loaded skin.\n\nFirst city\n\nThe default island has 40 × 40 lots, 480 metres across. Drag a road across the island. Paint another road across that one. Junctions and lane markings adapt when you add or erase neighbouring tiles. Use the numbered toolbar to add homes and bakeries. A mint outline marks an available lot. Red means it's occupied, in use or locked.\n\n| Control | Builder |\n| --- | --- |\n| WASD and Shift | Pan and pan faster |\n| Wheel, Q / E, T | Zoom, orbit and switch to a steep overhead view |\n| Left click or drag | Place a lot or paint roads |\n| Right click or drag | Erase |\n| R | Rotate a placed lot or change the preview on open land |\n| U | Upgrade a house, store or tower up to three levels |\n| Z | Undo the last shared edit as host |\n| [ and ] | Cycle available tools |\n| F5 | Land beside the lot under your pointer at original player size |\n| F4 | Open the City Desk |\n| F7 | Hide the mod's overlays and preview for filming |\n\nClick either row of the toolbar, or use the bracket keys to cycle all 20 tools. The first eleven also have shortcuts from 1 through 9, then 0 and minus. The order is road, cottage, bakery, park, square, roundabout, Sunstone tower, glass tower, garage, Skywheel and Beacon.\n\nEarn growth by building on fresh lots and upgrading them. Growth remembers the highest level reached on each lot, even after an erase. Roads and roundabouts cost nothing and do not earn points. Stadium and Splash are available immediately. At 4 growth, add Sunstone, Carousel, Concert and Windmill. At 8, add the glass tower, garage, jump and drop tower. At 12, add Skywheel, Beacon, Rocket and Airship. The host can unlock all pieces with Free build.\n\nKeep your neighbors happy\n\nBuild a cottage beside a road. Two people move in. Each cottage upgrade adds another resident. The Sunstone and glass towers hold larger households. The default city has room for 40 active residents. The limit is adjustable from 4 to 64. Central addresses fill first when the town is crowded.\n\nPress N for food, rest, fun and friends. Watch the meter and the request below it. Roads need to touch a side of each lot and link the homes and destinations. A diagonal corner alone does not connect them. A short walk helps. Rotate each front door toward the street for the best views.\n\n- Food comes from bakeries. Add stores around the neighborhood.\n- Rest comes from going home.\n- For fun, build a park, a ride, a stadium or a splash park.\n- A plaza helps friends meet. Parks, concerts, splash parks, the carousel and stadium support both friends and fun.\n- A burst hydrant stresses nearby neighbors. Use X to clean up. At street level, approach a resident and press J to say hello. They wave back and get a boost to their friends meter. Press N nearby to see that person's needs.\n\nResidents choose their own walks. Give them time to arrive. With at least two residents, meet all four needs on the road network and raise average happiness to 60%, 72% and 84%. Each medal adds one growth point. You can keep playing after the third medal.\n\nThe game supplies the Daddy, Mommy and Baby character models, hats and outfits. Some children wear the current Baby look when available. The city chooses a different mix for new plans. A character design can repeat. Everyone in the lobby should use matching cast skin resources.\n\nStreet play\n\n- Press Y to cruise on foot in the direction you look. Hold Shift for a faster tour. Press Y again or use WASD to take over.\n- Use F in front of a building to start a delivery. Follow the gold marker and bring the parcel there on foot or by car. Completing the trip earns one growth point.\n- Press V to call your roadster. Approach the car and press F to drive or join another player's car. Use WASD to drive, Shift to boost, Space to brake, H for a double beep, and Q / E to look around. F gets you out again.\n- B opens a hydrant and scatters beach balls and cones. Kick a ball with F, run through the cones or drive through the party. Use X nearby to tidy it up and earn another growth point. One block party can run at a time.\n- Press F at the Skywheel or Beacon. Orbit the Skywheel with Q / E or walk around the Beacon deck. Use F again to return to the pavement.\n- Use F on the teacups, rocket, drop tower or airship to board. Orbit with Q / E. Leave with F. The rides run continuously.\n- Press F in the stadium to shoot from your position. Line up with the centre for a goal. Activate the stage lights, splash jets or windmill with F.\n- Place a jump with open space on both sides. On foot, press F on the ramp to line up your car, then hold W. Brake after landing.\n- Return to giant mode with F5. Your edited city stays in place.\n\nKeep the city\n\nIn F4 the host can save or load a plan, cycle daylight, fill a sample district, undo and clear the grid. Click a second time within three seconds to confirm a save, load, replacement or reset. Save before leaving the round. A new round begins with a blank grid. Use Load saved skyline to continue.\n\nThe host file is BepInEx/config/SkylineBay.json with a previous-save backup ending in .bak. A save contains lots, levels, orientation, lighting, earned growth, the free-build switch, the resident appearance seed, needs and medals. Walks restart at home on load. Expanding to a wider grid starts fresh needs at the relocated addresses. Cars, passengers and active deliveries last for the round. Smaller saves load in the centre of a larger grid. Larger saves require a grid at least as wide as the save. The City Desk's house button takes you back to your normal house spawn without clearing the plan.\n\nKey bindings and tuning live in BepInEx/config/com.smarty.skylinebay.cfg. Keep TestKeys = false for play. All players should match the map origin, grid, lot width and Photon settings. Match ResidentLimit and NeedsSpeed as well. Default event numbers are 121 through 123.",
+      "image": "mods/my-own-city/picture.png",
+      "icon": null,
+      "tag": null,
+      "accent": "#FFBF50",
+      "file": "mods/my-own-city/SkylineBay.dll",
+      "fileName": "SkylineBay.dll",
+      "sha256": "8be9ee3f589d8a23c3fed4dc968f5d2e0c0eb33aa633c8843ad6d2117010730f",
+      "size": 16990208,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.skylinebay",
+      "replaces": null,
+      "folder": null,
+      "video": "mods/my-own-city/showcase.mp4",
+      "videoSha256": "1675ba4f0f3c012f9202b45d21cc048aeaaa54ec9e87b8bd91cbce463e5a2d8f",
+      "videoSize": 22682906,
+      "trelloList": null,
+      "trelloUrl": null
+    },
     {
       "id": "realistic-dog",
       "name": "Good Boy / Bad Dog",
