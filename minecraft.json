@@ -37,6 +37,14 @@
   ],
   "sets": [
     {
+      "name": "Chroma Clash",
+      "mods": [
+        "chroma-clash"
+      ],
+      "subtitle": "Color War in Minecraft — Head-Only Cubes, Live Minimap, Open-Air Stadium \u0026 4 Mountain Landmarks!",
+      "image": "mc/mods/chroma-clash/picture.jpg"
+    },
+    {
       "name": "We Left Lil Bro Home Alone",
       "mods": [
         "house-watch"
@@ -255,6 +263,40 @@
     }
   ],
   "mods": [
+    {
+      "id": "chroma-clash",
+      "name": "Chroma Clash",
+      "version": "0.1.0",
+      "date": "2026-12-23",
+      "summary": "Competitive Color War in Fabric 1.21.4! Head-only glossy player cubes race across a 160x160 white arena inside an open-air Championship Stadium surrounded by alpine mountains \u0026 4 iconic landmarks. Features live top-right minimap, loop flood-fill, 5 wall upgrades (Speed, 2X, Clones, Paint Crystals, Max Speed), 0% absorption, Mega Paint Drop, Figura Fix, Carry On, Woodwalkers, Fresh Moves/Animations \u0026 Complementary Unbound shaders.",
+      "howTo": "CHROMA CLASH 0.1.0 - HOW TO PLAY (Minecraft 1.21.4, Fabric)\n\nINSTALL\n1. In the Smarty Mod Hub, pick Chroma Clash and click Install (under Smarty 1.21.4). Close Minecraft first.\n2. The Hub gives you 29 of the 30 mods, the two Fresh resource packs, the shader and the ready world.\n3. Left out of the Hub download (file size limit / licence): Physics Mod 3.0.23 and the Patrix 32x Basic resource pack. The game works without them. To get them, add them in Modrinth, or import the full \"Chroma Clash 0.1.0.mrpack\" as its own instance.\n4. The Hub never overwrites your options.txt, iris.properties or existing config files. So check once:\n   - Options \u003e Resource Packs: turn on Fresh Animations and Fresh Moves (Fresh Moves on top).\n   - Options \u003e Video Settings \u003e Shader Packs: ComplementaryReimagined_r5.10.1, style 4.\n   - Had an older Chroma Clash jar? Set \"wallTopY\": 69 and \"barrierTopY\": 88 in config\\chromaclash.json, then /cc reload and /cc build.\n\nSTART\n1. Singleplayer \u003e open the world ChromaClash. The stadium is already built.\n2. Set render distance to 16 so all four mountain landmarks show.\n3. You spawn as a head-only cube in the north-west Red corner.\n4. Type /cc start, or press H for the host panel. To play alone: /cc bots 3\n\nPLAY\n- Walk to paint. Walk a loop back to your own colour and the inside fills.\n- Press the button on your corner board when your team has enough floor:\n    5%  Speed Boost\n    20% Block Multiplier (paint 2 wide)\n    40% Clones\n    60% Paint Crystals (right-click to throw a splash)\n    80% Max Speed Boost\n- A team with no floor left is absorbed. Nobody dies; within 10 seconds you can pick a team with J.\n- Mega Paint Drop: host panel or /cc megadrop [colour].\n- Last team standing, or first to 100%, wins.\n\nKEYS\nH  Host panel (host only)\nJ  Cast, team and cube screen\nN  Name tags on / off\nM  Team standings (hold)\nThe live minimap is top right. /cc help lists all commands (/cc status, team, start, stop, reset, build, cube, bots, megadrop, upgrade unlock, give, time day|sunset, names, reload).\n\nFriends join through Open to LAN or the e4mc link. Everyone needs the mod.\nCareful: /cc build replaces everything within 235 blocks of 0, 64, 0.\n\nKNOWN MINOR NOTES\n- The held Paint Crystal is slightly cut off at 1280x720.\n- Bots can look wide and flat from some angles.\n- The Mega Drop beam looks faint from far away, and the small board labels are low contrast.\n- Not yet tested: two or more real players, and hearing the sounds in a live session.",
+      "image": "mc/mods/chroma-clash/picture.jpg",
+      "icon": null,
+      "tag": null,
+      "accent": "#EF4444",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/chroma-clash/chromaclash.jar",
+      "fileName": "chromaclash.jar",
+      "sha256": "89e5f9dac9cafc245d5f2ebaa0a421f21a21886658e864896ca544c97276f9a0",
+      "size": 1198252,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "worldZip": "mc/mods/chroma-clash/world.zip",
+      "worldSha256": "b69cc733ab9ae475ba46a95fa270312ed8813a5e3ed082d9bb5fce083c61768f",
+      "worldName": "ChromaClash",
+      "worldSize": 8058712,
+      "extraZip": "mc/mods/chroma-clash/extra.zip",
+      "extraSha256": "929978b85aebb6a2b018ff49f74f6bdda2f31f045cc79f2d0bb0211c2aaed589",
+      "extraSize": 17243685,
+      "video": "mc/mods/chroma-clash/showcase.mp4",
+      "videoSha256": "2d4ef1d813a12770a6a2d633a196e15aed1204e89e598a4e9c7d3e516e9be3d1",
+      "videoSize": 11540795,
+      "trelloList": null,
+      "trelloUrl": null
+    },
     {
       "id": "house-watch",
       "name": "We Left Lil Bro Home Alone",
