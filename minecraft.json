@@ -37,6 +37,14 @@
   ],
   "sets": [
     {
+      "name": "I Drank ALL the Ocean Water",
+      "mods": [
+        "ocean-gulp"
+      ],
+      "subtitle": "Ocean Gulp 0.1.2 — 7-Tier 3D Ocean Buckets, Shark Hotel, Crab Lagoon, Magma Volcano \u0026 Rainbow Whirlpool Drain",
+      "image": "mc/mods/ocean-gulp/picture.jpg"
+    },
+    {
       "name": "Chroma Clash",
       "mods": [
         "chroma-clash"
@@ -263,6 +271,40 @@
     }
   ],
   "mods": [
+    {
+      "id": "ocean-gulp",
+      "name": "I Drank ALL the Ocean Water",
+      "version": "0.1.2",
+      "date": "2026-12-23",
+      "summary": "Ocean Gulp 0.1.2 (vanilla textures): scoop the sea with seven tiers of 3D Ocean Buckets, drink it for Sea Salt and trade up at the Beachside upgrades shack, then raid the Shark Hotel monument, the Coconut Crab Lagoon and the Abyssal Magma Volcano. Crab cage, Giant Slurp Straw, and a Rainbow Whirlpool that drains the whole ocean (with a tsunami restore) down to the Lost Pink Smartphone finale — plus Figura Fix, Carry On, Fresh Moves \u0026 Fresh Animations and Complementary Unbound-style shaders.",
+      "howTo": "SMARTY MOD HUB INSTALL\n======================\n1. Close Minecraft.\n2. In Smarty Mod Hub, open the Minecraft tab and click Install on \"I Drank ALL the Ocean Water\" (or pick its Video Set). It goes into your Smarty 1.21.4 profile.\n3. Press Play in the Modrinth App, then Singleplayer \u003e \"OceanGulpArchipelago\". You start on the beach with the Wooden bucket. No /op, cheats or setup commands needed.\n\nThe Hub installs:\n- ocean-gulp.jar (0.1.2) and the ready \"OceanGulpArchipelago\" world. Chat Bubbles stays on as the base mod.\n- 17 extra mods from extra.zip: figura-fix 0.1.0, Carry On 2.3.0.29, Sodium, Iris, Continuity, Entity Texture Features, Entity Model Features, Not Enough Animations, Emotecraft, Crawl, Sit!, OtterLib, Woodwalkers, ReMorphed, CraftedCore, Friends \u0026 Foes, Skin Restorer 2.11.1\n- Resource packs Fresh Animations v1.11.2 and Fresh Moves v3.1.1 (No Animated Eyes)\n- Complementary Reimagined r5.10.1 shader with SHADER_STYLE=4 (the Unbound look), plus config/iris.properties\nInstalling this cleans the previous Hub video mod out of the profile.\n\nCHECK ONCE BEFORE FILMING\n- Resource packs: the Hub never edits your options.txt. If Fresh Moves and Fresh Animations are not on yet, enable both in Options \u003e Resource Packs, with Fresh Animations on top.\n- Shader: the Hub does not overwrite an iris.properties you already have. If the shader is off, pick ComplementaryReimagined_r5.10.1 in Options \u003e Video Settings \u003e Shader Packs. K turns shaders off and on.\n- No Patrix or other texture pack: blocks keep Minecraft\u0027s own look.\n- Physics Mod is NOT included: its jar (physics-mod-3.0.23-mc-1.21.4-fabric.jar, 139.9 MB) is over GitHub\u0027s 100 MB per-file limit. The mod does not need it. For ragdolls and block fracturing, add Physics Mod from the Modrinth App search, or import the standalone \"Ocean Gulp 0.1.2.mrpack\".\n- Figura avatars are not included. Copy your \"figura\" folder into the profile if you need them.\n\nPLAYING TOGETHER\nThe host opens the world and shares it (e4mc is included). Everyone installs the same mod from the Hub (and adds Physics Mod too, if the host uses it).\n\n--------------------------------------------------------------------------------\n\nTHE LOOP\nScoop the sea, drink it, earn Sea Salt, buy a bigger bucket at the beach shop (Beachside upgrades), and finally drink the whole ocean. The lost pink phone is on the dry seabed.\n\nKEYS\n  Right-click water           Scoop with the bucket\n  Hold right-click (full)     Drink it (gives Sea Salt)\n  Right-click shop counter    Open Beachside upgrades\n  Right-click (Rainbow)       Drain the whole ocean (about 6 seconds, off the end of the pier)\n  Shift + right-click (Rainbow)  Bring the ocean back\n  Sneak (Diamond or Rainbow)  Stop walking on water and dive\n  Right-click the pink phone  Take a selfie\n  H                           Host Panel (host or op only)\n  N                           Show or hide player name tags (hidden to start)\n  J                           Wear or remove the Giant Slurp Straw\n  Empty hand, Shift + right-click  Carry things (Carry On)\nB is shared by five mods (ReMorphed, Chat Bubbles, Emotecraft, Figura, Fullbright): rebind them in Options \u003e Controls.\n\nBUCKETS\n  Tier      Scoop                    Price             Power\n  Wood      2x2 layer (depth 2)      free              none\n  Iron      4x4 layer (depth 3)      1 Sea Salt        none\n  Gold      6x6 layer (depth 4)      15 Sea Salt       Water Breathing while held\n  Ruby      10x10 layer (depth 6)    30 Sea Salt       Swim faster\n  Emerald   16x16 layer (depth 10)   3 Coconut Slices  Attracts sea creatures in front of you\n  Diamond   28x28 layer (depth 20)   15 Coconut Slices Walk on water, sneak to dive\n  Rainbow   the whole ocean          1 Enchanted Book  Drain and restore the ocean\nA full bucket stays full when you upgrade it (the Rainbow bucket starts empty). Scoop holes fill back in after 45 seconds. Coconut Slices come from coconut crabs at the lagoon. Enchanted Books are in the volcano chest. More salt is in the Shark Hotel chests.\n\nZONES\nSunlit Pier and Beach Shack, Kelp Shallows, Shark Hotel monument, Coconut Crab Lagoon, Abyssal Magma Volcano, Coral Seabed.\nVolcano exit: step on the bubble lift beside the chest, or walk up the lit basalt stair.\n\nHOST PANEL (H)\nTeleport to a zone, drain, restore, reset, give items, set a bucket tier, cage a player on the beach, give the straw, spawn a giant crab, set Day / Sunset / Night.\n\nCOMMANDS (/og is short for /oceangulp; all except help are for the host or an op)\n  /og help\n  /og tp \u003cpier|kelp|temple|lagoon|volcano|seabed\u003e\n  /og give \u003csalt|coconut|book|sword|fries|phone|straw\u003e\n  /og tier \u003cwood|iron|gold|ruby|emerald|diamond|rainbow\u003e\n  /og drain        /og restore\n  /og time \u003cday|sunset|night\u003e\n  /og cage \u003cplayer\u003e        /og cage release\n  /og phone        Place the lost pink phone again\n  /og reset        Back to the starting world, for another take\nThe world starts at sunny midday and stays there.\n\nDANGER (damage and deaths are real, survival mode)\n- Coconut Crab: 3 damage a pinch, at most 2 chase, they stay in the lagoon.\n- Giant Killer Crab (dry seabed): 5 damage a pinch.\n- Sharks: only one hunts at a time, 2.5 damage at most, only swimmers are bitten.\n- You get 5 safe seconds after /og tp, a Host Panel teleport or respawning.\n- Dying: you respawn on the beach and keep your buckets, salt, coconut slices, phone, fries, straw, swords and books. Everything else drops.\n\nKNOWN OPEN ITEMS\n- C-D10 (not fixed): the giant crabs on the dry seabed can kill an unprotected player 11 to 33 seconds after arriving, which matters at the phone finale. To tune it, edit mobs.giantCrab in config/oceangulp.json (lower damage, longer attackCooldownTicks, maxChasers 1), then restart the game. These values have not been tried.\n- Coconut crabs can kill a player who stands still. Endermen and slimes can wander onto the island.\n- The altar phone looks white from a distance (it is pink in the hand). The whirlpool rainbow is pale and square water slabs can show while draining.\n- Carry On: do not pick up other players (they get stuck to you until they respawn).\n- After a shark morph, your health bar can stay at 15 hearts.\n- With Physics Mod added: a start-up mixin warning and ragdoll error lines in the log; harmless in testing.\n\nCONFIG\nPrices, scoop sizes, drain speed, mob numbers, damage, cooldowns, safe seconds, blocked monsters, clock times and positions are in config/oceangulp.json (written on first start).\n\nTESTED\n- 0.1.2 (standalone pack, with Physics Mod): jar audit 38/38, played live about 20 minutes with the shader, one player, scripted input.\n- 0.1.1 (same game code): 225/225 server self-test and 29 minutes live. Its QC verdict was FAIL on one item, C-D10 above.\n- This Hub bundle: files install, reset and clean up correctly in a scratch test; all required mod dependencies are present.\n\nNOT TESTED\n- This Hub bundle launched in game without Physics Mod.\n- Real hands on keyboard and mouse, game sound by ear, any multiplayer on 0.1.2, e4mc over the internet, a second PC, slower PCs.\n- Worn Figura avatars, Emotecraft, Crawl, Sit!.\n\nThe showcase video is a montage (camera flights, teleports, given items and damage protection), and its sound was added in the edit.",
+      "image": "mc/mods/ocean-gulp/picture.jpg",
+      "icon": null,
+      "tag": "Fabric 1.21.4",
+      "accent": "#06B6D4",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/ocean-gulp/ocean-gulp.jar",
+      "fileName": "ocean-gulp.jar",
+      "sha256": "9eace47c573618b3222c2d3bbb1a5e360ca8a993df9dab67fbee9068e8bf8c6c",
+      "size": 4814029,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "worldZip": "mc/mods/ocean-gulp/world.zip",
+      "worldSha256": "0b67be10966d1cf3306f420c1a4e3e7e0d874c8f405ca90130b2b0f0a7c992e3",
+      "worldName": "OceanGulpArchipelago",
+      "worldSize": 3963116,
+      "extraZip": "mc/mods/ocean-gulp/extra.zip",
+      "extraSha256": "a641c9977b0b40fc7dbab45e68f47ff14077383b8024b517576049a91fa870e7",
+      "extraSize": 17506581,
+      "video": "mc/mods/ocean-gulp/showcase.mp4",
+      "videoSha256": "0c892b272e4e0af71a00fa9a11e70aca4c4a9472ee4f22408b4c72e0c346bb84",
+      "videoSize": 43480149,
+      "trelloList": null,
+      "trelloUrl": null
+    },
     {
       "id": "chroma-clash",
       "name": "Chroma Clash",
