@@ -140,9 +140,9 @@
       "guid": "com.smarty.skystride",
       "replaces": null,
       "folder": null,
-      "video": null,
-      "videoSha256": null,
-      "videoSize": 0,
+      "video": "mods/sky-stride/showcase.mp4",
+      "videoSha256": "7d1a690ec6eaf36610098c4bcafed55c6b290387bca6ec7a797ba13185b61d4d",
+      "videoSize": 32724982,
       "trelloList": null,
       "trelloUrl": null
     },
