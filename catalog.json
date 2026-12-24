@@ -1,9 +1,9 @@
 {
   "name": "Smarty Mods",
   "hub": {
-    "version": "0.9.0",
-    "file": "hub/WYDModHub_v0.9.0.exe",
-    "sha256": "5763c42559eff34261288b7b0ddb7485121dada88f57a38ca76de9d8add2c311"
+    "version": "0.9.1",
+    "file": "hub/WYDModHub_v0.9.1.exe",
+    "sha256": "61a83a54c15c22a03596e1161d27e2f9344057e1b1a23992137f3a3decd6084a"
   },
   "bepinex": {
     "version": "6.0.0-be.729 (Smarty PC copy)",
@@ -124,6 +124,7 @@
       "date": "2026-12-23",
       "summary": "Custom super-bright Orchard Valley Arena with 58 custom 3D trees (11 species), anti-cheese Sell Pad + 5-tier Rebirth Altar, +1/sec legs, 12 fruits, 5 animated pets, Space Stage 6 + manual Solar Pop, and F5 house toggle!",
       "howTo": "1 SECOND +1 LEGS -- SKY STRIDE (SkyStride.dll v0.2.1)\n======================================================\n\nINSTALL\n- Install SkyStride.dll v0.2.1 into:\n  Who\u0027s Your Daddy\\Remake\\BepInEx\\plugins\\SkyStride.dll\n  (Recommended: install straight from the Smarty Mod Hub.)\n- Everyone in the lobby needs the same SkyStride.dll version.\n- Uses Photon event codes 124-126 (free across installed mods).\n- Starts right inside the custom Orchard Valley Arena (StartEnabled = true).\n  Press F5 anytime to toggle cleanly back to the vanilla WYD House.\n\nCONTROLS\n- F5  Toggle Sky Stride ON / OFF (full vanilla house restore when OFF)\n- F   Interact: pluck fruit, pick up tossed fruit, sell on Sell Pad,\n      rebirth at Rebirth Altar, or buy a pet at the Pet Stall\n- C   Crouch on the Sell Pad to sell your leg height for Cash\n- F1  Eat the best fruit in your carry pouch (max 30)\n- F2  Toss a fruit forward/downward to share with friends\n- F3  Cycle through your owned companion pets\n- F4  Open the 4-tab Director Panel (map toggle, tiers, stages, pets, finale)\n- F7  Hide or show all mod HUD pills\n\nGAMEPLAY LOOP\n1. Orchard Valley Arena (Super-Bright Custom Map):\n   Spawns directly on the sunlit cobblestone plaza surrounded by walled\n   meadow, ring lake, rolling hills, and 58 custom 3D trees across 11\n   species (plus 18 backdrop trees outside the walls). Start legless at\n   Height: 0.00 (Leg Stage 1) and grow automatically every second while\n   plucking starter Apples (+0.15) from the plaza saplings.\n2. Sell Height Pad (Checkered Hopper, left-front of plaza):\n   Stand on the emerald-gold checkered hopper pad and press F or crouch (C)\n   to sell your height for Cash and reset cleanly to 0.00 legless while\n   keeping Cash, pets, pouch fruits, and your Rebirth Tier.\n   NOTE: Selling NEVER grants a rebirth.\n   - Stage 1: $100   | Stage 2: $4,000 | Stage 3: $8,000\n   - Stage 4: $14,000 | Stage 5-6: $22,000+ (+$10 per height above 500)\n   - Minimum sell height: 0.50 (Dog adds +1 stage, Cat adds +35% cash)\n3. Rebirth Altar (Marble Altar with Spinning Star, left-back of plaza):\n   Reach the height threshold and press F at the Altar to unlock Rebirth\n   Tiers strictly in order (1 through 5). Growth multiplier applies to\n   passive growth and fruits:\n   - Tier 1 Sprout:   Height    15 -\u003e x1.50 growth, +$2,500\n   - Tier 2 Canopy:   Height    60 -\u003e x2.25 growth, +$7,500\n   - Tier 3 Giant:    Height   180 -\u003e x3.25 growth, +$18,000\n   - Tier 4 Orbit:    Height   500 -\u003e x4.75 growth, +$35,000\n   - Tier 5 Sky King: Height 1,200 -\u003e x6.50 growth, +$75,000\n4. Orchard Pet Stall (right side of plaza, press F to buy, F3 to cycle):\n   * Bird   ($1,000)  +10% growth rate\n   * Dog    ($4,000)  +1 stage bonus on sell (Stage 1 pays Stage 2!)\n   * Cat    ($8,000)  +35% sell cash payout\n   * Monkey ($15,000) +50% growth rate + 1.5 m fruit reach (rides on you!)\n   * Dragon ($22,000) 2x growth rate (+24 Dragon Fruit, +1,400 Golden Apple)\n5. 12 Tiered Fruits Across 11 Custom Tree Species:\n   - Plaza \u0026 inner meadow: Apple (+0.15), Cherries (+0.25), Pear (+0.30),\n     Plum (+0.40), Lemon (+0.33)\n   - Mid orchard: Sakura Fig (+1.5), Tamarind (+1.5), Coconut (+5.0)\n   - Outer giant canopy: Sky Banana (+8.0), Dragon Fruit (+12.0 / +24.0\n     with Dragon), Golden Mango (+30.0)\n   - Enchanted Golden Apple (+700.0 base, instant Stage 6): spawns on a\n     90 s outer-canopy timer or via F4 -\u003e Drop Golden Apple.\n   Fruit values scale with your Rebirth Tier multiplier and active pet.\n6. Stage 6 Space \u0026 Manual Finale:\n   Climb to 42-85 m chopstick legs as the bright sky fades into sharp\n   4096x2048 starry space over the curved Earth horizon with four-pointed\n   twinkles and +1 pops. Growth never auto-resets. Open F4 -\u003e Space \u0026\n   Finale to toggle Solar Shimmer or trigger a harmless Solar Pop burst\n   and Space Crown (0 HP damage, no cutscenes, no task checklists).\n\nCONFIG \u0026 NOTES\n- Config file: Remake\\BepInEx\\config\\com.smarty.skystride.cfg\n  Defaults: StartEnabled = true, InfiniteStamina = true,\n  SimplifyPopFrom = 2, TestKeys = false, SunIntensity = 2.35,\n  SkyFill = 0.92, ShadowDarkness = 0.56, HorizonFog = 0.00075.\n- Infinite stamina: while Sky Stride is ON, sprinting and jumping never\n  drain energy (blocks negative drains and keeps energy topped up). F5 OFF\n  restores normal game stamina and energy multipliers.\n- Simplified growth popups: early game shows classic +1 per second; once\n  passive growth reaches 2+ per second (e.g. Dragon, Rebirth Tiers, or fast\n  tick rate), popups combine into one clean rounded +N per second (such as\n  +10, +20, +13, +130). F4 -\u003e +1 Burst still spawns classic +1s for\n  thumbnails.\n- Kid-safe: 0 HP, fall, or fire damage; no ragdoll in air; falling below\n  the arena or past the walls returns you safely to spawn. F5 OFF restores\n  vanilla house lighting, fog, shadows, post-processing, and volumes.\n- Solo QA verified on 0.2.1 (DLL f720451e..., 4,329,472 bytes): 0 errors,\n  0 exceptions, 0 SkyStride warnings, 753/753 verified references, health\n  lost 0, energy 100/100 + canLoseEnergy False + staminaUsage/energyUse 0\n  while ON (restored on F5 OFF), and exact +1 / +10 / +20 / +13 / +130\n  popups in live screenshots. (Full 7-run arena/showcase proofs on 0.2.0.)\n- Not yet tested: real-keyboard sprint+jump input test on 0.2.1 (window\n  focus refused during automated run), 2-PC Photon multiplayer sync\n  (events 124-126), late join, non-host view, a full human play session,\n  sound, all other plugins loaded next to 0.2.1, other PCs, and migrating\n  another cast member\u0027s 0.1.0 cfg.",
+      "storyline": null,
       "image": "mods/sky-stride/picture.png",
       "icon": "mods/sky-stride/icon.png",
       "tag": null,
@@ -173,7 +174,8 @@
       "videoSha256": "7c794430eb3f89a1785d43250ef939847b105bd3f9754b6d841c7b5fc2276fe9",
       "videoSize": 32187579,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "time-travel-prank",
@@ -182,7 +184,6 @@
       "date": "2026-12-24",
       "summary": "Prank your family with a time machine! Press [F8] for the menu. Open purple portals, zap people old, drive Old Daddy\u0027s wheelchair, be Old Little Bro with his cane, a caveman or little-kid Daddy, and visit the year 2096 or the dinosaurs. New in 2.2.0: items sit properly in the hand, everybody sees them, a new menu, and several rounds in a row work.",
       "howTo": "USING TIME TRAVEL TO PRANK MY FAMILY  -  Who\u0027s Your Daddy Remake mod\nVersion 2.2.0\n\nINSTALL\n  Copy TimeTravelPrank.dll into  Who\u0027s Your Daddy\\Remake\\BepInEx\\plugins\\\n  Keep WYDHax. Use only one video mod at a time.\n  Everyone in the lobby needs the same version. Private lobby with the cast only.\n\nQUICKEST WAY TO THE PRANK\n  1. Press [F8].\n  2. Pick \"Living room prank\". You stand in front of a portal with the remote, next to an empty wheelchair.\n  3. Press [F8] and pick \"Age my family\". You stay young.\n  4. When you are done, press [F8] and pick \"Reset everything\".\n\nKEYS\n  F8  menu (everything is in here)       F9  hide everything on screen for filming\n  V   portal in front of you             B   zap the person you look at. Zap again to undo it\n  G   rewind 5 seconds. In the wheelchair: runaway. As Old Little Bro: cane tap\n  Z   tap: young again. Hold: close all portals\n  F   sit in, leave or push the wheelchair. Take the remote at its case\n\nWHO YOU CAN BE\n  Baby:   Old Little Bro with his cane, or a cave baby\n  Daddy:  Old Daddy in the wheelchair or on foot, little-kid Daddy, or caveman Daddy\n\nITEMS\n  Time remote, 2096 button and cave club go into the normal item slots. Throw and pick them up as usual.\n  A caveman gets his club by himself.\n  Old Little Bro\u0027s hand holds the cane. Your items come back when you are young again.\n\nGOOD TO KNOW\n  The portal can age you, make you young or teleport you. Change it with \"Portal type\" in the menu.\n  Teleport needs two portals. Portals close when you change year.\n  Your own skin and hat come back when you are young again.\n  There is one wheelchair. A second Daddy who gets old walks instead.\n  The showcase video was recorded with the older version 2.0.0.\n\nSETTINGS\n  BepInEx\\config\\com.smarty.timetravelprank.cfg\n  Updating from an older version? Your old settings are kept. If Old Little Bro does not get the Lil Bro skin,\n  close the game, set  AutoLilBroSkinOnBabyAge = true  in that file and start again. The skin needs WYDHax.",
-      "storyline": "SAMPLE STORYLINE: \"WHEN YOU'RE OLDER...\"\nMod: Time Travel 2.2.0   |   Target: about 15 minutes\nThis is a base, not a word-for-word script. Hit the beats, improvise the jokes. [MOD] lines say which button makes the scene happen.\n\n\nTHE STORY IN SHORT\nDaddy answers everything with \"when you're older\". So Smarty finds a time remote and makes DADDY older. It is the best prank ever, until Old Lil Bro says something that isn't funny at all. Now Smarty has to put the family back, and every try lands them in the wrong year.\n\nThe question that holds the video: CAN SMARTY GET THE REAL FAMILY BACK?\n\n\nTHE CAST\nSMARTY (yellow, our camera, plays a Baby): clever, a bit too proud of it, talks to the viewers. Goes from \"best prank ever\" to \"I broke my family\".\nDADDY (orange, plays Daddy): loud, sure of himself, wrong about everything. Will never admit that he is old. Takes the credit for whatever works.\nLIL BRO (blue 67 jersey and cone, plays a Baby): chaos. Walks into anything if there might be candy. The cone comes first, at every age.\nRISKY (green, British, plays a Baby): no mic, deadpan iPad voice. Sees the problem first and says it out loud. Nobody listens. Stays young the whole video as the only witness.\n\n\nACT 1 - \"WHEN YOU'RE OLDER\" (0:00-3:00)\n\n0:00 COLD OPEN\nOld Daddy shoots past in a wheelchair, screaming. Smarty: \"That's my dad. This morning he had hair. Let me explain.\"\n[MOD] Film this last. Daddy sits in the wheelchair and presses G.\n\n0:15 THREE TIMES NO\nSmarty wants to drive the car. Daddy: \"When you're older.\" Stay up late? \"When you're older.\" One cookie? \"When you're older.\" Daddy eats the cookie.\nLil Bro: \"I'm older than yesterday. Does that count?\"\n\n1:15 THE REMOTE\nA glowing case stands in the living room. Risky: \"that was not there yesterday. i would not touch it.\" Smarty has already touched it.\n[MOD] Smarty presses F at the case to take the time remote.\n\n1:45 THE FIRST PORTAL\nSmarty opens a purple portal by accident. Everybody stares. Smarty, slowly turning to the camera: \"Daddy said when I'm older. He never said WHO has to get older.\"\n[MOD] V opens the portal. It ages whoever walks in by 70 years, so Smarty stays out of it.\n\n\nACT 2 - THE BEST PRANK EVER (3:00-6:30)\n\n3:00 LIL BRO GOES FIRST\nSmarty: \"I think I saw candy in there.\" Lil Bro is gone before the sentence ends. Out comes OLD Little Bro: wrinkles, bent back, wooden cane. He touches his head first. \"Is my cone okay?\"\nThen: \"In my day, cones were BLUER.\" Angry cane taps after every sentence.\nRisky: \"he went in for four seconds and came out with a pension.\"\n[MOD] Lil Bro walks into the portal. G or left click = cane tap.\n\n4:00 DADDY'S TURN\nDaddy storms in: \"WHO left a hole in my living room?\" ZAP. Flash. He sits in a wheelchair, bald and grey, and has noticed nothing. \"Why is everybody so TALL?\"\nHe refuses to believe it. \"I'm not old. The floor just got further away.\"\n[MOD] Smarty looks at Daddy and presses B. The wheelchair comes by itself.\n\n5:00 ROLE SWAP\nDaddy wants to drive the car. Smarty: \"You're too old.\" Stay up late? \"Bedtime is at five, Daddy.\" The cookie? Smarty eats it, very slowly.\nDaddy decides the wheelchair is a race car. He does one lap of the house and Lil Bro waves him over the line with the cane.\n[MOD] WASD drives, Shift is fast, Space brakes, G is the runaway boost.\n\n6:00 REWIND\nDaddy rolls straight at Smarty. Smarty rewinds out of the way. Daddy: \"Where did he go? See? He's scared of my driving.\"\n[MOD] Smarty walks for 5 seconds first, then presses G.\n\n\nACT 3 - THE WRONG BUTTON (6:30-9:30)\n\n6:30 TWO REMOTES\nSmarty has laughed enough and wants to turn them back. \"Risky, hand me the remote.\" There are two and they look almost the same. Risky: \"left or right?\" Smarty: \"The one with the red button.\" Risky: \"they both have a red button.\" Click.\n[MOD] Risky takes F8 > Items > 2096 button and uses it. Everybody jumps together. Stand in the backyard before the click: 2096 looks best there.\n\n7:00 THE YEAR 2096\nFlying cars, drones, a glowing pool. Daddy fits right in: \"Finally. A place that respects my age.\"\nLil Bro shouts at a drone to get off his lawn.\nRisky has checked the prices: \"in 2096 the microphone costs four million dollars. please subscribe faster.\"\nDaddy gets out of the wheelchair, steps on the hover pad and flies. \"MY KNEES WORK! MY KNEES WORK!\"\n[MOD] F gets out of the chair. The hover pad in the backyard throws you about 3 metres up and you land softly.\n\n8:30 THE MOMENT THE PRANK STOPS BEING FUNNY\nQuiet. Old Lil Bro stands by the pool, both hands on the cane. \"You know, Smarty... I waited for you to come and play. For a really long time. I kept your spot.\"\nSmarty has no joke for this one. Leave a pause. Then: \"I'm taking you home. Right now.\"\nRisky, for once, says nothing.\n\n\nACT 4 - A LITTLE TOO FAR BACK (9:30-12:30)\n\n9:30 WRONG WAY\nSmarty: \"We need to go back 70 years. How hard can it be?\" The year counter runs. And runs. And runs. 66,000,000 BC.\nRisky: \"slightly before tuesday, i think.\"\n[MOD] Smarty picks F8 > Prank > Hell Creek cavemen. The T. Rex roars on arrival. Smarty turns into a cave baby automatically. Daddy and Lil Bro pick F8 > Me > Caveman as soon as they land.\n\n10:00 CAVE FAMILY\nEverybody has a club and nobody has a plan. Lil Bro has never been happier. \"OOGA BOOGA.\" Bonk.\nDaddy names himself chief: \"I have ALWAYS been a caveman.\" Smarty: \"We know, Daddy.\"\nRisky, still young and spotless: \"no microphones exist here. at last we are all equal.\"\n[MOD] Use the club to bonk the ground. It hurts nobody.\n\n11:00 T. REX\nThe T. Rex roars. Chief Daddy: \"Stay calm. I speak dinosaur.\" He roars back. The T. Rex looks at him. Everybody runs.\nLil Bro stops to check on his cone, remembers that he is a caveman and has no cone, and screams louder than the T. Rex.\n[MOD] F8 > Time > T. Rex roar for another take. The dinosaurs stomp and snap but cannot hurt anyone.\n\n12:00 THE WAY HOME\nThe portal is still open. Smarty lets everybody else go first... and Daddy gets stuck arguing about who is chief. Smarty jumps.\n[MOD] The portal in the valley takes EVERYBODY home as soon as one player walks in. Only that player turns young. The others are still cavemen, and that is the next joke.\n\n\nFINALE - \"WHEN YOU'RE OLDER\", AGAIN (12:30-15:00)\n\n12:30 CAVEMEN IN THE KITCHEN\nHome! But Daddy bonks the fridge to make it open and Lil Bro is afraid of the lamp.\n\n13:00 ONE ZAP TOO MANY\nSmarty turns Lil Bro back. The cone is there again. Long hug. (Lil Bro hugs the cone.)\nThen Daddy. Zap... and there stands LITTLE-KID Daddy. \"Can I drive the car?\"\nSmarty looks at the camera for a very long time. \"...When you're older.\"\n[MOD] Smarty zaps Lil Bro with B. For Daddy: cut on the flash, and Daddy picks F8 > Me > Little-kid Daddy.\n\n14:00 EVERYBODY IS BACK\nOne last zap and Daddy is Daddy. He remembers everything. Silence. Smarty waits for the grounding of a lifetime.\nDaddy sits down instead. \"I was old for one day and I missed ALL of this. So... don't hurry with the getting older, okay?\" He hands over half a cookie.\n[MOD] B on little-kid Daddy brings back the normal Daddy.\n\n14:30 THE TWIST\nSmarty puts the remote away: \"No more time travel. I promise.\" Behind Smarty, out of focus, Daddy and Lil Bro are holding the OTHER remote.\nZAP. Smarty is old, bent over a cane, in a blue cone. \"WHY AM I LIL BRO?!\"\nRisky: \"it only had one old baby in stock.\"\nDaddy: \"So, Smarty... how does it feel to be OLDER?\"   CUT TO BLACK.\n[MOD] Daddy takes F8 > Items > Time remote, looks at Smarty and presses B. Every old Baby gets the Lil Bro look (needs WYDHax), so this joke works by itself.\n\n\nFILMING TIPS\n- Use B on one person at a time. \"Age my family\" in the menu also turns Risky old, and then there are two Old Lil Bros.\n- F9 hides the mod's texts. The game's own hearts and item slots stay.\n- When the game's round ends, everybody is young and back in 2026. Film one act per round. F8 > Prank has a ready-made start for the living room, the 2096 backyard and the dinosaurs.\n- \"Reset everything\" in the menu puts it all back for a retake.\n- Try these once before you film them, because they were not tested with a full cast: four players at the same time, and pushing the wheelchair from behind.\n\nRUNNING GAGS TO TICK OFF\n[ ] \"When you're older\": three times from Daddy, once back from Smarty, once at the very end\n[ ] The cone comes first, at every age\n[ ] Daddy never admits that he is old\n[ ] The cookie: Daddy eats it, Smarty eats it, they share it\n[ ] Risky's microphone: 4 million dollars in 2096, not invented yet with the dinosaurs\n[ ] Risky warns everybody, nobody listens",
       "image": "mods/time-travel-prank/picture.jpg",
       "icon": null,
       "tag": null,
@@ -203,7 +204,8 @@
       "videoSha256": "21e0dff44ded0d1278db31e84c019c5ce380100cffe097c7c9192d36b542b851",
       "videoSize": 42782455,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": "SAMPLE STORYLINE: \"WHEN YOU\u0027RE OLDER...\"\nMod: Time Travel 2.2.0   |   Target: about 15 minutes\nThis is a base, not a word-for-word script. Hit the beats, improvise the jokes. [MOD] lines say which button makes the scene happen.\n\n\nTHE STORY IN SHORT\nDaddy answers everything with \"when you\u0027re older\". So Smarty finds a time remote and makes DADDY older. It is the best prank ever, until Old Lil Bro says something that isn\u0027t funny at all. Now Smarty has to put the family back, and every try lands them in the wrong year.\n\nThe question that holds the video: CAN SMARTY GET THE REAL FAMILY BACK?\n\n\nTHE CAST\nSMARTY (yellow, our camera, plays a Baby): clever, a bit too proud of it, talks to the viewers. Goes from \"best prank ever\" to \"I broke my family\".\nDADDY (orange, plays Daddy): loud, sure of himself, wrong about everything. Will never admit that he is old. Takes the credit for whatever works.\nLIL BRO (blue 67 jersey and cone, plays a Baby): chaos. Walks into anything if there might be candy. The cone comes first, at every age.\nRISKY (green, British, plays a Baby): no mic, deadpan iPad voice. Sees the problem first and says it out loud. Nobody listens. Stays young the whole video as the only witness.\n\n\nACT 1 - \"WHEN YOU\u0027RE OLDER\" (0:00-3:00)\n\n0:00 COLD OPEN\nOld Daddy shoots past in a wheelchair, screaming. Smarty: \"That\u0027s my dad. This morning he had hair. Let me explain.\"\n[MOD] Film this last. Daddy sits in the wheelchair and presses G.\n\n0:15 THREE TIMES NO\nSmarty wants to drive the car. Daddy: \"When you\u0027re older.\" Stay up late? \"When you\u0027re older.\" One cookie? \"When you\u0027re older.\" Daddy eats the cookie.\nLil Bro: \"I\u0027m older than yesterday. Does that count?\"\n\n1:15 THE REMOTE\nA glowing case stands in the living room. Risky: \"that was not there yesterday. i would not touch it.\" Smarty has already touched it.\n[MOD] Smarty presses F at the case to take the time remote.\n\n1:45 THE FIRST PORTAL\nSmarty opens a purple portal by accident. Everybody stares. Smarty, slowly turning to the camera: \"Daddy said when I\u0027m older. He never said WHO has to get older.\"\n[MOD] V opens the portal. It ages whoever walks in by 70 years, so Smarty stays out of it.\n\n\nACT 2 - THE BEST PRANK EVER (3:00-6:30)\n\n3:00 LIL BRO GOES FIRST\nSmarty: \"I think I saw candy in there.\" Lil Bro is gone before the sentence ends. Out comes OLD Little Bro: wrinkles, bent back, wooden cane. He touches his head first. \"Is my cone okay?\"\nThen: \"In my day, cones were BLUER.\" Angry cane taps after every sentence.\nRisky: \"he went in for four seconds and came out with a pension.\"\n[MOD] Lil Bro walks into the portal. G or left click = cane tap.\n\n4:00 DADDY\u0027S TURN\nDaddy storms in: \"WHO left a hole in my living room?\" ZAP. Flash. He sits in a wheelchair, bald and grey, and has noticed nothing. \"Why is everybody so TALL?\"\nHe refuses to believe it. \"I\u0027m not old. The floor just got further away.\"\n[MOD] Smarty looks at Daddy and presses B. The wheelchair comes by itself.\n\n5:00 ROLE SWAP\nDaddy wants to drive the car. Smarty: \"You\u0027re too old.\" Stay up late? \"Bedtime is at five, Daddy.\" The cookie? Smarty eats it, very slowly.\nDaddy decides the wheelchair is a race car. He does one lap of the house and Lil Bro waves him over the line with the cane.\n[MOD] WASD drives, Shift is fast, Space brakes, G is the runaway boost.\n\n6:00 REWIND\nDaddy rolls straight at Smarty. Smarty rewinds out of the way. Daddy: \"Where did he go? See? He\u0027s scared of my driving.\"\n[MOD] Smarty walks for 5 seconds first, then presses G.\n\n\nACT 3 - THE WRONG BUTTON (6:30-9:30)\n\n6:30 TWO REMOTES\nSmarty has laughed enough and wants to turn them back. \"Risky, hand me the remote.\" There are two and they look almost the same. Risky: \"left or right?\" Smarty: \"The one with the red button.\" Risky: \"they both have a red button.\" Click.\n[MOD] Risky takes F8 \u003e Items \u003e 2096 button and uses it. Everybody jumps together. Stand in the backyard before the click: 2096 looks best there.\n\n7:00 THE YEAR 2096\nFlying cars, drones, a glowing pool. Daddy fits right in: \"Finally. A place that respects my age.\"\nLil Bro shouts at a drone to get off his lawn.\nRisky has checked the prices: \"in 2096 the microphone costs four million dollars. please subscribe faster.\"\nDaddy gets out of the wheelchair, steps on the hover pad and flies. \"MY KNEES WORK! MY KNEES WORK!\"\n[MOD] F gets out of the chair. The hover pad in the backyard throws you about 3 metres up and you land softly.\n\n8:30 THE MOMENT THE PRANK STOPS BEING FUNNY\nQuiet. Old Lil Bro stands by the pool, both hands on the cane. \"You know, Smarty... I waited for you to come and play. For a really long time. I kept your spot.\"\nSmarty has no joke for this one. Leave a pause. Then: \"I\u0027m taking you home. Right now.\"\nRisky, for once, says nothing.\n\n\nACT 4 - A LITTLE TOO FAR BACK (9:30-12:30)\n\n9:30 WRONG WAY\nSmarty: \"We need to go back 70 years. How hard can it be?\" The year counter runs. And runs. And runs. 66,000,000 BC.\nRisky: \"slightly before tuesday, i think.\"\n[MOD] Smarty picks F8 \u003e Prank \u003e Hell Creek cavemen. The T. Rex roars on arrival. Smarty turns into a cave baby automatically. Daddy and Lil Bro pick F8 \u003e Me \u003e Caveman as soon as they land.\n\n10:00 CAVE FAMILY\nEverybody has a club and nobody has a plan. Lil Bro has never been happier. \"OOGA BOOGA.\" Bonk.\nDaddy names himself chief: \"I have ALWAYS been a caveman.\" Smarty: \"We know, Daddy.\"\nRisky, still young and spotless: \"no microphones exist here. at last we are all equal.\"\n[MOD] Use the club to bonk the ground. It hurts nobody.\n\n11:00 T. REX\nThe T. Rex roars. Chief Daddy: \"Stay calm. I speak dinosaur.\" He roars back. The T. Rex looks at him. Everybody runs.\nLil Bro stops to check on his cone, remembers that he is a caveman and has no cone, and screams louder than the T. Rex.\n[MOD] F8 \u003e Time \u003e T. Rex roar for another take. The dinosaurs stomp and snap but cannot hurt anyone.\n\n12:00 THE WAY HOME\nThe portal is still open. Smarty lets everybody else go first... and Daddy gets stuck arguing about who is chief. Smarty jumps.\n[MOD] The portal in the valley takes EVERYBODY home as soon as one player walks in. Only that player turns young. The others are still cavemen, and that is the next joke.\n\n\nFINALE - \"WHEN YOU\u0027RE OLDER\", AGAIN (12:30-15:00)\n\n12:30 CAVEMEN IN THE KITCHEN\nHome! But Daddy bonks the fridge to make it open and Lil Bro is afraid of the lamp.\n\n13:00 ONE ZAP TOO MANY\nSmarty turns Lil Bro back. The cone is there again. Long hug. (Lil Bro hugs the cone.)\nThen Daddy. Zap... and there stands LITTLE-KID Daddy. \"Can I drive the car?\"\nSmarty looks at the camera for a very long time. \"...When you\u0027re older.\"\n[MOD] Smarty zaps Lil Bro with B. For Daddy: cut on the flash, and Daddy picks F8 \u003e Me \u003e Little-kid Daddy.\n\n14:00 EVERYBODY IS BACK\nOne last zap and Daddy is Daddy. He remembers everything. Silence. Smarty waits for the grounding of a lifetime.\nDaddy sits down instead. \"I was old for one day and I missed ALL of this. So... don\u0027t hurry with the getting older, okay?\" He hands over half a cookie.\n[MOD] B on little-kid Daddy brings back the normal Daddy.\n\n14:30 THE TWIST\nSmarty puts the remote away: \"No more time travel. I promise.\" Behind Smarty, out of focus, Daddy and Lil Bro are holding the OTHER remote.\nZAP. Smarty is old, bent over a cane, in a blue cone. \"WHY AM I LIL BRO?!\"\nRisky: \"it only had one old baby in stock.\"\nDaddy: \"So, Smarty... how does it feel to be OLDER?\"   CUT TO BLACK.\n[MOD] Daddy takes F8 \u003e Items \u003e Time remote, looks at Smarty and presses B. Every old Baby gets the Lil Bro look (needs WYDHax), so this joke works by itself.\n\n\nFILMING TIPS\n- Use B on one person at a time. \"Age my family\" in the menu also turns Risky old, and then there are two Old Lil Bros.\n- F9 hides the mod\u0027s texts. The game\u0027s own hearts and item slots stay.\n- When the game\u0027s round ends, everybody is young and back in 2026. Film one act per round. F8 \u003e Prank has a ready-made start for the living room, the 2096 backyard and the dinosaurs.\n- \"Reset everything\" in the menu puts it all back for a retake.\n- Try these once before you film them, because they were not tested with a full cast: four players at the same time, and pushing the wheelchair from behind.\n\nRUNNING GAGS TO TICK OFF\n[ ] \"When you\u0027re older\": three times from Daddy, once back from Smarty, once at the very end\n[ ] The cone comes first, at every age\n[ ] Daddy never admits that he is old\n[ ] The cookie: Daddy eats it, Smarty eats it, they share it\n[ ] Risky\u0027s microphone: 4 million dollars in 2096, not invented yet with the dinosaurs\n[ ] Risky warns everybody, nobody listens"
     },
     {
       "id": "tornado-bunker",
@@ -232,7 +234,8 @@
       "videoSha256": "e512c77791933b94af6f6325dde7404b38b314882516634573ef1e1583644917",
       "videoSize": 27534228,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "backrooms-trapped",
@@ -261,7 +264,8 @@
       "videoSha256": "a4e59c01adf49c75314bbe59fc3b00548bf52af86766bda45133d59c261145da",
       "videoSize": 25777454,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "daddy-is-sick",
@@ -290,7 +294,8 @@
       "videoSha256": "06e898f8d6e6c048bb933e985edbd54f7ad48ddb7cde5d38aba7527b3bf06670",
       "videoSize": 14125724,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "my-own-city",
@@ -319,7 +324,8 @@
       "videoSha256": "1675ba4f0f3c012f9202b45d21cc048aeaaa54ec9e87b8bd91cbce463e5a2d8f",
       "videoSize": 22682906,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "realistic-dog",
@@ -348,7 +354,8 @@
       "videoSha256": "199b0024520a6c83893aa73a11c003cfae47add81a7608fc9c46596eb76a4c28",
       "videoSize": 19837312,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "stucktogether",
@@ -377,7 +384,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "castawayisland",
@@ -406,7 +414,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "portalpranks",
@@ -435,7 +444,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "wydhax",
@@ -464,7 +474,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "admin-panel",
@@ -493,7 +504,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "pickaslide",
@@ -522,7 +534,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "secretbases",
@@ -551,7 +564,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "militarybunker",
@@ -580,7 +594,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "wydhax-with-luckyblocks",
@@ -609,7 +624,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "trapped-in-the-sky",
@@ -638,7 +654,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "flood",
@@ -667,7 +684,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "glitch-infection",
@@ -696,7 +714,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "custom-house",
@@ -725,7 +744,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "waterpark",
@@ -754,7 +774,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "coaster",
@@ -783,7 +804,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "grandma",
@@ -812,7 +834,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "dragon-family",
@@ -841,7 +864,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "color-swap",
@@ -870,7 +894,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "tiny-base",
@@ -899,7 +924,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "secure-house",
@@ -928,7 +954,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "elements",
@@ -957,7 +984,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "fat-to-fit",
@@ -986,7 +1014,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "fake-world",
@@ -1015,7 +1044,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "home-alone",
@@ -1044,7 +1074,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "invisibility",
@@ -1073,7 +1104,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "eating-world",
@@ -1102,7 +1134,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     },
     {
       "id": "clean-the-moon",
@@ -1131,7 +1164,8 @@
       "videoSha256": null,
       "videoSize": 0,
       "trelloList": null,
-      "trelloUrl": null
+      "trelloUrl": null,
+      "storyline": null
     }
   ]
 }
