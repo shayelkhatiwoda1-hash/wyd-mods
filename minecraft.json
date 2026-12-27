@@ -37,6 +37,14 @@
   ],
   "sets": [
     {
+      "name": "HUNTER vs SKIN DEEP SPEEDRUNNER",
+      "mods": [
+        "pixel-swarm"
+      ],
+      "subtitle": "Pixel Swarm 0.1.0 — Skin-Cube Speedrunner, Auto-Boat, Block Disguises, Mob Powers, Cube Squeeze & Angel Wings",
+      "image": "mc/mods/pixel-swarm/picture.jpg"
+    },
+    {
       "name": "Becoming an ELEMENTAL HYDRA on One Chunk..",
       "mods": [
         "tri-scale-chunk"
@@ -276,17 +284,44 @@
       ],
       "subtitle": "From Poor to Rich Baby",
       "image": "mc/mods/rich-baby/picture.jpg"
-    },
-    {
-      "name": "Pixel Swarm",
-      "mods": [
-        "pixel-swarm"
-      ],
-      "subtitle": "Pixel Swarm",
-      "image": "mc/mods/pixel-swarm/picture.jpg"
     }
   ],
   "mods": [
+    {
+      "id": "pixel-swarm",
+      "name": "HUNTER vs SKIN DEEP SPEEDRUNNER",
+      "version": "0.1.0",
+      "date": "2026-12-27",
+      "summary": "Pixel Swarm 0.1.0: the Speedrunner's body is made of tiny cubes of their own skin. Turn into a boat on water, shoot across the map as an orb, hide as a block, water or lava, squeeze through iron bars, climb cliffs and ceilings, copy mobs and their powers, let arrows fly through and dive with Angel Wings, while hunters in diamond gear try to land the final hit. Survival world with a riverside village, cliff, gorge and creeper cabin. Quiet sounds (10%). A base video storyline is included.",
+      "howTo": "PIXEL SWARM 0.1.0\nMinecraft 1.21.4, Fabric. World: PixelSwarmSurvival\n\nINSTALL WITH THE SMARTY MOD HUB\n1. Close Minecraft.\n2. Find Pixel Swarm in the Smarty Mod Hub and install it.\n3. Start the Smarty 1.21.4 profile and open the world PixelSwarmSurvival.\n\nINSTALL WITH THE .MRPACK\n1. In the Modrinth App choose Add instance, then From file, and pick the Pixel Swarm .mrpack.\n2. Start the new instance and open the world PixelSwarmSurvival.\nEverybody who joins needs the same mod version.\n\nTHE WORLD\nIt is a normal survival world with real terrain, the Nether and the End. Around spawn you find the village square with two supply chests, a river, animal pens, a pumpkin patch, a cliff with a summit, a gorge, a watchhouse with iron bars, and a cabin with a small cave behind it.\nThe places are only added in a world named PixelSwarmSurvival, and only once. Your other worlds stay as they are.\nThe creeper, spider and skeleton at the cabin stand still so that you can copy them. Monsters that spawn at night are real.\n\nTHE FIVE ITEMS\n1. Swarm Core: right click turns the cube body on or off.\n2. Swarm Transfer: right click shoots you up to 50 blocks. Sneak and right click shows a blue ghost first, a second tap goes there. Left click cancels.\n3. Disguise Mask: hold a block, a Water Bucket or a Lava Bucket in the offhand (F), then right click. Right click again with the same thing, or with an empty offhand, to take the disguise off. You keep the block or bucket. While Swarm Core is on, build blocks and pour buckets with your main hand, because blocks and buckets in the offhand are kept for the Disguise Mask and never spill by accident.\n4. Climbing Peak: right click turns you into a climber for walls, cliffs and ceilings.\n5. Block Lift: right click a block to lift it, right click again to put it down. It does not lift chests, barrels, furnaces or other blocks that hold things.\n\nWITHOUT AN ITEM (Swarm Core on)\n- Water: jump in and you become a boat.\n- Copy a mob: right click it with an empty hand. Sneak and right click copies another mob. The powers are in the table below.\n- Cube Squeeze: hold Sneak to fold into a cube and slip through iron bars, fences and closed doors. With an Elytra on, stand on the ground first.\n- Falls and explosions: you break apart and take less damage.\n- Arrows: a hole opens and they fly through.\n- Angel Wings: put on an Elytra.\nHunters can still kill you in every form.\n\nMOB POWERS (right click with an empty hand)\nCreeper         hold to explode, costs you two hearts at most\nEnderman        teleport\nBlaze           small fireball, flies, does not burn\nGhast           big fireball, flies\nSkeleton        arrow\nStray           arrow that slows\nBogged          arrow that poisons\nSnow Golem      snowballs, hold for more\nChicken         lays an egg, falls slowly\nEvoker          row of fangs\nShulker         bullet that follows its target\nWarden          sonic boom\nIron Golem      slam that throws everybody up\nSquid           ink that blinds\nGlow Squid      ink that makes others glow\nPufferfish      poison around you\nAlways on: Bat flies. Spider and Cave Spider climb walls. Slime bounces and lands softly. Rabbit jumps high. Horse runs fast. Dolphin, Axolotl and other water mobs swim fast and breathe water.\n\nKEYS\nH  Host Panel (host only)\nJ  Quick Transfer: first tap shows the ghost, second tap goes\nN  Show or hide name tags on your own screen\nYou can change them in Options, Controls, Key Binds.\n\nCOMMANDS (host only)\n/pixelswarm kit runner     Runner Kit: the five items, a Water Bucket and an Elytra\n/pixelswarm kit hunter     Hunter Kit: diamond gear, bow, arrows and boats\n/pixelswarm branch forms off     turn one group of powers off, or on again with on\n                           groups: forms, mob_abilities, movement, world, protection\n/pixelswarm reload         load the config file again\n/pixelswarm reset          back to human, all powers on again\n/pixelswarm volume 10      sound effects in percent\n\nSETTINGS\nFile: config/pixelswarm.json\nSound volume: audio.sfxVolume = 0.10 (that is 10 percent)\nChange the file, save it, then use /pixelswarm reload.\n",
+      "image": "mc/mods/pixel-swarm/picture.jpg",
+      "icon": null,
+      "tag": "Fabric 1.21.4",
+      "accent": "#06B6D4",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/pixel-swarm/pixel-swarm.jar",
+      "fileName": "pixel-swarm.jar",
+      "sha256": "4f8c7f3c7b1a40b17b17dcc4587c7b26be9699121bc6e7762828a760a74f7132",
+      "size": 1826197,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "worldZip": "mc/mods/pixel-swarm/world.zip",
+      "worldSha256": "43bdbf405e4dc9425e3bc2037de8f146bd084e96a9c516f4f15cb23fbe153588",
+      "worldName": "PixelSwarmSurvival",
+      "worldSize": 3659791,
+      "extraZip": "mc/mods/pixel-swarm/extra.zip",
+      "extraSha256": "a641c9977b0b40fc7dbab45e68f47ff14077383b8024b517576049a91fa870e7",
+      "extraSize": 17506581,
+      "video": "mc/mods/pixel-swarm/showcase.mp4",
+      "videoSha256": "1aa7f389e71cd2424e01ea733cca7fc4d734919c7684dc0143085ffec4a09482",
+      "videoSize": 34303352,
+      "trelloList": null,
+      "trelloUrl": null,
+      "storyline": "BASE VIDEO STORYLINE: Becoming the Pixel Swarm to Escape My Family\n\nThis is broad direction, not a script. Play each beat in your own words, keep the chase moving and let the funny accidents stay in.\n\nTHE CAST\n- Smarty is the Speedrunner with skin deep powers. Cocky, always one trick ahead, and he explains nothing to the hunters.\n- Daddy leads the hunters. He is sure there is a normal explanation, and he gets angrier every time there is not.\n- Lil Bro is the hunter who notices the clues first. Nobody believes him until it is too late.\n- Risky charges in before thinking and takes the worst of every trap.\n\nTHE GOAL\nSmarty has to stay alive until he has dived off the summit and made it back to the village. The hunters have diamond gear and win with one clean kill. The danger is real, so they can win at any time.\n\nACT 1: THE VILLAGE AND THE RIVER\nSmarty shows off in the riverside village. His body breaks into tiny cubes of his own skin and builds itself again. He gives the audience a quick look at his five items, then the hunters arrive in full diamond and the calm is over. He runs for the river with nowhere left to go, jumps, and turns into a boat before he touches the water. The hunters stop at the bank and argue about what they just saw.\n[MOD] Swarm Core on. Run into the river for the Auto-Boat. The spare gear is in the two chests on the village square.\n\nACT 2: THE PUMPKIN PATCH\nSmarty hides as one more pumpkin in the patch while the hunters search it row by row. Lil Bro feels that one pumpkin is wrong. Daddy sends him to look somewhere else. Smarty shuffles a little whenever they turn their backs, until Risky starts hitting every pumpkin in sight. Just before it is his turn he shoots across the field as an orb, and the hunters are left standing in a ring around nothing.\n[MOD] Pumpkin in the offhand and Disguise Mask. Then Swarm Transfer: J once for the blue ghost, J again to go.\n\nACT 3: THE CLIFF, THE JAIL AND THE WATER\nThe hunters push Smarty to the edge of the cliff and believe they have won. He steps off backwards. He bursts into cubes at the bottom, pulls himself together and walks away. They catch up at the watchhouse and shut him behind iron bars, and for a moment it looks like a real capture. Then he folds into a cube and slides out between the bars while Daddy is still celebrating. With the hunters right behind him he drops into the gorge and lies down in the creek as a block of water. They stand almost on top of him. This is the quiet, tense part, so let it last.\n[MOD] Fall Shatter from the cliff. Sneak for the Cube Squeeze through the iron bars. Water Bucket in the offhand and Disguise Mask in the gorge.\n\nACT 4: THE ANIMALS AND THE CREEPER\nSmarty turns the hunt around. He joins the animal pens and lets the hunters walk past a cow that behaves a bit strangely. Then he finds the cabin with a creeper in it and gets a much worse idea. He follows the hunters as a creeper, lets one of them see him too late, and blows up in the middle of the group. While they pick themselves up he is already a shapeless blob pulling himself straight up the cliff face, and they have to take the long way round the back.\n[MOD] Empty hand and right click to copy a cow, then the creeper. Hold right click for the blast. Climbing Peak on the cliff face.\n\nFINALE: THE SUMMIT AND THE LAST DIVE\nAll three hunters reach the summit together and there is no trick left on the hotbar. Smarty puts on the elytra. The sky goes dark, a beam of light comes down, and he rises with a halo and huge white wings. He dives off the cliff over the whole map, skims the river and becomes the boat without slowing down. Back at the village Daddy has one perfect shot. The arrow flies straight through a hole that opens in Smarty's chest, and for one second everybody just stares. Then all of them charge for the final showdown on the village square.\n\nPlay the ending for real. If Smarty makes it to the square and outlasts the last charge, he wins. If a hunter lands the final hit, the family finally beats the swarm, and Lil Bro gets to say he knew it all along.\n[MOD] Elytra for the Angel Wings. Land in the river for the Auto-Boat. Swarm Core on for the arrow hole.\n\nGOOD TO KNOW WHILE FILMING\n- Keep the camera close when he breaks apart or rebuilds. That is the shot people came for.\n- Give each hiding place one clue that viewers can spot before the hunters do.\n- Name tags are hidden from the start, so a disguise is not given away.\n"
+    },
     {
       "id": "tri-scale-chunk",
       "name": "Becoming an ELEMENTAL HYDRA on One Chunk..",
@@ -1375,41 +1410,6 @@
       "videoSize": 0,
       "trelloList": null,
       "trelloUrl": null
-    },
-    {
-      "id": "pixel-swarm",
-      "name": "Pixel Swarm",
-      "version": "0.1.0",
-      "date": "2026-12-27",
-      "summary": "Pixel Swarm",
-      "howTo": "PIXEL SWARM 0.1.0\nMinecraft 1.21.4, Fabric. World: PixelSwarmSurvival\n\nINSTALL WITH THE SMARTY MOD HUB\n1. Close Minecraft.\n2. Find Pixel Swarm in the Smarty Mod Hub and install it.\n3. Start the Smarty 1.21.4 profile and open the world PixelSwarmSurvival.\n\nINSTALL WITH THE .MRPACK\n1. In the Modrinth App choose Add instance, then From file, and pick the Pixel Swarm .mrpack.\n2. Start the new instance and open the world PixelSwarmSurvival.\nEverybody who joins needs the same mod version.\n\nTHE WORLD\nIt is a normal survival world with real terrain, the Nether and the End. Around spawn you find the village square with two supply chests, a river, animal pens, a pumpkin patch, a cliff with a summit, a gorge, a watchhouse with iron bars, and a cabin with a small cave behind it.\nThe places are only added in a world named PixelSwarmSurvival, and only once. Your other worlds stay as they are.\nThe creeper, spider and skeleton at the cabin stand still so that you can copy them. Monsters that spawn at night are real.\n\nTHE FIVE ITEMS\n1. Swarm Core: right click turns the cube body on or off.\n2. Swarm Transfer: right click shoots you up to 50 blocks. Sneak and right click shows a blue ghost first, a second tap goes there. Left click cancels.\n3. Disguise Mask: hold a block, a Water Bucket or a Lava Bucket in the offhand (F), then right click. Right click again with the same thing, or with an empty offhand, to take the disguise off. You keep the block or bucket. While Swarm Core is on, build blocks and pour buckets with your main hand, because blocks and buckets in the offhand are kept for the Disguise Mask and never spill by accident.\n4. Climbing Peak: right click turns you into a climber for walls, cliffs and ceilings.\n5. Block Lift: right click a block to lift it, right click again to put it down. It does not lift chests, barrels, furnaces or other blocks that hold things.\n\nWITHOUT AN ITEM (Swarm Core on)\n- Water: jump in and you become a boat.\n- Copy a mob: right click it with an empty hand. Sneak and right click copies another mob. The powers are in the table below.\n- Cube Squeeze: hold Sneak to fold into a cube and slip through iron bars, fences and closed doors. With an Elytra on, stand on the ground first.\n- Falls and explosions: you break apart and take less damage.\n- Arrows: a hole opens and they fly through.\n- Angel Wings: put on an Elytra.\nHunters can still kill you in every form.\n\nMOB POWERS (right click with an empty hand)\nCreeper         hold to explode, costs you two hearts at most\nEnderman        teleport\nBlaze           small fireball, flies, does not burn\nGhast           big fireball, flies\nSkeleton        arrow\nStray           arrow that slows\nBogged          arrow that poisons\nSnow Golem      snowballs, hold for more\nChicken         lays an egg, falls slowly\nEvoker          row of fangs\nShulker         bullet that follows its target\nWarden          sonic boom\nIron Golem      slam that throws everybody up\nSquid           ink that blinds\nGlow Squid      ink that makes others glow\nPufferfish      poison around you\nAlways on: Bat flies. Spider and Cave Spider climb walls. Slime bounces and lands softly. Rabbit jumps high. Horse runs fast. Dolphin, Axolotl and other water mobs swim fast and breathe water.\n\nKEYS\nH  Host Panel (host only)\nJ  Quick Transfer: first tap shows the ghost, second tap goes\nN  Show or hide name tags on your own screen\nYou can change them in Options, Controls, Key Binds.\n\nCOMMANDS (host only)\n/pixelswarm kit runner     Runner Kit: the five items, a Water Bucket and an Elytra\n/pixelswarm kit hunter     Hunter Kit: diamond gear, bow, arrows and boats\n/pixelswarm branch forms off     turn one group of powers off, or on again with on\n                           groups: forms, mob_abilities, movement, world, protection\n/pixelswarm reload         load the config file again\n/pixelswarm reset          back to human, all powers on again\n/pixelswarm volume 10      sound effects in percent\n\nSETTINGS\nFile: config/pixelswarm.json\nSound volume: audio.sfxVolume = 0.10 (that is 10 percent)\nChange the file, save it, then use /pixelswarm reload.\n",
-      "image": "mc/mods/pixel-swarm/picture.jpg",
-      "icon": null,
-      "tag": "Fabric 1.21.4",
-      "accent": "#06B6D4",
-      "baseId": "fabric-1.21.4",
-      "mcVersion": "1.21.4",
-      "loader": "fabric",
-      "file": "mc/mods/pixel-swarm/pixel-swarm.jar",
-      "fileName": "pixel-swarm.jar",
-      "sha256": "4f8c7f3c7b1a40b17b17dcc4587c7b26be9699121bc6e7762828a760a74f7132",
-      "size": 1826197,
-      "everyone": true,
-      "always": false,
-      "isNew": true,
-      "worldZip": "mc/mods/pixel-swarm/world.zip",
-      "worldSha256": "43bdbf405e4dc9425e3bc2037de8f146bd084e96a9c516f4f15cb23fbe153588",
-      "worldName": "PixelSwarmSurvival",
-      "worldSize": 3659791,
-      "extraZip": "mc/mods/pixel-swarm/extra.zip",
-      "extraSha256": "a641c9977b0b40fc7dbab45e68f47ff14077383b8024b517576049a91fa870e7",
-      "extraSize": 17506581,
-      "video": "mc/mods/pixel-swarm/showcase.mp4",
-      "videoSha256": "1aa7f389e71cd2424e01ea733cca7fc4d734919c7684dc0143085ffec4a09482",
-      "videoSize": 34303352,
-      "trelloList": null,
-      "trelloUrl": null,
-      "storyline": "BASE VIDEO STORYLINE: Becoming the Pixel Swarm to Escape My Family\n\nThis is broad direction, not a script. Play each beat in your own words, keep the chase moving and let the funny accidents stay in.\n\nTHE CAST\n- Smarty is the Speedrunner with skin deep powers. Cocky, always one trick ahead, and he explains nothing to the hunters.\n- Daddy leads the hunters. He is sure there is a normal explanation, and he gets angrier every time there is not.\n- Lil Bro is the hunter who notices the clues first. Nobody believes him until it is too late.\n- Risky charges in before thinking and takes the worst of every trap.\n\nTHE GOAL\nSmarty has to stay alive until he has dived off the summit and made it back to the village. The hunters have diamond gear and win with one clean kill. The danger is real, so they can win at any time.\n\nACT 1: THE VILLAGE AND THE RIVER\nSmarty shows off in the riverside village. His body breaks into tiny cubes of his own skin and builds itself again. He gives the audience a quick look at his five items, then the hunters arrive in full diamond and the calm is over. He runs for the river with nowhere left to go, jumps, and turns into a boat before he touches the water. The hunters stop at the bank and argue about what they just saw.\n[MOD] Swarm Core on. Run into the river for the Auto-Boat. The spare gear is in the two chests on the village square.\n\nACT 2: THE PUMPKIN PATCH\nSmarty hides as one more pumpkin in the patch while the hunters search it row by row. Lil Bro feels that one pumpkin is wrong. Daddy sends him to look somewhere else. Smarty shuffles a little whenever they turn their backs, until Risky starts hitting every pumpkin in sight. Just before it is his turn he shoots across the field as an orb, and the hunters are left standing in a ring around nothing.\n[MOD] Pumpkin in the offhand and Disguise Mask. Then Swarm Transfer: J once for the blue ghost, J again to go.\n\nACT 3: THE CLIFF, THE JAIL AND THE WATER\nThe hunters push Smarty to the edge of the cliff and believe they have won. He steps off backwards. He bursts into cubes at the bottom, pulls himself together and walks away. They catch up at the watchhouse and shut him behind iron bars, and for a moment it looks like a real capture. Then he folds into a cube and slides out between the bars while Daddy is still celebrating. With the hunters right behind him he drops into the gorge and lies down in the creek as a block of water. They stand almost on top of him. This is the quiet, tense part, so let it last.\n[MOD] Fall Shatter from the cliff. Sneak for the Cube Squeeze through the iron bars. Water Bucket in the offhand and Disguise Mask in the gorge.\n\nACT 4: THE ANIMALS AND THE CREEPER\nSmarty turns the hunt around. He joins the animal pens and lets the hunters walk past a cow that behaves a bit strangely. Then he finds the cabin with a creeper in it and gets a much worse idea. He follows the hunters as a creeper, lets one of them see him too late, and blows up in the middle of the group. While they pick themselves up he is already a shapeless blob pulling himself straight up the cliff face, and they have to take the long way round the back.\n[MOD] Empty hand and right click to copy a cow, then the creeper. Hold right click for the blast. Climbing Peak on the cliff face.\n\nFINALE: THE SUMMIT AND THE LAST DIVE\nAll three hunters reach the summit together and there is no trick left on the hotbar. Smarty puts on the elytra. The sky goes dark, a beam of light comes down, and he rises with a halo and huge white wings. He dives off the cliff over the whole map, skims the river and becomes the boat without slowing down. Back at the village Daddy has one perfect shot. The arrow flies straight through a hole that opens in Smarty's chest, and for one second everybody just stares. Then all of them charge for the final showdown on the village square.\n\nPlay the ending for real. If Smarty makes it to the square and outlasts the last charge, he wins. If a hunter lands the final hit, the family finally beats the swarm, and Lil Bro gets to say he knew it all along.\n[MOD] Elytra for the Angel Wings. Land in the river for the Auto-Boat. Swarm Core on for the arrow hole.\n\nGOOD TO KNOW WHILE FILMING\n- Keep the camera close when he breaks apart or rebuilds. That is the shot people came for.\n- Give each hiding place one clue that viewers can spot before the hunters do.\n- Name tags are hidden from the start, so a disguise is not given away.\n"
     }
   ]
 }
