@@ -17,7 +17,7 @@
         "blizzard-lockdown"
       ],
       "subtitle": "5-stage snowstorm, fitted crew puffers \u0026 hoodies, 6-layer snow tornado, Santa Daddy \u0026 flying sleigh! Press F1 for controls.",
-      "image": null
+      "image": "mods/blizzard-lockdown/picture.jpg"
     },
     {
       "name": "1 Second +1 LEGS in Who\u0027s Your Daddy",
@@ -146,7 +146,7 @@
       "isNew": true,
       "extraZip": null,
       "extraSha256": null,
-      "guid": null,
+      "guid": "com.smarty.blizzardlockdown",
       "replaces": null,
       "folder": null,
       "video": "mods/blizzard-lockdown/showcase.mp4",
