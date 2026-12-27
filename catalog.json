@@ -12,6 +12,14 @@
   },
   "sets": [
     {
+      "name": "Surviving 99 Years as a YouTuber in Who’s Your Daddy",
+      "mods": [
+        "surviving-99-years"
+      ],
+      "subtitle": "Creator Century • F1 opens the Director Panel. Film, upload and age up to Year 99.",
+      "image": "mods/surviving-99-years/picture.jpg"
+    },
+    {
       "name": "We Got Stuck in a BLIZZARD in Who\u0027s Your Daddy",
       "mods": [
         "blizzard-lockdown"
@@ -125,6 +133,36 @@
     }
   ],
   "mods": [
+    {
+      "id": "surviving-99-years",
+      "name": "Surviving 99 Years as a YouTuber in Who’s Your Daddy",
+      "version": "0.1.0",
+      "date": "2026-12-27",
+      "summary": "Film pranks, upload clips and grow a bedroom studio from Year 1 to Year 99 while Daddy tries to confiscate the camera.",
+      "howTo": "Creator Century — Surviving 99 Years as a YouTuber in Who's Your Daddy (v0.1.0)\nPlugin GUID: com.smarty.surviving99years\nAssembly:    Surviving99Years.dll\nPhoton:      101 (state cache), 102 (actions), 103 (FX), 104 (countdown/viral pulse)\nDependencies: Who's Your Daddy Remake (BuildID 20156495, Unity 2021.3.42f1 IL2CPP),\n              BepInEx 6.0.0-be.729 (.NET 6.0.7), WYDHax.dll\n\n100% PANEL-CONTROLLED — NO CHAT COMMANDS NEEDED OR SUPPORTED.\nAll mod controls live inside the yellow-and-graphite Director Panel (F1).\n\n======================================================================\nCONTROLS (configurable in BepInEx\\config\\com.smarty.surviving99years.cfg)\n======================================================================\n  F1   Open / close the Director Panel (4 tabs: Era & Mod, Gear & Items,\n       Studio & Subs, Daddy & Finale). Releases mouse cursor while open.\n  F2   Toggle Clean Filming Mode (hides HUD pills and bottom key hint).\n  F    Interact:\n       - Stand near the placed Pocket Laptop -> open Upload / Take Down UI\n         (buttons: UPLOAD, TAKE DOWN, DRAMA SURGE, and Carry to pick it back up)\n       - Stand near the Gaming Chair -> sit / stand up\n       - Stand near the Slop Stew bowl -> taste-test gag + viral bonus\n       - Stand near a dropped world prop -> pick it up into your gear slot\n       - Daddy near a Baby holding a Camera -> confiscate the Camera\n       - Near a Camera inside water (20s Water Rescue) -> rescue the Camera\n  J    Use active held mod gear:\n       - DSLR / Vlog Camera: hold to film through the corner-bracket\n         viewfinder with live face-tracking box and recording bar\n       - Prank Egg Carton: throw a ballistic egg (leaves 3D splat + yolk VFX)\n       - Pocket Laptop: pop-place onto desk or floor (tiny -> full size)\n       - Slop Stew Bowl: place the steaming stew bowl in front of you\n       - Play Buttons (Silver / Gold / Diamond): hold pose or mount on wall\n       - Elder Cane: tap / pose\n  K    Cycle active mod gear slot (None -> unlocked gear items).\n       (If you are holding a base-game item like Outlet Covers, equipping mod\n       gear automatically switches to an empty hotbar slot 1-4; if all 4 slots\n       are full, a toast prompts you to empty one.)\n  O    Drop active mod gear as a usable world object.\n  Esc  Close the Director Panel or Laptop Upload screen if open.\n\nAll hotkeys automatically pause while typing in chat, inside the pause menu,\nduring loading screens, or while WYDHax is open.\n\n======================================================================\nKEYBIND NON-OVERLAP AUDIT (against base WYD Remake & WYDHax.dll)\n======================================================================\n  Base WYD: W, A, S, D, LeftShift, Space, C, E, Q, R, T, X, Tab,\n            1-4, LMB, RMB, Enter, . (chat), Esc (pause)\n  WYDHax:   H, Q, `, Ctrl+1..9, Ctrl+Num5, Ctrl+V/X/Z, Ctrl+Shift+E/T/V/X/Z\n  This Mod: F1, F2, F, J, K, O  (ZERO overlaps with base WYD or WYDHax)\n  * Note: On a real cast install running sibling mods, change PanelKey /\n    CleanHudKey in com.smarty.surviving99years.cfg if another mod also uses F1/F2.\n\n======================================================================\nDIRECTOR PANEL TABS (F1)\n======================================================================\n  Tab 1 — Era & Mod\n    - Mod Enabled (ON/OFF toggle)\n    - Year stepper (- / + from Year 1 to Year 99, Manual-Only progression)\n    - Era Presets: Year 1 (Baby), Year 20 (Teen), Year 50 (Adult), Year 99 (Elder)\n    - Full Round Reset (restores vanilla house, characters, and counters)\n\n  Tab 2 — Gear & Items\n    - Equip/Summon: DSLR Camera, Vlog Camera, Prank Egg Carton, Pocket Laptop,\n      Slop Stew Bowl, Silver Play Button, Gold Play Button, Diamond Play Button,\n      Elder Cane\n    - Clear World Props (removes dropped eggs, splats, bowls, spare laptops)\n\n  Tab 3 — Studio & Subs\n    - Studio Tier stepper (0 Bare -> 1 Starter -> 2 Year 20 Neon -> 3 Year 99 Pile)\n    - Diamond Play Button Pile toggle (chest-deep walkable center mound)\n    - Live Subscribers / Views readout + quick +10K / +100K / +1M / +10M test boosts\n    - Upload Latest Clip / Take Down Latest Clip shortcuts\n    - Respawn / Teleport to Creator Studio (BabysRoom)\n\n  Tab 4 — Daddy & Finale\n    - Babysitter Apron & Bow toggle (for Daddy character)\n    - Confiscate Camera / Send Baby to Time-Out\n    - Trigger 20-Second Camera Water Rescue (dunks camera into pool/water demo)\n    - Trigger Viral Drama Surge (exponential views + sparkle burst)\n    - Trigger Next-Gen Egg Finale (playful egg barrage toward Year 99 elders)\n    - Camera Confiscation / Water Rescue toggles\n\nTested in isolated solo Baby and Daddy rounds. Multiplayer is unverified. At Year 99 the apron can lift away while Daddy walks. Allow a second for Smarty’s hair to change. The camera is hidden in first-person filming mode.",
+      "storyline": "Creator Century\n\nBaby wants to reach a million subscribers before turning 99. Daddy plays the babysitter who keeps walking into the shot. Let the cast improvise each upload.\n\nFirst upload\n[MOD] Open F1 and start at Year 1. Use K to find the camera and hold J to film a tour of the bare studio. Place the laptop with J and use F to upload. Save the first subscriber count for the final comparison.\n\nThe prank channel\n[MOD] Move to Year 20 and upgrade the studio. Film a slop stew taste test or an egg prank. Let Daddy try to confiscate the camera. If the cast wants a chase, trigger Water Rescue and give the crew 20 seconds to get the camera back with F.\n\nThe comeback\n[MOD] Advance to Year 50. Upload the rescue clip, trigger Drama Surge and reveal the play button pile. Compare the studio with the opening shot.\n\nYear 99\n[MOD] Move to Year 99 for the silver hair and cane reveal. Hold still for a family portrait, show the subscriber count, then trigger the Next-Gen Egg Finale.",
+      "image": "mods/surviving-99-years/picture.jpg",
+      "icon": "mods/surviving-99-years/icon.png",
+      "tag": "",
+      "accent": "#FFC836",
+      "file": "mods/surviving-99-years/Surviving99Years.dll",
+      "fileName": "Surviving99Years.dll",
+      "sha256": "273f2f0ebae1fac5e735ee66bc66a858462fdce7215583a124bdcb3583744f84",
+      "size": 5434880,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "extraZip": "",
+      "extraSha256": "",
+      "guid": "com.smarty.surviving99years",
+      "replaces": "",
+      "folder": "",
+      "video": "mods/surviving-99-years/showcase.mp4",
+      "videoSha256": "4e7a3aa75987718b929e9602594a53c6e4d17ef73a9bf10b853bfc079a8dee89",
+      "videoSize": 24010676,
+      "trelloList": "",
+      "trelloUrl": ""
+    },
     {
       "id": "blizzard-lockdown",
       "name": "We Got Stuck in a BLIZZARD in Who\u0027s Your Daddy",
