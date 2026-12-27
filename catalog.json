@@ -12,7 +12,7 @@
   },
   "sets": [
     {
-      "name": "Top 5 Secret Bases",
+      "name": "Top 5 Most SECRET Bases in Who's Your Daddy!",
       "mods": [
         "secretbases"
       ],
@@ -20,7 +20,7 @@
       "image": "mods/secretbases/picture.jpg"
     },
     {
-      "name": "Surviving 99 Years as a YouTuber in Who’s Your Daddy",
+      "name": "Surviving 99 Years in Who's Your Daddy",
       "mods": [
         "surviving-99-years"
       ],
@@ -28,7 +28,7 @@
       "image": "mods/surviving-99-years/picture.jpg"
     },
     {
-      "name": "We Got Stuck in a BLIZZARD in Who\u0027s Your Daddy",
+      "name": "We Got Stuck in a Blizzard...",
       "mods": [
         "blizzard-lockdown"
       ],
@@ -52,7 +52,7 @@
       "image": "mods/speed-every-second/picture.jpg"
     },
     {
-      "name": "Using TIME TRAVEL to Prank My Family",
+      "name": "Using TIME TRAVEL to Prank My Family..",
       "mods": [
         "time-travel-prank"
       ],
@@ -60,7 +60,7 @@
       "image": "mods/time-travel-prank/picture.jpg"
     },
     {
-      "name": "We Built a TORNADO BUNKER in Who\u0027s Your Daddy",
+      "name": "We Built a TORNADO BUNKER in Who's Your Daddy!",
       "mods": [
         "tornado-bunker"
       ],
@@ -68,7 +68,7 @@
       "image": "mods/tornado-bunker/picture.jpg"
     },
     {
-      "name": "We Got Trapped in the BACKROOMS...",
+      "name": "We Got Trapped in the BACKROOMS..",
       "mods": [
         "backrooms-trapped"
       ],
@@ -76,7 +76,7 @@
       "image": "mods/backrooms-trapped/picture.jpg"
     },
     {
-      "name": "Daddy is SICK and Needs HELP in Who\u0027s Your Daddy",
+      "name": "Daddy is SICK and Needs HELP in Who's Your Daddy!",
       "mods": [
         "daddy-is-sick"
       ],
@@ -92,7 +92,7 @@
       "image": "mods/my-own-city/picture.jpg"
     },
     {
-      "name": "Realistic Dog video",
+      "name": "I Pretended to be a REALISTIC DOG in Who's Your Daddy...",
       "mods": [
         "realistic-dog"
       ],
@@ -100,7 +100,7 @@
       "image": "mods/realistic-dog/picture.jpg"
     },
     {
-      "name": "Stuck Together",
+      "name": "We're Stuck TOGETHER in Who's Your Daddy!",
       "mods": [
         "stucktogether"
       ],
@@ -108,7 +108,7 @@
       "image": "mods/stucktogether/picture.jpg"
     },
     {
-      "name": "Stranded 7 Days",
+      "name": "Stranded 7 Days on a Deserted Island",
       "mods": [
         "castawayisland"
       ],
@@ -116,7 +116,7 @@
       "image": "mods/castawayisland/picture.jpg"
     },
     {
-      "name": "Pick a Slide",
+      "name": "Pick a Slide in Who's Your Daddy!",
       "mods": [
         "pickaslide"
       ],
@@ -124,7 +124,7 @@
       "image": "mods/pickaslide/picture.jpg"
     },
     {
-      "name": "Portal Gun Pranks",
+      "name": "Using PORTAL to Trick My Family in Who's Your Daddy!",
       "mods": [
         "portalpranks"
       ],
@@ -132,7 +132,7 @@
       "image": "mods/portalpranks/picture.jpg"
     },
     {
-      "name": "Dragon Family",
+      "name": "Adopted by a DRAGON FAMILY in Whos Your Daddy!",
       "mods": [
         "dragon-family"
       ],
@@ -143,7 +143,7 @@
   "mods": [
     {
       "id": "surviving-99-years",
-      "name": "Surviving 99 Years as a YouTuber in Who’s Your Daddy",
+      "name": "Surviving 99 Years in Who's Your Daddy",
       "version": "0.1.0",
       "date": "2026-12-27",
       "summary": "Film pranks, upload clips and grow a bedroom studio from Year 1 to Year 99 while Daddy tries to confiscate the camera.",
@@ -173,7 +173,7 @@
     },
     {
       "id": "blizzard-lockdown",
-      "name": "We Got Stuck in a BLIZZARD in Who\u0027s Your Daddy",
+      "name": "We Got Stuck in a Blizzard...",
       "version": "0.2.1",
       "date": "2026-12-27",
       "summary": "Survive a 5-stage blizzard inside the WYD house with fitted crew puffers, hoodies, beanies \u0026 gloves, buried shovelable doors, blackout + generator, frozen pool, footprints, snowman \u0026 snowballs, a 6-layer snow tornado toss, playable Santa Daddy \u0026 flying reindeer sleigh — plus an in-game Sound Effects toggle!",
@@ -263,7 +263,7 @@
     },
     {
       "id": "time-travel-prank",
-      "name": "Using TIME TRAVEL to Prank My Family",
+      "name": "Using TIME TRAVEL to Prank My Family..",
       "version": "2.2.0",
       "date": "2026-12-24",
       "summary": "Prank your family with a time machine! Press [F8] for the menu. Open purple portals, zap people old, drive Old Daddy\u0027s wheelchair, be Old Little Bro with his cane, a caveman or little-kid Daddy, and visit the year 2096 or the dinosaurs. New in 2.2.0: items sit properly in the hand, everybody sees them, a new menu, and several rounds in a row work.",
@@ -293,7 +293,7 @@
     },
     {
       "id": "tornado-bunker",
-      "name": "We Built a TORNADO BUNKER in Who\u0027s Your Daddy",
+      "name": "We Built a TORNADO BUNKER in Who's Your Daddy!",
       "version": "1.0.0",
       "date": "2026-12-21",
       "summary": "Start in the pristine native WYD House with zero prebuilt walls, grab 4 real native building tools (Power Drill, Bolted Wood Plank, Red Brick Stack, Storm Radar Remote), fortify doorways/windows, and build a walk-in riveted steel Tornado Bunker with working Vault Blast Door before an EF5 volumetric tornado tears down the entire house and neighborhood — leaving ONLY your bunker safe (with 1-click full house reset)!",
@@ -323,7 +323,7 @@
     },
     {
       "id": "backrooms-trapped",
-      "name": "We Got Trapped in the BACKROOMS...",
+      "name": "We Got Trapped in the BACKROOMS..",
       "version": "1.1.9",
       "date": "2026-12-22",
       "summary": "Walk through the Living Room glitch into the Backrooms: a new large random map every match. Find 3 fuses, power 3 breakers and get out through the exit gate. The Wire Stalker hunts you: a warning and red screen edges when it sees you, a harmless jumpscare when it catches you. Wavy plays tag and can be played. Record tapes with the VHS camcorder and hide in lockers. Everything is in the F1 panel.",
@@ -353,7 +353,7 @@
     },
     {
       "id": "daddy-is-sick",
-      "name": "Daddy is SICK and Needs HELP in Who\u0027s Your Daddy",
+      "name": "Daddy is SICK and Needs HELP in Who's Your Daddy!",
       "version": "0.6.1",
       "date": "2026-12-18",
       "summary": "Drop a banana peel at home, help Daddy after his tumble, run the hospital equipment and sign his cast with crayons.",
@@ -413,7 +413,7 @@
     },
     {
       "id": "realistic-dog",
-      "name": "Good Boy / Bad Dog",
+      "name": "I Pretended to be a REALISTIC DOG in Who's Your Daddy...",
       "version": "0.1.0",
       "date": "2026-12-17",
       "summary": "Become a fluffy photorealistic Golden Retriever puppy in Who\u0027s Your Daddy! 6 Golden Bones, Sniff, Snatch, Hold-to-Bury + Sit Clue, Business, Zoomies, Under-Door Burrow, Tug, Dog Catcher Kennel, Owner Hearts/Collar/Whistle \u0026 3m Big Dog Finale.",
@@ -443,7 +443,7 @@
     },
     {
       "id": "stucktogether",
-      "name": "Stuck Together",
+      "name": "We're Stuck TOGETHER in Who's Your Daddy!",
       "version": "0.2.0",
       "date": "2026-12-14",
       "summary": "Elastic 1-Body Merge (Baby+Baby, Daddy+Baby, Mega-Body): skin \u0026 outfit stripes stretch directly out of your body, hard tether limits (1.35/2.15/2.90 m), sleek place-anywhere Fusion Pad \u0026 Split Chamber (F5/F6), F2 Sync-Jump, infinite stamina, and Admin-Commands-safe F-keys.",
@@ -473,7 +473,7 @@
     },
     {
       "id": "castawayisland",
-      "name": "Stranded 7 Days",
+      "name": "Stranded 7 Days on a Deserted Island",
       "version": "0.4.1",
       "date": "2026-12-15",
       "summary": "Guided 7-day island survival: true curled-finger grips (axe, mallet, blueprint, stick, coconut, fish skewer), anchored FPS tools, falling palms, Fortnite building with walkable ramps, sand writing, skinned wildlife, infinite stamina, universal outfits, and Admin-safe F1–F8 keys.",
@@ -503,7 +503,7 @@
     },
     {
       "id": "portalpranks",
-      "name": "Portal Gun Pranks",
+      "name": "Using PORTAL to Trick My Family in Who's Your Daddy!",
       "version": "0.2.0",
       "date": "2026-12-11",
       "summary": "True hotbar Dual-Rift Portal Gun with live see-through portals to sky-drop, loop, bounce, shrink, or prank the family.",
@@ -593,7 +593,7 @@
     },
     {
       "id": "pickaslide",
-      "name": "Pick a Slide",
+      "name": "Pick a Slide in Who's Your Daddy!",
       "version": "0.1.0",
       "date": "2026-12-11",
       "summary": "23 \u0027Would You Rather\u0027 slide rooms with live votes, Rich vs Poor outfits, push-to-shove, Backrooms, Poolrooms, and a T-Rex prank elevator.",
@@ -623,7 +623,7 @@
     },
     {
       "id": "secretbases",
-      "name": "Top 5 Secret Bases",
+      "name": "Top 5 Most SECRET Bases in Who's Your Daddy!",
       "version": "0.2.1",
       "date": "2026-12-27",
       "summary": "Discover five hidden rooms, from a bookshelf spy den to a gaming lounge in the clouds. Press F to interact and V for a hint.",
@@ -653,7 +653,7 @@
     },
     {
       "id": "militarybunker",
-      "name": "100 Days Military Bunker",
+      "name": "Surviving 100 Days in SECRET MILITARY BUNKER",
       "version": "0.2.0",
       "date": "2026-12-11",
       "summary": "From the video: Surviving 100 Days in SECRET MILITARY BUNKER",
@@ -683,7 +683,7 @@
     },
     {
       "id": "wydhax-with-luckyblocks",
-      "name": "Giant Lucky Block",
+      "name": "What's Inside Daddy's GIANT LUCKY BLOCK..",
       "version": "1.0.0",
       "date": "2026-12-10",
       "summary": "From the video: What\u0027s Inside Daddy\u0027s GIANT LUCKY BLOCK... Swaps with WYDHax: only one of the two can be on.",
@@ -713,7 +713,7 @@
     },
     {
       "id": "trapped-in-the-sky",
-      "name": "Trapped in the Sky",
+      "name": "We're Trapped in The Sky in Who's Your Daddy!",
       "version": "0.6.2",
       "date": "2026-12-10",
       "summary": "From the video: We\u0027re Trapped in The Sky in Who\u0027s Your Daddy!",
@@ -743,7 +743,7 @@
     },
     {
       "id": "flood",
-      "name": "Escape the Flood",
+      "name": "We ESCAPED A FLOOD in Who's Your Daddy!",
       "version": "0.7.0",
       "date": "2026-12-10",
       "summary": "From the video: We ESCAPED A FLOOD in Who\u0027s Your Daddy!",
@@ -773,7 +773,7 @@
     },
     {
       "id": "glitch-infection",
-      "name": "Glitch Infection",
+      "name": "Surviving the GLITCH Infection! (Who's Your Daddy)",
       "version": "0.2.3",
       "date": "2026-12-10",
       "summary": "From the video: Surviving the GLITCH Infection! (Who\u0027s Your Daddy)",
@@ -803,7 +803,7 @@
     },
     {
       "id": "custom-house",
-      "name": "Smarty vs Daddy House",
+      "name": "Smarty vs. Daddy CUSTOM HOUSE!",
       "version": "0.7.0",
       "date": "2026-12-10",
       "summary": "From the video: Smarty vs. Daddy CUSTOM HOUSE!",
@@ -833,7 +833,7 @@
     },
     {
       "id": "waterpark",
-      "name": "Backyard Waterpark",
+      "name": "I Built a WATERPARK in My Backyard..",
       "version": "0.5.1",
       "date": "2026-12-10",
       "summary": "From the video: I Built a WATERPARK in My Backyard..",
@@ -863,7 +863,7 @@
     },
     {
       "id": "coaster",
-      "name": "Backyard Roller Coaster",
+      "name": "I Built a ROLLER COASTER in My Backyard..",
       "version": "0.1.1",
       "date": "2026-12-10",
       "summary": "From the video: I Built a ROLLER COASTER in My Backyard..",
@@ -923,7 +923,7 @@
     },
     {
       "id": "dragon-family",
-      "name": "Dragon Family",
+      "name": "Adopted by a DRAGON FAMILY in Whos Your Daddy!",
       "version": "0.1.2",
       "date": "2026-12-09",
       "summary": "Hatch the egg and Daddy becomes a dragon: fly, breathe fire, slam, and raise a Dragon Kid.",
@@ -953,7 +953,7 @@
     },
     {
       "id": "color-swap",
-      "name": "We Swapped Colors",
+      "name": "WE SWAPPED COLORS.. (Who's Your Daddy)",
       "version": "0.3.0",
       "date": "2026-12-09",
       "summary": "A swapper machine that recolours players, props and rooms.",
@@ -983,7 +983,7 @@
     },
     {
       "id": "tiny-base",
-      "name": "Secret Tiny Base",
+      "name": "We Built a Secret Tiny Base in Who's Your Daddy!",
       "version": "0.2.2",
       "date": "2026-12-09",
       "summary": "Shrink down and build a secret tiny base inside the house.",
@@ -1013,7 +1013,7 @@
     },
     {
       "id": "secure-house",
-      "name": "Most Secure House",
+      "name": "Daddy vs The Most Secure House (Who's Your Daddy)",
       "version": "0.3.2",
       "date": "2026-12-09",
       "summary": "Lock down the house: cameras, alarms and traps to keep the baby safe.",
@@ -1043,7 +1043,7 @@
     },
     {
       "id": "elements",
-      "name": "Elemental Powers",
+      "name": "We Unlocked ELEMENTAL POWERS in Who's Your Daddy!",
       "version": "1.0.0",
       "date": "2026-12-09",
       "summary": "Five elemental powers to throw around the house.",
@@ -1073,7 +1073,7 @@
     },
     {
       "id": "fat-to-fit",
-      "name": "Fat to Fit",
+      "name": "Fat to Fit in Who's Your Daddy!",
       "version": "0.6.0",
       "date": "2026-12-09",
       "summary": "Junk food makes you chonky, gym equipment makes you buff.",
@@ -1103,7 +1103,7 @@
     },
     {
       "id": "fake-world",
-      "name": "Trapped in a Fake World",
+      "name": "Trapping Our Daddy in a FAKE WORLD..",
       "version": "0.3.1",
       "date": "2026-12-09",
       "summary": "Troll one player from a panel: the sky breaks into code and the yard loops.",
@@ -1133,7 +1133,7 @@
     },
     {
       "id": "home-alone",
-      "name": "Home Alone",
+      "name": "We're Home Alone in Who's Your Daddy!",
       "version": "0.3.1",
       "date": "2026-12-09",
       "summary": "Defend the house with traps while you are home alone.",
@@ -1163,7 +1163,7 @@
     },
     {
       "id": "invisibility",
-      "name": "Invisible Hide \u0026 Seek",
+      "name": "Using Invisibility to CHEAT in Hide and Seek (Who's Your Daddy)",
       "version": "0.1.7",
       "date": "2026-12-09",
       "summary": "Turn invisible and sneak around the house.",
@@ -1193,7 +1193,7 @@
     },
     {
       "id": "eating-world",
-      "name": "Eating Daddy\u0027s World",
+      "name": "Eating My Daddy's Entire World in Who's Your Daddy..",
       "version": "0.8.1",
       "date": "2026-12-09",
       "summary": "Smarty grows as he eats, from crumbs up to the whole map.",
