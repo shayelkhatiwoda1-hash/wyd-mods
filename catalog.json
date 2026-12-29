@@ -146,6 +146,14 @@
       ],
       "subtitle": "Adopted by a DRAGON FAMILY in Whos Your Daddy!",
       "image": "mods/dragon-family/picture.jpg"
+    },
+    {
+      "name": "What LEFT This GIANT KEY in Who's Your Daddy?!",
+      "mods": [
+        "jupiter-key"
+      ],
+      "subtitle": "What LEFT This GIANT KEY in Who's Your Daddy?!",
+      "image": "mods/jupiter-key/picture.jpg"
     }
   ],
   "mods": [
@@ -1288,6 +1296,36 @@
       "videoSize": 0,
       "trelloList": null,
       "trelloUrl": null
+    },
+    {
+      "id": "jupiter-key",
+      "name": "What LEFT This GIANT KEY in Who's Your Daddy?!",
+      "version": "1.0.3",
+      "date": "2026-12-29",
+      "summary": "What LEFT This GIANT KEY in Who's Your Daddy?!",
+      "howTo": "WHAT LEFT THIS GIANT KEY IN WHO'S YOUR DADDY?!\nLost From Jupiter 1.0.3 (JupiterKey.dll)\n\nPlay it without other video mods: they may use the same keys.\n\nINSTALL\n1. Everybody in the lobby copies the same JupiterKey.dll into\n   Whos Your Daddy\\Remake\\BepInEx\\plugins\\\n2. Start the game and a private round as usual. Nothing to set up:\n   the pool is already closed when the round begins.\n3. This mod makes the round 45 minutes long. If you change that\n   (RoundMinutes, see TUNING), everybody needs the same number.\n\nKEYS\nF    use the thing in front of you (a small label says what it does)\nLMB  use the tool in your hand (hammer, hose, duster, jar)\nQ    put the tool down\nG    near the pool: pull the cover over the key to hide it from Daddy.\n     G again takes it off; by itself it comes off after 22 seconds\nF4   host only: the panel. F4 again moves down, F picks and closes it,\n     Esc closes it without picking.\n     It opens on the same row next time, so F4 then F repeats a pick\nF7   hide this mod's text for clean shots (the panel still shows while\n     you have it open)\nM    mute this mod's sounds, or turn them back on. Only for you: each\n     player presses it on their own PC. It is remembered next time.\n     The game's own sounds stay (change those in the game's menu)\n\nTHE STORY\n1. POOL CLOSED   Four padlocks. The little keys have legs: catch the four\n                 little Keis in the house (chase one until it is out of\n                 breath), lead them to the padlocks.\n2. GREEN SLIME   The pump has lost its red wheel (washer room). Fit it,\n                 then hold F to turn it.\n3. SPACE ROCK    Sledgehammer (garage). Smash the ten slabs off the key.\n4. THE FACE      Hose nozzle (by the hose reel). Wash the crust off the face.\n5. AWAKE         Play with it (list below). Night comes after 4 minutes.\n6. KEI NIGHT     Little Keis knock on the windows and steal things.\n                 Read the giant tag on the key's ring.\n7. MUM           Look over the roof. Best seen from the far side of the pool,\n                 on the rolled-up cover. First person shows the most.\nIn the empty pool, go to a side wall: F = Climb out.\nIf nothing happens for a while, a small message says what to do next.\n\nTHINGS TO MESS WITH (once it is awake)\n- Tickle the nose 3 times with the feather duster (kitchen): the sneeze\n  sends everybody near it flying. Nobody gets hurt.\n- Hold any normal item at its mouth, F: it chews it and spits it out as gold.\n- Slide down the blade, swing on the big ring.\n- F at the side of its face: sunglasses, party hat, top hat, duck ring.\n- Rub its forehead: you are a mini Kei for 40 seconds.\n- Glass jar (kitchen island): catch up to 3 little Keis, let them out near Daddy.\n- Hit it with the hammer, asleep or awake: it grunts and throws off\n  whoever stands on it.\n- Tapes \"Jupiter 2011\" lie about, one more with each step.\n  The old TV in the living room plays them.\n- Hose the others.\n\nHOST PANEL (F4)\nNext step / Start this step again / Go back a step / Knock knock / SNEEZE /\nLet 4 mini Keis loose / Next hat / Everybody a mini Kei / Low gravity /\n2011 camcorder look / Give me this step's tool / Mum again / Start over /\nClose\n\"Knock knock\" bangs on the cover from below, so it needs the cover on (G),\nor Kei Night, when little Keis knock on the windows instead.\n\nTUNING\nBepInEx\\config\\com.smarty.jupiterkey.cfg (made on the first start):\nkeys, times, places, how strong the sneeze is, text size, sound volume.\nTo keep the night away until you want it: NightComesByItself = false.\n",
+      "image": "mods/jupiter-key/picture.jpg",
+      "icon": null,
+      "tag": null,
+      "accent": "#F59E0B",
+      "file": "mods/jupiter-key/JupiterKey.dll",
+      "fileName": "JupiterKey.dll",
+      "sha256": "47424e04ea00c5e7d385c42cf30d259ad9ecac4d97b1e6d612225acbaf5de617",
+      "size": 47832064,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": null,
+      "replaces": null,
+      "folder": "What LEFT This GIANT KEY in Who's Your Daddy?!",
+      "video": "mods/jupiter-key/showcase.mp4",
+      "videoSha256": "b950442975fae6b6969db92120a6d5cc999b400bb97eab104590471e7b99aceb",
+      "videoSize": 61803167,
+      "trelloList": null,
+      "trelloUrl": null,
+      "storyline": "BASE VIDEO STORYLINE: \"FINDERS KEEPERS\"\nMod: Lost From Jupiter 1.0.3   |   Target: about 20 to 25 minutes\nBroad directions only: hit the goal of each scene and find the jokes yourselves. [MOD] lines say how to make it happen.\n\n\nTHE STORY IN SHORT\nThe pool is closed and something under the cover keeps knocking. Smarty digs down layer by layer and finds a giant gold key with a face. Smarty wants to keep it. The key has a tag that says who it belongs to, and its Mum is a lot bigger than the house.\n\nThe question that holds the video: WHAT LEFT THIS GIANT KEY, AND IS IT COMING BACK?\n\n\nTHE CAST\nSMARTY (yellow, our camera, plays a Baby): finds it first, so it is Smarty's. That is the whole argument.\nDADDY (orange, plays Daddy): closed the pool and is proud of the sign. Must never find out what is in there.\nLIL BRO (blue 67 jersey and cone, plays a Baby): makes friends with everything, feeds it everything.\nRISKY (green, British, plays a Baby): no mic, deadpan iPad voice. Keeps asking who lost it. Nobody listens.\n\n\nACT 1 - POOL CLOSED\n\nCOLD OPEN: Purple sky, Jupiter behind the roof, two huge eyes coming up. Smarty wishes they had read the tag.\n[MOD] Film this last. The host picks \"Mum again\" in the F4 panel.\n\nTHE KNOCK: Daddy bans everybody from the pool. Then something knocks from below.\n[MOD] It knocks by itself. \"Knock knock\" in the panel does it on cue.\n\nFOUR LITTLE KEYS: The padlocks need keys, and the keys have legs. A chase through the whole house.\n[MOD] Chase a little Kei until it is out of breath, press F, lead it to a padlock.\n\n\nACT 2 - DIGGING IT OUT\n\nGREEN SLIME: The cover comes off and it is worse than before. Somebody has to touch it.\n[MOD] The red wheel is in the washer room. Fit it on the pump, then hold F.\n\nSPACE ROCK: Something gold shows under the rock. Smarty starts planning what to buy.\n[MOD] Sledgehammer in the garage. Left click breaks the slabs.\n\nDADDY CHECKS THE POOL: Panic. Cover it up, stand on it, act normal.\n[MOD] G near the pool pulls the cover over the key. It comes off by itself after 22 seconds, so talk fast.\n\nTHE FACE: One last wash. It has a nose. It has lips. Then it opens its eyes.\n[MOD] Hose by the reel. When the last crust goes, the key wakes up by itself. Everybody look at the face.\n\n\nACT 3 - THE BEST PET EVER\n\nMAKING FRIENDS: Lil Bro feeds it a banana and it comes out gold. Now everything in the house has to go in.\n[MOD] Hold any item at its mouth and press F.\n\nTHE SNEEZE: Somebody tickles its nose. Everybody flies.\n[MOD] Feather duster from the kitchen, three times. Nobody gets hurt.\n\nPLAYGROUND: Slide down the blade, swing on the ring, give it sunglasses, turn into a little Kei.\n[MOD] F at each spot. Rub its forehead to become a little Kei for 40 seconds.\n\nDADDY MEETS THE LITTLE ONES: The babies let a jar full of them loose next to Daddy, who blames everybody.\n[MOD] Glass jar on the kitchen island, holds up to three.\n\n\nACT 4 - KEI NIGHT\n\nTHE SKY TURNS: Little Keis knock on the windows and steal things. Risky asks again who lost it.\n[MOD] Night comes 4 minutes after it wakes up. The host can start it with \"Next step\".\n\nTHE TAG: Somebody finally reads it. IF FOUND, RETURN TO JUPITER. Quiet moment, then everybody looks at Smarty.\n[MOD] F at the giant tag on the ring.\n\n\nFINALE - MUM\n\nSHE IS HERE: Jupiter rises behind the house and Mum looks over the roof. The giant key was the small one.\n[MOD] Everybody stands on the rolled-up cover at the far side of the pool, in first person.\n\nGOING HOME: Smarty has to let it go. Mum gives it a hug and a kiss, and for once Daddy has nothing to say.\n\nTHE TWIST: The pool is empty. Daddy is happy that he can finally open it. Then something knocks again. CUT TO BLACK.\n[MOD] For the last knock the host picks \"Start over\": the cover is back and \"Knock knock\" works again.\n\n\nFILMING TIPS\n- The round is 45 minutes, so the whole story fits in one round.\n- F4 is the host's panel: next step, go back a step, start the step again. Use it for retakes.\n- F7 hides the mod's text. M mutes the mod's sounds, for each player on their own PC.\n- Put the \"keys\" chant in during the edit. It is not in the mod.\n- To keep the night away until you want it, set NightComesByItself = false in the settings file.\n- Do a short test round with everybody first. The mod was tested with one player, not yet with several PCs together.\n\nRUNNING GAGS TO TICK OFF\n[ ] Risky asks who lost it, and nobody answers\n[ ] Daddy nearly finds the key three times\n[ ] The POOL CLOSED sign\n[ ] Lil Bro feeds it one more thing\n[ ] Something gold lands next to Daddy\n"
     }
   ]
 }
