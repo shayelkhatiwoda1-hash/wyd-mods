@@ -12,6 +12,14 @@
   },
   "sets": [
     {
+      "name": "We Left EARTH in Who's Your Daddy...",
+      "mods": [
+        "planet-oops"
+      ],
+      "subtitle": "Suit up in the backyard, push the big red button, find 13 rocket parts, fly home. Press F1 for the host panel.",
+      "image": "mods/planet-oops/picture.jpg"
+    },
+    {
       "name": "Top 5 Most SECRET Bases in Who's Your Daddy!",
       "mods": [
         "secretbases"
@@ -141,6 +149,36 @@
     }
   ],
   "mods": [
+    {
+      "id": "planet-oops",
+      "name": "We Left EARTH in Who's Your Daddy...",
+      "version": "1.0.2",
+      "date": "2026-12-29",
+      "summary": "Launch Daddy's backyard rocket, crash on an orange alien planet, find 13 lost parts in a crystal mine, soup diner, jetpack rings and a ship graveyard, and fly home while Lil Bro slowly turns into an alien.",
+      "howTo": "PLANET OOPS 1.0.2 - how to play and film it\n\nBEFORE THE ROUND\n1. Everybody in the room needs Planet Oops, the same version. Play it without another video mod. WYDHax and the Admin Panel are fine, but WYDHax goes on every computer or on none: mixed, players do not see each other move.\n2. Everybody picks the cartoon body (ToonBaby or ToonDaddy) in the game's character menu. The old \"OG\" bodies get no space suit.\n3. Make a private room in Custom Lobbies, mode Classic. The rocket is in the backyard as soon as the round starts. Nothing to set up, no chat commands. The round clock is stopped for you.\n\nKEYS (all can be changed in BepInEx\\config\\com.smarty.planetoops.cfg)\nF       Use: suit up, climb in, push a button, eat, talk, pick up, bolt on\nJ       Use the toy in your hand (left mouse works too)\nK       Next toy: none, Bubble Blaster, Gravity Glove\nSpace   Hold: jetpack, after you took one\nV       Jetpack hover on or off\nO       Put down the rocket part you carry\nF1      Host panel: jump to any story step, finish a zone, film a zone again, toys, soups, suits, alien change, cabin buttons, settings\nF2      Hide the mod's small HUD for a clean shot\n\nTHE STORY\n1. Backyard: F at the rack puts the suit on. F at the rocket door climbs in.\n2. Cabin: twelve buttons. Horn, disco, no gravity, foam, wipers, spinning seats, ejector, snack cannon, lights out, whoopee, bubbles, and the big red one under the glass. Red launches everybody.\n3. Flight and crash: lift-off, space, engine trouble, crash in a crater.\n4. Meet Bolto the mechanic. The blue wall shows the 13 missing parts. The green goo in the crater slowly turns Lil Bro (the baby with the cone hat) into an alien, in four stages that grow with the rocket. In F1 you can give the change to anybody.\n5. Find the parts, any order:\n   Crystal Mine: break three crystals at the gate, or a baby crawls the tiny tunnel and pulls the lever. Nose cone (Daddy carries it).\n   Slurp Diner: eat soup until six steel plates come out. Every soup does something silly for 30 seconds. One player can carry three plates at once.\n   Sky Rings: take a jetpack, fly through eight rings, take two fuel tanks from the top platform (Daddy carries them, one at a time).\n   Ship Graveyard: load four cannons with scrap and fire. The ship rebuilds itself, lightning wakes it up, four fins are inside.\n   \"Heavy parts need Daddy\" can be switched off in F1, then babies carry everything.\n6. Bolt the parts on at the rocket in the crater, climb in, lift the glass and push red, fly home, land on Daddy's lawn. Somebody came along.\n\nSECOND TAKES (F1, Story page, host only)\n\"Replay this step\" plays the step again. \"Film again\" next to a finished zone makes only that zone new. Step 1 puts everybody back in the yard without suits and empties the planet.\n\nGOOD TO KNOW\n- Nobody can get hurt, tired or lost. \"I am stuck\" in the F1 panel puts you back at a safe spot.\n- A meteor shower comes by itself once, when five parts are on the rocket. It looks wild and hurts nobody.\n- If nobody pushes red on the way home, the rocket starts by itself after 90 seconds.\n- The keys wait while the WYDHax menu is on the screen. The Admin Panel also uses J, K and V: switch its building off before you use the toys.\n",
+      "image": "mods/planet-oops/picture.jpg",
+      "icon": "mods/planet-oops/icon.png",
+      "tag": null,
+      "accent": "#FF8A3D",
+      "file": "mods/planet-oops/PlanetOops.dll",
+      "fileName": "PlanetOops.dll",
+      "sha256": "5ab6a6fd4972ce6bb0569b472d8d8c44c93ab1ab3fd84d1e14f570e19dd331e7",
+      "size": 74425856,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.planetoops",
+      "replaces": null,
+      "folder": "We Left EARTH in Who's Your Daddy",
+      "video": "mods/planet-oops/showcase.mp4",
+      "videoSha256": "3bef66c555579f0943f0303db9fea88a59b406b3957e26cf2eadd2f14e78320a",
+      "videoSize": 24222250,
+      "trelloList": null,
+      "trelloUrl": null,
+      "storyline": "BASE VIDEO STORYLINE:\nDaddy has built a rocket in the backyard. Everybody is told not to touch the big red button. Lil Bro touches it. The whole family leaves Earth, crash-lands on an orange planet, and has to find 13 lost rocket parts to get home, while Lil Bro slowly turns into an alien.\n\nTHE BACKYARD\nDaddy shows off the rocket. The babies put on space suits and sneak in. Play with the cabin buttons first: disco, foam, no gravity, snack cannon, seat ejector. Let the red button be the joke everybody sees coming.\n\nTHE FLIGHT AND THE CRASH\nLift-off, Earth gets small, then something goes wrong. Big reactions in the cabin, then the crash. Climb out one by one and look around.\n\nTHE STRANGE NEW PLANET\nMeet Bolto the mechanic. He counts the missing parts. Lil Bro touches the green goo. Nobody notices the green skin at first, then the antennae, then the third eye. Keep coming back to that through the whole video.\n\nTHE PARTS HUNT\nFour places, any order, split up or go together. Crystal Mine for the nose cone, Slurp Diner for steel plates and silly soups, Sky Rings with jetpacks for the fuel tanks, Ship Graveyard with cannons for the fins. Mess around with the Bubble Blaster and the Gravity Glove in between. The meteor shower comes by itself when five parts are on the rocket.\n\nTHE WAY HOME\nAll parts are on, the rocket fixes itself. Is Lil Bro allowed to come home like that? Push the red button once more, this time on purpose. Land on Daddy's lawn, and find out who came along.\n"
+    },
     {
       "id": "surviving-99-years",
       "name": "Surviving 99 Years in Who's Your Daddy",
