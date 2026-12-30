@@ -37,6 +37,14 @@
   ],
   "sets": [
     {
+      "name": "We Became GHOST HUNTERS in Minecraft!",
+      "mods": [
+        "haunt-crew"
+      ],
+      "subtitle": "Haunt Crew 0.9.5 — 5 Haunted Places, EMF Reader, Spirit Box & Sensor Balls, Soul Beam & Trap, Live Finale vs The Hollow King",
+      "image": "mc/mods/haunt-crew/picture.jpg"
+    },
+    {
       "name": "I SAVED OPTIMUS PRIME in Minecraft!",
       "mods": [
         "prime-rescue"
@@ -303,6 +311,41 @@
     }
   ],
   "mods": [
+    {
+      "id": "haunt-crew",
+      "name": "We Became GHOST HUNTERS in Minecraft!",
+      "version": "0.9.5",
+      "date": "2026-12-30",
+      "summary": "Haunt Crew 0.9.5: a ghost-hunting video crew with real ghost gear. Drive to a creepy house, a hospital, a carnival, a ghost ship and the Hollow Church. Find 3 clues with the EMF reader, spirit box, UV light, sensor balls, stick figure camera and crucifix, film the ghost, pull it into the Soul Trap with the Soul Beam, then upload the video and buy better gear. Four ghosts, one giant last boss and a live stream finale where the caught ghosts help you. Spooky but kid-safe: nobody dies, no blood. Play alone or with friends, about 25 minutes. Quiet sounds (10%), hidden name tags. A base video storyline is included.",
+      "howTo": "HAUNT CREW 0.9.5\nMinecraft 1.21.4, Fabric. Play alone or with friends. A full run is planned for about 25 minutes.\n\nYou are a ghost-hunting video crew. Drive to five haunted places, find out which ghost lives there, film it, trap it, upload the video and buy better gear. Then go live from the Hollow Church.\n\n\nINSTALL WITH THE SMARTY MOD HUB\n1. Close Minecraft.\n2. Find this mod in the Smarty Mod Hub and install it.\n3. Start the Smarty 1.21.4 profile, open Singleplayer and pick the world HauntCrew.\nYou stand in front of the garage and it starts. No setup, no operator rights.\nIf Fresh Animations or Fresh Moves are not on, switch them on once in Options, Resource Packs. The Hub does not change your options.\nEverybody who joins needs the same version from the Hub.\n\n\nPLAYING TOGETHER\nThe host opens HauntCrew, presses Esc, chooses Open to LAN and sends the e4mc link to the others. They join it from Multiplayer.\nEverybody shares one crew: money, clues and progress count for all.\n\n\nBEFORE YOU FILM\n- Sound is set very low (10%). Turn it up on the Host Panel (Y), tab Filming.\n- Leave Fullbright off. The mod makes its own darkness, that is the look.\n- F1 hides everything on screen. Name tags are hidden already.\n- It is spooky: dark rooms and ghosts that suddenly show up. Nobody dies and there is no blood. If a ghost touches you, you wake up at the van.\n\n\nHOW TO PLAY\n1. Find 3 clues with the gear. The ghost gets its name.\n2. Film it until the bar is full.\n3. Put the Soul Trap down.\n4. Hold the ghost with the Soul Beam and pull it over the trap.\n5. Drive home, upload, buy better gear, pick the next place.\n\n\nKEYS\nZ            flashlight on or off, works with any item in your hand\nRight click  use the gear in your hand, or put it down\nLeft click   on gear that stands somewhere: take it back\n` (above Tab)  case file: clues found, and what each gear does\nSpace        skip a flight, only for you\nY            Host Panel, host only\n'            mute the mod, only for you\n\n\nHOST COMMANDS (all of them are buttons on the Host Panel too)\n/hauntcrew                  help\n/hauntcrew next             does the current step for you\n/hauntcrew go <place>       hq, maple_house, hospital, carnival, ghost_ship, cathedral\n/hauntcrew home             drive home\n/hauntcrew retake           same place again, for a second take\n/hauntcrew show             the ghost shows itself in front of you for 10 seconds\n/hauntcrew hunt             the ghost hunts now\n/hauntcrew calm             one quiet minute\n/hauntcrew scare <kind>     whisper, knock, shade, lamps, door, breath, footsteps\n/hauntcrew clue <name>      finds a clue\n/hauntcrew give <gear|all>  gear for everybody\n/hauntcrew money <amount>\n/hauntcrew finale <1-4>     jumps to a part of the last fight, 4 = the king falls\n/hauntcrew reset confirm    the story starts over\n/hauntcrew unstuck          back to the van, everybody may use it\n\n\nNOT TRIED YET\nNobody has played the whole story in one go yet, more than two players were never tried, and nobody has listened to the sounds. Do one test run before you record.",
+      "image": "mc/mods/haunt-crew/picture.jpg",
+      "icon": null,
+      "tag": "Fabric 1.21.4",
+      "accent": "#2DD4BF",
+      "baseId": "fabric-1.21.4",
+      "mcVersion": "1.21.4",
+      "loader": "fabric",
+      "file": "mc/mods/haunt-crew/hauntcrew.jar",
+      "fileName": "hauntcrew.jar",
+      "sha256": "e31737d8bd4c4b0a5b7b6f0511c0251d923750e313b23dc93e5b7b593d6951e1",
+      "size": 15426877,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "worldZip": "mc/mods/haunt-crew/world.zip",
+      "worldSha256": "8480d2880b45410c38cf2b23f448896469b3de30abc7b547023c13ec939febe8",
+      "worldName": "HauntCrew",
+      "worldSize": 4863822,
+      "extraZip": "mc/mods/haunt-crew/extra.zip",
+      "extraSha256": "a641c9977b0b40fc7dbab45e68f47ff14077383b8024b517576049a91fa870e7",
+      "extraSize": 17506581,
+      "video": null,
+      "videoSha256": null,
+      "videoSize": 0,
+      "trelloList": null,
+      "trelloUrl": null,
+      "storyline": "BASE VIDEO STORYLINE: We Became GHOST HUNTERS in Minecraft! (Haunt Crew, about 25 minutes)\n\n0  HAUNT HQ. A garage full of ghost gear. Dex, the voice on the radio, has a van, a dream and no subscribers. First job: an old house.\n\n1  MAPLE STREET HOUSE, The Pale Lady (Evelyn). She played hide and seek in 1896 and nobody ever found her.\n   Beats: cold hall, piano, a red chair that turns up in every room, one lit window in the attic.\n   Clues with the EMF reader, the UV light and the sensor balls. First hunt, first catch, first upload.\n\n2  SUNNYBROOK HOSPITAL, Doctor Hush. He wanted the ward to be quiet. Now it is.\n   Beats: a very long corridor with one light at the end, the operating room, mannequins that stand somewhere else when you look back.\n\n3  GIGGLE PARK, Mr. Jitters. A puppet without a hand.\n   Beats: you walk in through the clown's mouth, dying bulbs, mirror maze, ghost train, a house-high marionette in the big tent.\n\n4  THE BLACK GULL, Captain Drown. He never left his ship.\n   Beats: storm, a wreck on a reef, the same coat and hat always one room ahead of you.\n\n5  THE HOLLOW CHURCH, live stream. The four ghosts were never evil. They were hiding from something: The Hollow King.\n   The crew opens the four jars and the ghosts you caught hold him down for you. Everybody puts their beam on him at once.\n\n6  HOME. Upload, party. The TV in the garage plays your own footage of the whole trip.\n\nGOOD MOMENTS TO FILM\n- One player with the blindfold and headphones while a friend asks the ghost questions (Estes method).\n- The stick figure camera pointed at an empty chair.\n- Sensor balls in a dark hallway, everybody waits. One lights up.\n- The crucifix in your hand when the ghost comes: it burns, and the ghost backs off. It works twice, then it is burnt.\n- Lights off, stand still in a hunt: it walks right past you.\n- The uploads: the TV really shows what the crew filmed."
+    },
     {
       "id": "prime-rescue",
       "name": "I SAVED OPTIMUS PRIME in Minecraft!",
