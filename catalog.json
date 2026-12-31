@@ -20,6 +20,14 @@
       "image": "mods/jupiter-key/picture.jpg"
     },
     {
+      "name": "We Became a SUPERHERO FAMILY in Who's Your Daddy!",
+      "mods": [
+        "meteor-mike"
+      ],
+      "subtitle": "Watch the fight, get the powers, beat Kelvin and save Mike. The host presses / for the comic book and starts the story.",
+      "image": "mods/meteor-mike/picture.jpg"
+    },
+    {
       "name": "We Left EARTH in Who's Your Daddy...",
       "mods": [
         "planet-oops"
@@ -186,6 +194,36 @@
       "trelloList": null,
       "trelloUrl": null,
       "storyline": "BASE VIDEO STORYLINE: \"FINDERS KEEPERS\"\nMod: Lost From Jupiter 1.0.5   |   Target: about 20 to 25 minutes\nBroad directions only: hit the goal of each scene and find the jokes yourselves. [MOD] lines say how to make it happen.\n\n\nTHE STORY IN SHORT\nThe pool is closed and something under the cover keeps knocking. Smarty digs down layer by layer and finds a giant gold key with a face. Smarty wants to keep it. The key has a tag that says who it belongs to, and its Mum is a lot bigger than the house.\n\nThe question that holds the video: WHAT LEFT THIS GIANT KEY, AND IS IT COMING BACK?\n\n\nTHE CAST\nSMARTY (yellow, our camera, plays a Baby): finds it first, so it is Smarty's. That is the whole argument.\nDADDY (orange, plays Daddy): closed the pool and is proud of the sign. Must never find out what is in there.\nLIL BRO (blue 67 jersey and cone, plays a Baby): makes friends with everything, feeds it everything.\nRISKY (green, British, plays a Baby): no mic, deadpan iPad voice. Keeps asking who lost it. Nobody listens.\n\n\nACT 1 - POOL CLOSED\n\nCOLD OPEN: Purple sky, Jupiter behind the roof, two huge eyes coming up. Smarty wishes they had read the tag.\n[MOD] Film this last. The host picks \"Mum again\" in the F4 panel.\n\nTHE KNOCK: Daddy bans everybody from the pool. Then something knocks from below.\n[MOD] It knocks by itself. \"Knock knock\" in the panel does it on cue.\n\nFOUR LITTLE KEYS: The padlocks need keys, and the keys have legs. A chase through the whole house.\n[MOD] Chase a little Kei until it is out of breath, press F, lead it to a padlock.\n\n\nACT 2 - DIGGING IT OUT\n\nGREEN SLIME: The cover comes off and it is worse than before. Somebody has to touch it.\n[MOD] The red wheel is in the washer room. Fit it on the pump, then hold F.\n\nSPACE ROCK: Something gold shows under the rock. Smarty starts planning what to buy.\n[MOD] Sledgehammer in the garage. Left click breaks the slabs.\n\nDADDY CHECKS THE POOL: Panic. Cover it up, stand on it, act normal.\n[MOD] G near the pool pulls the cover over the key. It comes off by itself after 22 seconds, so talk fast.\n\nTHE FACE: One last wash. It has a nose. It has lips. Then it opens its eyes.\n[MOD] Hose by the reel. When the last crust goes, the key wakes up by itself. Everybody look at the face.\n\n\nACT 3 - THE BEST PET EVER\n\nMAKING FRIENDS: Lil Bro feeds it a banana and it comes out gold. Now everything in the house has to go in.\n[MOD] Hold any item at its mouth and press F.\n\nTHE SNEEZE: Somebody tickles its nose. Everybody flies.\n[MOD] Feather duster from the kitchen, three times. Nobody gets hurt.\n\nPLAYGROUND: Slide down the blade, swing on the ring, give it sunglasses, turn into a little Kei.\n[MOD] F at each spot. Rub its forehead to become a little Kei for 40 seconds.\n\nDADDY MEETS THE LITTLE ONES: The babies let a jar full of them loose next to Daddy, who blames everybody.\n[MOD] Glass jar on the kitchen island, holds up to three.\n\n\nACT 4 - KEI NIGHT\n\nTHE SKY TURNS: Little Keis knock on the windows and steal things. Risky asks again who lost it.\n[MOD] Night comes 4 minutes after it wakes up. The host can start it with \"Next step\".\n\nTHE TAG: Somebody finally reads it. IF FOUND, RETURN TO JUPITER. Quiet moment, then everybody looks at Smarty.\n[MOD] F at the giant tag on the ring.\n\n\nFINALE - MUM\n\nSHE IS HERE: Jupiter rises behind the house and Mum looks over the roof. The giant key was the small one.\n[MOD] Everybody stands on the rolled-up cover at the far side of the pool, in first person.\n\nGOING HOME: Smarty has to let it go. Mum gives it a hug and a kiss, and for once Daddy has nothing to say.\n\nTHE TWIST: The pool is empty. Daddy is happy that he can finally open it. Then something knocks again. CUT TO BLACK.\n[MOD] For the last knock the host picks \"Start over\": the cover is back and \"Knock knock\" works again.\n\n\nFILMING TIPS\n- The round is 45 minutes, so the whole story fits in one round.\n- F4 is the host's panel: next step, go back a step, start the step again. Use it for retakes.\n- F7 hides the mod's text. M mutes the mod's sounds, for each player on their own PC.\n- Put the \"keys\" chant in during the edit. It is not in the mod.\n- To keep the night away until you want it, set NightComesByItself = false in the settings file.\n- Do a short test round with everybody first. The mod was tested with one player, not yet with several PCs together.\n\nRUNNING GAGS TO TICK OFF\n[ ] Risky asks who lost it, and nobody answers\n[ ] Daddy nearly finds the key three times\n[ ] The POOL CLOSED sign\n[ ] Lil Bro feeds it one more thing\n[ ] Something gold lands next to Daddy\n"
+    },
+    {
+      "id": "meteor-mike",
+      "name": "We Became a SUPERHERO FAMILY in Who's Your Daddy!",
+      "version": "0.3.3",
+      "date": "2026-12-31",
+      "summary": "Two superpowered daddies fight in front of the house. The hero, Meteor Mike, is hurt and gives the family his powers: laser eyes, flight, cold breath, super speed and more. Learn them, find the villain hiding among you, beat him and save Mike. Caps Lock uses a power, the wheel click takes the next one, / opens the comic book.",
+      "howTo": "METEOR MIKE 0.3.3 - how to play and film it\n\nBEFORE THE ROUND\n1. Everybody in the room needs Meteor Mike, the same version. Switch the other video mods off (the video set in the Hub does that). WYDHax and the Admin Panel are fine. It cannot run together with Sky Stride.\n2. Make a private room and start the round. The host presses / and then \"Start the story\" in the comic book.\n3. First time: make a one minute test recording. Click into the game first, then press record.\n\nKEYS\nCaps Lock            use your power (some are a tap, some you hold)\nMouse wheel click    next power\n;                    change shape: Mike, Kelvin, another player, yourself\n/                    open and close the comic book\n'                    hide everything this mod draws on the screen\nLeft click, right click, E, Q, R, C, X, T and 1-4 stay the game's own.\nCaps Lock stays on after playing: tap it once before you type.\n\nTHE STORY\n1. The fight: Mike and Kelvin fight in front of the house for about 40 seconds. Just watch.\n2. Mike is down: stand next to him and hold Caps Lock to give him your hand. It goes faster when everybody helps.\n3. The gift: everybody gets his powers and a hero suit.\n4. New powers: four short levels, the line at the top says what to do.\n5. Find the fake: Kelvin looks like one of you. Find him with X-Ray Vision.\n6. The last fight: hit Kelvin with your powers until he is dizzy, then Meteor Drop.\n7. Save Mike: go to the sofa and hold Caps Lock to pull out the ice.\nAfter that everybody keeps the powers.\n\nTHE POWERS\nSuper Strength   tap: lift, throw or punch. Hold: ground slam\nSuper Jump       hold, then let go\nLaser Eyes       hold\nX-Ray Vision     tap on, tap off\nCold Breath      hold\nFlight           tap on, tap off. Space up, Shift fast, look down to go down\nSuper Speed      tap\nMeteor Drop      tap. It lands where you look\nFrozen? Press W A S D or Space quickly.\n\nTHE COMIC BOOK (host)\nLeft page: start, repeat or skip a story step. Later steps are pencil sketches until you get there.\nRight page: give or take the powers, pick a cape for each player (the British flag is Risky's suit with the jokes), let a player be Mike or Kelvin, play the fight alone, sound, screen shake, soft push and Risky's jokes.\n\nROUND CLOCK\nWhile anybody has the powers the round does not run out. To let it run again: \"Stop, clean up\", then \"Take the powers away\".\n\nCHANGE A KEY\nClose the game and open BepInEx\\config\\com.smarty.meteormike.cfg\n\nLetters: Bangers and Comic Neue, SIL Open Font License.",
+      "image": "mods/meteor-mike/picture.jpg",
+      "icon": "mods/meteor-mike/icon.png",
+      "tag": null,
+      "accent": "#EF3B2D",
+      "file": "mods/meteor-mike/MeteorMike.dll",
+      "fileName": "MeteorMike.dll",
+      "sha256": "9874465f2f037b9553a737ccedcc5e44b52f1f0cf1e174b51a8976674810e420",
+      "size": 30329344,
+      "everyone": true,
+      "always": false,
+      "isNew": true,
+      "extraZip": null,
+      "extraSha256": null,
+      "guid": "com.smarty.meteormike",
+      "replaces": null,
+      "folder": null,
+      "video": "mods/meteor-mike/showcase.mp4",
+      "videoSha256": "fd517ed701535f2dc94d56560201e02f404bfc65e92f35055b5435f9dda3073e",
+      "videoSize": 37112898,
+      "trelloList": null,
+      "trelloUrl": null,
+      "storyline": "BASE VIDEO STORYLINE:\nTwo daddies with superpowers fight in front of the house. Meteor Mike, the hero, gets badly hurt and gives his powers to the family. They learn to use them, Kelvin Zero comes back, and the family has to beat him and save Mike.\n\nTHE FIGHT\nEverybody hears a bang and runs outside. Watch from the pavement and react: laser against ice, the fight in the sky, the crash into the street.\n\nMIKE IS DOWN\nKelvin leaves. Go to Mike together, everybody gives him a hand. The light jumps over and the suits appear. Risky gets the British one.\n\nNEW POWERS\nMess around here as long as you like. Try each power on the street and on each other. Risky says sorry for everything.\n\nFIND THE FAKE\nOne of the family is really Kelvin. Accuse each other first, then use X-Ray Vision.\n\nTHE LAST FIGHT\nAll together against Kelvin. He freezes people. When he is dizzy, finish with a Meteor Drop.\n\nSAVE MIKE\nHe is fading on the sofa. Pull the ice out together. He says the powers are yours to keep.\n"
     },
     {
       "id": "planet-oops",
